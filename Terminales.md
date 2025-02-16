@@ -42,6 +42,8 @@ Vemos que la **L** del sello está **al revés**, para que cuando se imprime sal
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-08-sello-05.svg)  
 
+Este proceso lo podemos repetir cuantas veces queramos, para obtener siempre la misma letra **L**
+
 🚧 TODO 🚧
 
 * Máquina de escribir.
