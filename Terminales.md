@@ -1,4 +1,7 @@
 🚧 TODO 🚧
+# Contenido
+
+# Introducción
 
 # Imprimiendo caracteres sobre papel
 
