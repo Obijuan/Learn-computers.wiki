@@ -9,6 +9,14 @@
 
 # Imprimiendo caracteres sobre papel
 
+Empezamos nuestro viaje mediante la solución a un problema: Cómo mostrar símbolos o caracteres en un papel, para que la información sea permanente
+
+Esto lo podemos hacer **manualmente** escribiendo con un bolígrafo o una pluma. Necesitamos que la **tinta** se  deposite en el papel en los lugares donde nos interesa. Pero NO queremos que sea algo **artesanal**. Cuando escribimos, cada uno de nostros tiene una letra diferente
+
+Lo que queremos es **Imprimir** caracteres estándar sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
+
+
+
 🚧 TODO 🚧
 
 * Impresión en papel: Ejemplo del tampón
