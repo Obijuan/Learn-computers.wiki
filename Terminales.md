@@ -31,7 +31,11 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 
 Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos es mostrar mensajes formados por caracteres, creamos un **sello** para cada **letra**. Este sería el sello para la letra **L**. Está formado por el propio sello, que está en relieve y un **mango** para ejercer la presión y realizar la impresión
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
+
+Vemos que la **L** del sello está **al revés**, para que cuando se imprime salga en su posición correcta
+
+
 
 🚧 TODO 🚧
 
