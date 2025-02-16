@@ -42,10 +42,11 @@ Vemos que la **L** del sello está **al revés**, para que cuando se imprime sal
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-08-sello-05.svg)  
 
-Este proceso lo podemos repetir cuantas veces queramos, para obtener siempre la misma letra **L**
+Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel
 
 🚧 TODO 🚧
 
+* Impresión del mensaje HOLA
 * Máquina de escribir.
   * Entrada: Teclado
   * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
