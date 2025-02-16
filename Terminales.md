@@ -29,6 +29,10 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png)  
 
+Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos es mostrar mensajes formados por caracteres, creamos un **sello** para cada **letra**. 
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 * Máquina de escribir.
