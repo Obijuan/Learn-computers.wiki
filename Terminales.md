@@ -25,12 +25,13 @@ En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos v
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-sello-01.svg)  
 
+En esta foto vemos más detalles. Observamos que el sello está en relieve: hay partes que sobresalen y otras que están hacia el interior. Las partes que sobresalen son las que reciben la tinta y son las que se imprimen en color azul (el de la tinta). Las zonas del interior no reciben tinta y por eso en el papel salen **en blanco**. También observamos que el sello y su impresión tienen una **simetría especular**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png)  
 
 🚧 TODO 🚧
 
-* Impresión en papel: Ejemplo del tampón
-* Explicar el funcionamiento de impresión con tinta
-* Punto de partida: Máquina de escribir.
+* Máquina de escribir.
   * Entrada: Teclado
   * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Dibujo SVG del carro de una máquina de escribir
