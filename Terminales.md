@@ -23,7 +23,8 @@ En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos v
 
 ¿Cómo logramos esto? ¿Cómo conseguimos imprimir los caracteres con tinta sobre el papel, y que sean siempre los mismos? Una forma es utilizar **sellos**. Los sellos son unas superficies (normalmente de goma) que tienen en relieve el carácter, símbolo o dibujos que queremos **estampar** en un papel. El sello se moja en tinta y se estampa en el papel. La transferencia de tinta entre el sello y el papel se hace mediante **presión**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-sello-01.svg)  
+
 
 🚧 TODO 🚧
 
