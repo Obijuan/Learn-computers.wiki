@@ -1,5 +1,11 @@
 🚧 TODO 🚧
 
+* Punto de partida: Máquina de escribir.
+  * Entrada: Teclado
+  * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
+* Dibujo SVG del carro de una máquina de escribir
+* Animaciones para ver su funcionamiento
+
 Empiezo recopilando información sobre terminales
 
 
