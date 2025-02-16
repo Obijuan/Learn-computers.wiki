@@ -33,9 +33,14 @@ Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
 
-Vemos que la **L** del sello está **al revés**, para que cuando se imprime salga en su posición correcta
+Vemos que la **L** del sello está **al revés**, para que cuando se imprime salga en su posición correcta. En estas imágenes se muestra el proceso: 
 
+1. Partimos del escenario inicial: con un papel y el sello
+2. Ponemos la tinta en el sello (apretando contra el tampón de tinta)
+3. Presionamos el sello contra el papel
+4. Retiramos el sello. La letra **L** se muestra, con la orientación correcta
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-08-sello-05.svg)  
 
 🚧 TODO 🚧
 
