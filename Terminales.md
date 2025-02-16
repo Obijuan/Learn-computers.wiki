@@ -17,7 +17,7 @@ Esto lo podemos hacer **manualmente** escribiendo con un bolígrafo o una pluma.
 
 Pero este tipo de escritura es **artesanal**. Cuando escribimos, cada uno de nostros tiene una letra diferente. Pero esto **NO** nos vale. Lo que queremos es **Imprimir** caracteres estándar sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
 
-(Dibujo de letras impresas)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-mensaje-impreso.png)  
 
 ¿Cómo lo solucionamos? Una forma es utilizar **sellos**. Los sellos son unas superficies (normalmente de goma) que tienen en relieve el carácter, símbolo o dibujos que queremos **estampar** en un papel. El sello se moja en tinta y se estampa en el papel. La transferencia de tinta entre el sello y el papel se hace mediante **presión**
 
