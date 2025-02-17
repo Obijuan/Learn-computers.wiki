@@ -48,7 +48,11 @@ Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-09-sellos-01.png)  
 
-Ahora realizamos el **proceso de impresión**, carácter por carácter. Empezamos por la **H**. La entintamos y la estampamos
+Ahora realizamos el **proceso de impresión**, carácter por carácter. Empezamos por la **H**. La entintamos, la estampamos y listo!
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-10-sellos-02.svg)  
+
+Pasamos al siguiente carácter, **O**, y repetimos el proceso
 
 (Dibujo)  
 
