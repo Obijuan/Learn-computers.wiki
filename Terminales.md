@@ -56,9 +56,20 @@ Pasamos al siguiente carácter, **O**, y repetimos el proceso
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-11-sellos-03.svg)  
 
+Repetimos con la **L**
+
+(Dibujo)
+
+Y finalmente con la **A**
+
+(Dibujo)
+
+¡Ya está el mensaje impreso! En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solo en esta animación, somos nosotros los que los movemos manualmente
+
+(Animación)
+
 🚧 TODO 🚧
 
-* Impresión del mensaje HOLA
 * Máquina de escribir.
   * Entrada: Teclado
   * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
