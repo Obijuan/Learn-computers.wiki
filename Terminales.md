@@ -66,10 +66,9 @@ Y finalmente con la **A**
 
 ¡Ya está el mensaje impreso! 
 
-(Dibjo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-14-sellos-06.png)  
 
-
-En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solo en esta animación, somos nosotros los que los movemos manualmente
+En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solos en esta animación, somos nosotros los que los movemos manualmente
 
 (Animación)
 
