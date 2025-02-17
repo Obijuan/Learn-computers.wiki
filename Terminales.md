@@ -44,6 +44,10 @@ Vemos que la **L** del sello está **al revés**, para que cuando se imprime sal
 
 Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel
 
+¿Y cómo hacemos para imprimir el mensaje "HOLA"?. En este caso necesitamos tener **4 sellos**, uno para cada letra
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 * Impresión del mensaje HOLA
