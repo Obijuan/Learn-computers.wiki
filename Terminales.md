@@ -46,7 +46,8 @@ Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la
 
 ¿Y cómo hacemos para imprimir el mensaje "HOLA"?. En este caso necesitamos tener **4 sellos**, uno para cada letra
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-09-sellos-01.png)  
+
 
 🚧 TODO 🚧
 
