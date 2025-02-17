@@ -58,7 +58,7 @@ Pasamos al siguiente carácter, **O**, y repetimos el proceso
 
 Repetimos con la **L**
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-12-sellos-04.svg)  
 
 Y finalmente con la **A**
 
