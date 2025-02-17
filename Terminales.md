@@ -54,7 +54,7 @@ Ahora realizamos el **proceso de impresión**, carácter por carácter. Empezamo
 
 Pasamos al siguiente carácter, **O**, y repetimos el proceso
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-11-sellos-03.svg)  
 
 🚧 TODO 🚧
 
