@@ -62,9 +62,14 @@ Repetimos con la **L**
 
 Y finalmente con la **A**
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-13-sellos-05.svg) 
 
-¡Ya está el mensaje impreso! En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solo en esta animación, somos nosotros los que los movemos manualmente
+¡Ya está el mensaje impreso! 
+
+(Dibjo)  
+
+
+En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solo en esta animación, somos nosotros los que los movemos manualmente
 
 (Animación)
 
