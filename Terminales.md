@@ -2,6 +2,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
 
 🚧 TODO 🚧
 
