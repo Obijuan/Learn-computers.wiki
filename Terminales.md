@@ -80,6 +80,10 @@ Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto
 
 # La máquina de escribir
 
+Seguimos nuestro viaje hacia los terminales. Esta técnica de **impresión por impacto** es la que usan las **máquinas de escribir**. Con ellas podemos imprimir **caracteres estándares** e iguales sobre **un papel**. Pero este proceso de imprimir es más elaborado, y aunque es también **manual**, permite una **mayor velocidad**. Basta con apretar las teclas para generar el impacto sobre el papél, y obtener la impresión de los caracteres
+
+(foto máquina de escribir)  
+
 🚧 TODO 🚧
 
 * Máquina de escribir.
