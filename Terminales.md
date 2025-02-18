@@ -91,6 +91,10 @@ Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos *
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-03-palanca.svg)  
 
+El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su parte superior (rodillo 2) para sujetar el papel. La palanca con el carácter a imprimir tiene **dos posiciones**: Una es la de **impacto** situada sobre el papel y la otra es la de **reposo**. Cuando el usuario aprieta la tecla asociada a ese carácter, se mueve desde la posición de reposo a la de impacto. Al dejar de apretar la tecla, retorna a la de reposo
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-04-palanca.svg)  
+
 🚧 TODO 🚧
 
 * Máquina de escribir.
