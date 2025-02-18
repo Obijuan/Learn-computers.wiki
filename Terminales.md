@@ -68,9 +68,10 @@ Y finalmente con la **A**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-14-sellos-06.png)  
 
-En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solos en esta animación, somos nosotros los que los movemos manualmente
+En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven solos, en realidad es una persona la que lo mueve de una posición a otra con la mano. También se ha añadido el **tampón de tinta**
 
-(Animación)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-15-sellos-7.gif)  
+
 
 🚧 TODO 🚧
 
