@@ -96,7 +96,7 @@ Empiezo recopilando información sobre terminales
 
 # Créditos
 
-* Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
+* [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 
 # Enlaces:
 
