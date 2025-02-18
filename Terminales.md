@@ -3,6 +3,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
+* [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
 
 🚧 TODO 🚧
 
