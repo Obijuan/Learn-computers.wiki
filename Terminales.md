@@ -85,6 +85,8 @@ Seguimos nuestro viaje hacia los terminales. Esta técnica de **impresión por i
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-01.jpg)  
 (Fuente: Wikipedia [1]: Máquina de escribir Underwood n.º 3 de carro ancho, fabricada en 1929 con teclado español)  
 
+No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
+
 🚧 TODO 🚧
 
 * Máquina de escribir.
