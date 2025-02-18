@@ -87,7 +87,9 @@ Seguimos nuestro viaje hacia los terminales. Esta técnica de **impresión por i
 
 No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
 
-Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos **en relieve** (y con simetría de espejo, igual que los sellos) que están unidos a una **palanca** que lo hace moverse adelante y atrás
+Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos **en relieve** (y con simetría de espejo, igual que los sellos) que están unidos a una **palanca** que lo hace moverse adelante y atrás, alrededor de un **eje**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-03-palanca.svg)  
 
 🚧 TODO 🚧
 
