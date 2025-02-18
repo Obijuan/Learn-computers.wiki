@@ -72,6 +72,7 @@ En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven so
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-15-sellos-7.gif)  
 
+Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto**. La ventaja es, como hemos visto, que todos los caracteres salen iguales. Aunque es una técnica manual
 
 🚧 TODO 🚧
 
