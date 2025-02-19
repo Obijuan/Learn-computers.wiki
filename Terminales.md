@@ -96,10 +96,11 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-04-palanca.svg)  
 
 🚧 TODO 🚧
-* Empiezo recopilando información sobre terminales
-* Máquina de escribir.
-  * Entrada: Teclado
-  * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
+
+* Problema del entintado. ¿Cómo aplicamos la tinta? Se usa una cinta entintada
+* Cursor: parte fija, en forma de U, que indica dónde se imprimirá el siguiente carácter. Además este cursor sirve
+  para tensar y colocar la cinta entintadad
+* Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Dibujo SVG del carro de una máquina de escribir
 * Animaciones para ver su funcionamiento
 * Inicio: Evolución de la escritura: 
