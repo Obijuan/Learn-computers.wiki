@@ -119,6 +119,7 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
   * Papel pasa a ser electrónico: Vídeo
   * Aparición vídeo terminal (VT)
   * Caracteres y caracteres especiales
+* Es interesante ver cómo las ideas se van hilando entre ellas, y se van perfeccionando. Unas salen a partir de otras...
 
 
 # Créditos
