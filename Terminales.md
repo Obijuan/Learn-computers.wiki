@@ -96,14 +96,30 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-04-palanca.svg)  
 
 🚧 TODO 🚧
-
+* Empiezo recopilando información sobre terminales
 * Máquina de escribir.
   * Entrada: Teclado
   * Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Dibujo SVG del carro de una máquina de escribir
 * Animaciones para ver su funcionamiento
+* Inicio: Evolución de la escritura: 
+  * Dibujo caracteres en tinta sobre papel. 
+  * Copia manual de libros: Artesanía
+  * Imprenta: Tinta sobre plancha con relieves. Estampado
+  * Impresión de caracteres individuales: sellos
+  * Máquina de escribir: Asociación mecánica entre tecla (entrada) y salida (impacto en papel)
+    * Conceptos: Cursor, posición, espacio, carro, retorno de carro, salto de línea
+  * Máquina de escribir eléctrica (Asociación entre tecla y actuador: electrónica)
+  * Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
+    * Comunicación entre máquinas
+  * Teletipo se puede conectar a computador: Su primer periférico
+  * Primera consola!
+  * Separación teclado-impresión: Dispositivos diferentes
+  * Bifurcación: Periférico para sólo imprimir: Impresora
+  * Papel pasa a ser electrónico: Vídeo
+  * Aparición vídeo terminal (VT)
+  * Caracteres y caracteres especiales
 
-Empiezo recopilando información sobre terminales
 
 # Créditos
 
