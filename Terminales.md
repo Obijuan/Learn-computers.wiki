@@ -95,6 +95,8 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-04-palanca.svg)  
 
+Pero... ¿y la tinta? ¿Cómo se aplica la tinta al carácter para que al impactar sobre el papel se imprima? Se coloca una cinta entintada entre el papel el carácter, de forma que el carácter golpea sobre esta cinta, en vez de directamente sobre el papel, y es la cinta la que produce la impresión
+
 🚧 TODO 🚧
 
 * Problema del entintado. ¿Cómo aplicamos la tinta? Se usa una cinta entintada
