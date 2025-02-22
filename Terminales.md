@@ -99,15 +99,19 @@ Pero... ¿y la tinta? ¿Cómo se aplica la tinta al carácter para que al impact
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-05-tinta.svg)  
 
-Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que sube y baja la cinta
+Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que sube y baja la cinta. Su misión también es la de tensar la cinta y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-06-cursor.svg)  
+
+Este es el mecanismo básico de impresión de un carácter. Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
+
+Esto se consigue porque la máquina de escribir está formada por **dos grandes bloques móviles** que son **independientes**. Por un lado tenemos el **carro**, que es el que lleva los **cilindros** de sujección del papel, y por otro lado **la base** de la máquina
 
 (Dibujo)  
 
 🚧 TODO 🚧
 
-* Problema del entintado. ¿Cómo aplicamos la tinta? Se usa una cinta entintada
-* Cursor: parte fija, en forma de U, que indica dónde se imprimirá el siguiente carácter. Además este cursor sirve
-  para tensar y colocar la cinta entintadad
+* Movimiento del carro
 * Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Dibujo SVG del carro de una máquina de escribir
 * Animaciones para ver su funcionamiento
