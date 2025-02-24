@@ -113,7 +113,7 @@ El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cue
 
 Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la **posición inferior**, y la panlanca en la **posición de reposo**
 
-(Dibujo de la situación)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-08-mensaje-AA.svg)  
 
 🚧 TODO 🚧
 
