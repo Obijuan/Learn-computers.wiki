@@ -159,6 +159,8 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
   * Caracteres y caracteres especiales
 * Es interesante ver cómo las ideas se van hilando entre ellas, y se van perfeccionando. Unas salen a partir de otras...
 
+## TODO
+* Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
 
 # Créditos
 
