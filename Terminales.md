@@ -129,6 +129,11 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 
 (Animación del mensaje AA)  
 
+(Concepto de retorno de carro)  
+
+(Concepto de line feed)  
+
+(Conexión mecánica entre la tecla y las acciones de salida)  
 🚧 TODO 🚧
 
 * Nota: Posicion inicial carro: x = -25.6 (y = -2)
