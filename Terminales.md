@@ -162,6 +162,10 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 ## TODO
 * Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
+* Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
+* El Teletype Model 33 ASR fue muy popular como terminal de entrada/salida para las computadoras PDP-8 y PDP-11.
+* DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
+* VT01 y VT02 (finales de los 60 - principios de los 70). Eran terminales gráficos vectoriales primitivos, usados en sistemas como el PDP-1 y PDP-4.
 
 # Créditos
 
