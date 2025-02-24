@@ -109,9 +109,9 @@ Esto se consigue porque la máquina de escribir está formada por **dos partes i
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-07-base-carro.svg)  
 
-El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cuerpo** de la máquina
+El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cuerpo** de la máquina. La cinta y el **cursor** están en el cuerpo de la máquina, por tanto NO se mueven 
 
-Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la posición inferior, y la panlanca en la posición de reposo
+Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la **posición inferior**, y la panlanca en la **posición de reposo**
 
 (Dibujo de la situación)
 
