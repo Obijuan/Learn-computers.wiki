@@ -125,6 +125,7 @@ Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo,
 
 🚧 TODO 🚧
 
+* Nota: Posicion inicial carro: x = -25.6 (y = -2)
 * Movimiento discreto: una distancia IGUAL para todos los caracteres (monospacio)
 * Movimiento del carro
 * Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
