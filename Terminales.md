@@ -115,8 +115,17 @@ Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-08-mensaje-AA.svg)  
 
+El usuario aprieta la **tecla A**. Esto provoca que el cursor suba (y con él la cinta) y que la palanca se mueve a **la posición de impacto**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-09-mensaje-AA.svg)  
+
+Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
+* Movimiento discreto: una distancia IGUAL para todos los caracteres (monospacio)
 * Movimiento del carro
 * Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Dibujo SVG del carro de una máquina de escribir
