@@ -166,6 +166,8 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 * El Teletype Model 33 ASR fue muy popular como terminal de entrada/salida para las computadoras PDP-8 y PDP-11.
 * DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
 * VT01 y VT02 (finales de los 60 - principios de los 70). Eran terminales gráficos vectoriales primitivos, usados en sistemas como el PDP-1 y PDP-4.
+* El VT05 (1975) fue el primer terminal de video alfanumérico de DEC que se popularizó y sirvió como precursor de la famosa serie VT100.
+
 
 # Créditos
 
