@@ -128,8 +128,9 @@ Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo,
 Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente carácter **A** se imprime a la derecha del anterior
 
 
+(Dibujo de la impresión del mensaje AA, en dos imágenes en el mismo fichero)  
 
-(Dibujo)  
+(Animación del mensaje AA)  
 
 🚧 TODO 🚧
 
