@@ -123,10 +123,7 @@ Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo,
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-10-mensaje-AA.svg)  
 
-Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve un carácter** hacia la izquierda otra vez
-
 Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente carácter **A** se imprime a la derecha del anterior
-
 
 (Dibujo de la impresión del mensaje AA, en dos imágenes en el mismo fichero)  
 
