@@ -161,6 +161,7 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 
 ## TODO
 * Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
+* Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
 
 # Créditos
 
