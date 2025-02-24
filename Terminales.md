@@ -105,7 +105,7 @@ Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde i
 
 Este es el mecanismo básico de impresión de un carácter. Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
 
-Esto se consigue porque la máquina de escribir está formada por **dos grandes bloques móviles** que son **independientes**. Por un lado tenemos el **carro**, que es el que lleva los **cilindros** de sujección del papel, y por otro lado **el cuerpo** de la máquina
+Esto se consigue porque la máquina de escribir está formada por **dos partes independientes** con movimiento relativo entre ellas. Por un lado tenemos el **carro**, que es el que lleva los **cilindros** de sujección del papel, y por otro lado **el cuerpo** de la máquina
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-07-base-carro.svg)  
 
