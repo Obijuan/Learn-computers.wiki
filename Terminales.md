@@ -127,6 +127,8 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-11-mensaje-AA.svg)  
 
+En esta **animación** se muestra el proceso de impresión del **mensaje AA**
+
 (Animación del mensaje AA)  
 
 (Concepto de retorno de carro)  
