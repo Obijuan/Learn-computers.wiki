@@ -138,10 +138,9 @@ caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en 
 
 Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **salto de línea** y **retorno de carro**. El **retorno de carro** consiste en llevar el carro hacia la derecha, de manera que el cursor se encuentre ahora en el **extremo izquierdo**, al comienzo de la línea actual
 
-(Dibujo) 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-14-carro.svg)  
 
-
-pasar a la siguiente línea** y situar el cursor de nuevo en el extremo izquierdo
+Ahora se mueven los rodillos de sujección del papel para apuntar a la siguiente línea
 
 (Dibujo)  
 
