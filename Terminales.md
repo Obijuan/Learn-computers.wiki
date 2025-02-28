@@ -148,8 +148,9 @@ Ahora el siguiente carácter se imprime justo debajo del de la línea superior, 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-16-carro.svg)  
 
+El proceso de impresión de mensajes con **caracteres diferentes** es similar. Lo que varía es la **colocación de las palancas**, y su geometría. Pero todas ellas **impactan** en **la posición actual del cursor**. Eso sí, sólo puede impactar una cada vez, o de lo contrario las palancas chocan entre sí y la máquina se bloquea
 
-
+(Dibujo)  
 
 🚧 TODO 🚧
 
