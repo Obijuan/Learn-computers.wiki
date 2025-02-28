@@ -119,7 +119,7 @@ El usuario aprieta la **tecla A**. Esto provoca que el cursor suba (y con él la
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-09-mensaje-AA.svg)  
 
-Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter
+Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter. Este movimiento del carro hacia la izquierda es siempre de la misma distancia, ya que todos los caracteres tienen el mismo ancho (La placa que imprime tiene iguales dimensiones para todos ellos)
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-10-mensaje-AA.svg)  
 
@@ -146,17 +146,16 @@ El **salto de línea** consiste en mover los rodillos de sujección del papel pa
 
 Ahora el siguiente carácter se imprime justo debajo del de la línea superior, en la misma vertical
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-16-carro.svg)  
 
-(Conexión mecánica entre la tecla y las acciones de salida)  
+
+
+
 🚧 TODO 🚧
 
-* Nota: Posicion inicial carro: x = -25.6 (y = -2)
-* Movimiento discreto: una distancia IGUAL para todos los caracteres (monospacio)
-* Movimiento del carro
+* Impresión de varios caracteres
+* (Conexión mecánica entre la tecla y las acciones de salida)  
 * Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
-* Dibujo SVG del carro de una máquina de escribir
-* Animaciones para ver su funcionamiento
 * Inicio: Evolución de la escritura: 
   * Dibujo caracteres en tinta sobre papel. 
   * Copia manual de libros: Artesanía
