@@ -142,11 +142,11 @@ Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **s
 
 El **salto de línea** consiste en mover los rodillos de sujección del papel para que el cursor apunte a la siguiente línea
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-15-carro.svg)  
+
+Ahora el siguiente carácter se imprime justo debajo del de la línea superior, en la misma vertical
+
 (Dibujo)  
-
-(Concepto de retorno de carro)  
-
-(Concepto de line feed)  
 
 (Conexión mecánica entre la tecla y las acciones de salida)  
 🚧 TODO 🚧
