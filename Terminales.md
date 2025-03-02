@@ -156,7 +156,11 @@ Las palancas se sitúan a una **distancia radial fija** del cursor, todas con el
 
 La máquina tiene tantas **teclas** como caracteres puede imprimir. En esta figura sólo hemos colocado **4 teclas**, correspondientes a las 4 palancas que tenemos en nuestra maqueta: `H`, `O`, `L` y `A`. El resto de teclas se han omitido para simplificar el dibujo
 
-(dibujo: Máquina con 4 palancas y las cuatro teclas H, O, L, A en su posición normal)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-18-teclas.svg)  
+
+Al **apretar una tecla**, como por ejemplo la `H`, se activa la palanca que tiene la `H` y se genera la impresión del carácter `H`. Al **soltarla** se desplaza el carro, se baja la cinta y tanto la palanca como la tecla vuelven a su posición de reposo
+
+(dibujo: pulsacion de la tecla H, vuelta a la posicion de reposo con la H impresa)  
 
 🚧 TODO 🚧
 
