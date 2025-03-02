@@ -154,6 +154,9 @@ Las palancas se sitúan a una **distancia radial fija** del cursor, todas con el
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-17-palancas.svg)
 
+La máquina tiene tantas **teclas** como caracteres puede imprimir. En esta figura sólo hemos colocado **4 teclas**, correspondientes a las 4 palancas que tenemos en nuestra maqueta: `H`, `O`, `L` y `A`. El resto de teclas se han omitido para simplificar el dibujo
+
+(dibujo: Máquina con 4 palancas y las cuatro teclas H, O, L, A en su posición normal)  
 
 🚧 TODO 🚧
 
