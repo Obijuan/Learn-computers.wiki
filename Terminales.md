@@ -166,9 +166,13 @@ En esta **animación** se muestra la impresión del mensaje "HOLA"
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-20-HOLA.gif)  
 
-Si nos fijamos sólo en la **parte de escritura**, sin entrar en los detalles de los mecanismos, lo que vemos es un **cursor fijo** que señala el hueco donde se va a **imprimir** el siguiente carácter. Al apretar una tecla se imprime el carácter en esta posición y se mueve el papel hacia la izquierda. Estos pasos los resumimos en las siguientes figuras
+Si nos fijamos sólo en la **parte de escritura**, sin entrar en los detalles de los mecanismos, lo que vemos es un **cursor fijo** que señala el hueco donde se va a **imprimir** el siguiente carácter. Al apretar una tecla se imprime el carácter en esta posición y **se mueve el papel hacia la izquierda**. Estos pasos los resumimos en la siguiente figura
 
-(dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-21-HOLA-esquema.svg)  
+
+En esta **animación** vemos el funcionamiento:
+
+(Animación)  
 
 🚧 TODO 🚧
 
