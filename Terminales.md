@@ -160,7 +160,7 @@ La máquina tiene tantas **teclas** como caracteres puede imprimir. En esta figu
 
 Al **apretar una tecla**, como por ejemplo la `H`, se activa la palanca que tiene la `H` y se genera la impresión del carácter `H`. Al **soltarla** se desplaza el carro, se baja la cinta y tanto la palanca como la tecla vuelven a su posición de reposo
 
-(dibujo: pulsacion de la tecla H, vuelta a la posicion de reposo con la H impresa)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-19-teclas-H.svg)  
 
 🚧 TODO 🚧
 
