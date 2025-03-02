@@ -150,7 +150,10 @@ Ahora el siguiente carácter se imprime justo debajo del de la línea superior, 
 
 El proceso de impresión de mensajes con **caracteres diferentes** es similar. Lo que varía es la **colocación de las palancas**, y su geometría. Pero todas ellas **impactan** en **la posición actual del cursor**. Eso sí, sólo puede impactar una cada vez, o de lo contrario las palancas chocan entre sí y la máquina se bloquea
 
-(Dibujo)  
+Las palancas se sitúan a una **distancia radial fija** del cursor, todas con el mismo centro. En este dibujo simplificado se han añadido **4 palancas** (que no están a escala) con las letras `H`, `O`, `L` y `A`. Cada una está asociada a una tecla, y su colocación en la posición de reposo es indiferente. Lo importante es que cuando el usuario aprieta la tecla, la palanca correspondiente a ella impacta en el papel
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-17-palancas.svg)
+
 
 🚧 TODO 🚧
 
