@@ -172,7 +172,8 @@ Si nos fijamos sólo en la **parte de escritura**, sin entrar en los detalles de
 
 En esta **animación** vemos el funcionamiento:
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-22-HOLA-esquema-anim.gif)  
+
 
 🚧 TODO 🚧
 
