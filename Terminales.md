@@ -162,6 +162,10 @@ Al **apretar una tecla**, como por ejemplo la `H`, se activa la palanca que tien
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-19-teclas-H.svg)  
 
+En esta **animación** se muestra la impresión del mensaje "HOLA"
+
+(Animación)  
+
 🚧 TODO 🚧
 
 * Impresión de varios caracteres
