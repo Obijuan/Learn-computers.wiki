@@ -164,11 +164,10 @@ Al **apretar una tecla**, como por ejemplo la `H`, se activa la palanca que tien
 
 En esta **animación** se muestra la impresión del mensaje "HOLA"
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-20-HOLA.gif)  
 
 🚧 TODO 🚧
 
-* Impresión de varios caracteres
 * (Conexión mecánica entre la tecla y las acciones de salida)  
 * Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Inicio: Evolución de la escritura: 
