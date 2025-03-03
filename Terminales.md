@@ -188,12 +188,12 @@ Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la te
 
 En este **esquema** se recopilan todas estas ideas:
 
-(Dibujo esquemas)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-23-IO-esquema.svg)  
+
+* (Ejemplo: Conexión mecánica entre la tecla y la palanca de impresión del carácter)  
 
 🚧 TODO 🚧
 
-* (Conexión mecánica entre la tecla y las acciones de salida)  
-* Entrada: Teclado. Salida: Impresión de caracteres en hoja de papel blanco (Tinta!)
 * Inicio: Evolución de la escritura: 
   * Dibujo caracteres en tinta sobre papel. 
   * Copia manual de libros: Artesanía
