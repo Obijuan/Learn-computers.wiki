@@ -174,6 +174,21 @@ En esta **animación** vemos el funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-22-HOLA-esquema-anim.gif)  
 
+Es importante observar que TODOS los caracteres tienen el mismo tamaño. Esto es lo que se conoce como **fuentes monoespacio**: Todos los caracteres, incluido el espacio, ocupan el mismo ancho. Es decir, que las placas que llevan el relieve de los caracteres tienen todos el mismo ancho. Y también el movimiento del carro hacia la izquierda es SIEMPRE de la misma distancia: un carácter
+
+En la máquina de escribir ya podemos detectar los elementos de **entrada** y **salida**. La entrada son las **teclas**, que el usuario pulsa ejerciendo una **fuerza mecánica** sobre ellas. La salida es el **papel** con los **caracteres impresos**. Para generar esa salida, hay **3 acciones de salida**, que llamamos **actuaciones**:
+
+* **Actuación 1**: Movimiento del cursor hacia arriba (para que la cinta entindada suba)
+* **Actuación 2**: Impacto de la palanca en la cinta, lo que provoca la **impresión del carácter**
+* **Actuación 3**: Desplazamiento del carro un carácter a la izquierda 
+
+Las pulsaciones de las teclas son nuestra **acciones de entrada**
+
+Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que se transmiten la fuerza del usuario a los **actuadores** que generan las acciones de salida
+
+En este **esquema** se recopilan todas estas ideas:
+
+(Dibujo esquemas)  
 
 🚧 TODO 🚧
 
