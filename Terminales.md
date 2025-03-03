@@ -192,6 +192,8 @@ En este **esquema** se recopilan todas estas ideas:
 
 * (Ejemplo: Conexión mecánica entre la tecla y la palanca de impresión del carácter)  
 
+(Dibujo del sistema mecánico aproximado)  
+
 🚧 TODO 🚧
 
 * Inicio: Evolución de la escritura: 
