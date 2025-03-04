@@ -208,8 +208,6 @@ En esta **animación** vemos el **mecanismo en acción**:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-27-IO-tecla-palanca-anim.gif)  
 
-(Rehacer animación, pero con menos resolución... más pequeña)  
-
 🚧 TODO 🚧
 
 * Inicio: Evolución de la escritura: 
