@@ -198,7 +198,9 @@ El mecanismo que usaremos no es real, es una **aproximación simplificada** para
 
 La tecla está situada sobre una pieza en forma de **U** con un **segundo eje** en su parte inferior. Esta pieza se comporta como un **balancín** y bascula sobre su eje. Su posición está **fijada**, por lo que NO se puede desplazar. Sólo puede bascular 
 
-(Dibujo pieza de la tecla, en sus dos posiciones)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-25-IO-tecla.svg)  
+
+
 
 * (Ejemplo: Conexión mecánica entre la tecla y la palanca de impresión del carácter)  
 
