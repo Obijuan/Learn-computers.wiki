@@ -194,11 +194,11 @@ Vamos a ver con un poco más de detalle la **acción de impresión del carácter
 
 El mecanismo que usaremos no es real, es una **aproximación simplificada** para entender mejor la relación entre **la tecla**y **la palanca de impacto**. La palanca de impacto tiene forma de **L**, con el eje de rotación en la unión de los dos palos de la L. En su parte horizontal lleva enganchado un **muelle** de recuperación que lleva a esta palanca a su posición de reposo mientras que no se ejerzan otras fuerzas externas:
 
-(Dibujo)....
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-25-IO-palanca.svg)  
 
-(Esquema)  
+La tecla está situada sobre una pieza en forma de **U** con un segundo eje en su parte inferior. Esta pieza se comporta como un **balancín** y bascula sobre su eje. Su posición está **fijada**, por lo que NO se puede desplazar. Sólo rotar 
 
-
+(Dibujo pieza de la tecla, en sus dos posiciones)  
 
 * (Ejemplo: Conexión mecánica entre la tecla y la palanca de impresión del carácter)  
 
