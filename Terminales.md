@@ -196,7 +196,7 @@ El mecanismo que usaremos no es real, es una **aproximación simplificada** para
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-25-IO-palanca.svg)  
 
-La tecla está situada sobre una pieza en forma de **U** con un segundo eje en su parte inferior. Esta pieza se comporta como un **balancín** y bascula sobre su eje. Su posición está **fijada**, por lo que NO se puede desplazar. Sólo rotar 
+La tecla está situada sobre una pieza en forma de **U** con un **segundo eje** en su parte inferior. Esta pieza se comporta como un **balancín** y bascula sobre su eje. Su posición está **fijada**, por lo que NO se puede desplazar. Sólo puede bascular 
 
 (Dibujo pieza de la tecla, en sus dos posiciones)  
 
