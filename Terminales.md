@@ -206,7 +206,7 @@ En esta figura se muestra la interacción entre ambos mecanismos. Al apretar la 
 
 En esta **animación** vemos el **mecanismo en acción**:
 
-(Animación)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-27-IO-tecla-palanca-anim.gif)  
 
 
 🚧 TODO 🚧
