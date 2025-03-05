@@ -37,6 +37,8 @@ La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una *
 
 * ¿Códices?
 * Estandarización: Caligrafía
+* https://es.wikipedia.org/wiki/C%C3%B3dice
+* Concepto: Escribir instrucciones. Recibir respuesta.
 
 # Imprimiendo caracteres sobre papel
 
