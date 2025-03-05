@@ -35,6 +35,9 @@ La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una *
 
 🚧 TODO 🚧
 
+* ¿Códices?
+* Estandarización: Caligrafía
+
 # Imprimiendo caracteres sobre papel
 
 
