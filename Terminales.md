@@ -9,9 +9,13 @@
 
 # Introducción
 
-Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente las interfaces con los computadores son gráficas, sin embargo nos centraremos sólo en las **interfaces de texto**, y por tanto veremos los **terminales de texto**
+Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente las interfaces con los computadores son gráficas, sin embargo nos centraremos sólo en las **interfaces de texto**, y por tanto veremos los **terminales de texto**, que son los clásicos
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Intro-01-Terminal.jpg)  
+
+Frente al terminal se sitúa **el usuario** que **escribe comandos** a través del **teclado**. Estos comandos llegan al **ordenador**, que los ejecuta y envía los resultados en la **pantalla** de salida
+
+(Dibujo)  
 
 🚧 TODO 🚧
 
