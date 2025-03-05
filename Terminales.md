@@ -16,6 +16,8 @@ Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son
 Frente al terminal se sitúa **el usuario** que **escribe comandos** a través del **teclado**. Estos comandos llegan al **ordenador**, que los ejecuta y envía los resultados en la **pantalla** de salida
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Intro-02-Terminal-esquema.svg)  
+Terminal Televideo 925. Fuente: Wikipedia [2]  
+
 
 🚧 TODO 🚧
 
