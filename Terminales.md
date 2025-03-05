@@ -9,6 +9,8 @@
 
 # Introducción
 
+Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. 
+
 🚧 TODO 🚧
 
 # Imprimiendo caracteres sobre papel
