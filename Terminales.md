@@ -18,7 +18,11 @@ Frente al terminal se sitúa **el usuario** que **escribe comandos** a través d
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Intro-02-Terminal-esquema.svg)  
 
+En los terminales hay muchos conceptos que provienen de dispositivos más antiguos, como **retorno de carro**, **cursor**, **salto de línea**... Se han heredado de ellos y han evolucionado 
 
+En esta sesión vamos a realizar un **viaje** hacia los terminales, partiendo de los **conceptos primigenios**, estudiándolos y analizando su **evolución**
+
+# Escritura manual
 
 🚧 TODO 🚧
 
