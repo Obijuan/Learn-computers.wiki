@@ -9,7 +9,9 @@
 
 # Introducción
 
-Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. 
+Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente las interfaces con los computadores son gráficas, sin embargo nos centraremos sólo en las **interfacces de texto**, y por tanto veremos los **terminales de texto**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Intro-01-Terminal.jpg)  
 
 🚧 TODO 🚧
 
@@ -243,6 +245,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 # Créditos
 
+* [1] Foto del terminal Televideo 925. Dominio público, https://commons.wikimedia.org/w/index.php?curid=493141  
 * [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 
 # Enlaces:
