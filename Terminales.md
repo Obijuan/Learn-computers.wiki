@@ -27,19 +27,17 @@ En esta sesión vamos a realizar un **viaje** hacia los terminales, partiendo de
 
 El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque permitió plasmar el **conocimiento** en elementos externos a nuestra mente, y poder así **almacenarlos**, y **transmitirlos** a las siguientes generaciones
 
-Los **soportes** donde escribir fueron evolucionando hasta llegar al **papel** y la **tinta**. Aquí es donde comenzamos nuestro viaje
+Los **soportes** donde escribir fueron evolucionando hasta llegar al **papel** y la **tinta**. Aquí es donde comenzamos nuestro viaje. El problema a resolver es cómo plasmar **símbolos** y **caracteres** en un papel. Una vez en ese soporte, ya se pueden **almacenar**, **transportar** y **leer**
 
-El problema a resolver es cómo plasmar **símbolos** y **caracteres** en un papel. Una vez en ese soporte, ya se pueden **almacenar**, **transportar** y **leer**
+La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una **pluma** sobre el papel. Necesitamos que la **tinta** se deposite en el papel en los lugares donde nos interese. En esta figura vemos el mensaje impreso **HOLA**, que se ha generado metiendo la pluma en la tinta, presionando la pluma sobre el papél para depositar la tinta y moviendo la pluma para generar las **letras** de este mensaje
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
 
 🚧 TODO 🚧
 
 # Imprimiendo caracteres sobre papel
 
-Empezamos nuestro viaje mediante la solución a un problema: Cómo mostrar **símbolos** o **caracteres** en un papel, para que la información sea visible
 
-Esto lo podemos hacer **manualmente** escribiendo con un bolígrafo o una pluma. Necesitamos que la **tinta** se  deposite en el papel en los lugares donde nos interesa. En esta figura vemos el mensaje impreso **HOLA**, que se ha generado metiendo la pluma en la tinta, presionando la pluma sobre el papél para depositar la tinta y moviendo la pluma para generar las **letras** de este mensaje
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
 
 Pero este tipo de escritura es **artesanal**. Cuando escribimos, cada uno de nostros tiene una letra diferente. Pero esto **NO** nos vale. Lo que queremos es **Imprimir caracteres estándar** sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
 
