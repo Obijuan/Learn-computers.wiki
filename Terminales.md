@@ -46,16 +46,14 @@ En los códices de **Leonardo Da Vinci**, además del texto aparecen **dibujos**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-codice-da-vinci.svg)  
 
+La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **letra diferente**. Lo que nos interesa es **estandarizar** la letra. Eso se consiguió mediante la **calibrafía** y definiendo **tipos de letras**. Mediante la caligrafía las personas se ejercitan y aprenden a dibujar los caracteres de manera estándar
+
 🚧 TODO 🚧
 
-* Estandarización: Caligrafía
-* Concepto: Escribir instrucciones. Recibir respuesta.
 
 # Imprimiendo caracteres sobre papel
 
-
-
-Pero este tipo de escritura es **artesanal**. Cuando escribimos, cada uno de nostros tiene una letra diferente. Pero esto **NO** nos vale. Lo que queremos es **Imprimir caracteres estándar** sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
+Lo que queremos es **Imprimir caracteres estándar** sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
 
 En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos veces. Los caracteres de ambas palabras son **exactamente iguales**, como es de esperar
 
