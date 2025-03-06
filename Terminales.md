@@ -51,6 +51,7 @@ La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-caligrafia.png)  
 [3] Fuente: Wikipedia
 
+# Estampado de caracteres
 
 
 🚧 TODO 🚧
