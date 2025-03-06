@@ -33,6 +33,18 @@ La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una *
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
 
+Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel. Escribiendo varios caracteres en la misma **línea** generamos **palabras** que nos permiten expresar **mensajes**.  Las líneas tienen un **ancho**. Cuando se alcanza el extremo derecho, hay que escribir en la línea siguiente.  Cuando se rellenan **todas las líneas** se completa la **página**. Así pues, la **página** tiene una anchura y una altura, que se puede definir en caracteres
+
+Otro gran invento de la humanidad fue apilar y agrupar estas páginas para formar un [códice](https://es.wikipedia.org/wiki/C%C3%B3dice). Es en realidad un **libro**, pero como está escrito a mano se denomina **códice**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-02-codice.jpg)  
+[2] Códice del Mio Cid. Fuente: Wikipedia
+
+
+
+
+Cuando se tienen varias **páginas** escritas  
+
 🚧 TODO 🚧
 
 * ¿Códices?
@@ -267,6 +279,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 # Créditos
 
 * [1] Foto del terminal Televideo 925. Dominio público, https://commons.wikimedia.org/w/index.php?curid=493141  
+* [2] Foto del código de Mio Cid. De Zarateman - Treballo de qui la cargó, CC0, https://commons.wikimedia.org/w/index.php?curid=71740105  
 * [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 
 # Enlaces:
