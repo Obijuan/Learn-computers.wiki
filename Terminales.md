@@ -237,15 +237,6 @@ Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **s
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-14-carro.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
-### TODO
-
-
-
-
-
 El **salto de línea** consiste en mover los rodillos de sujección del papel para que el cursor apunte a la siguiente línea
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-15-carro.svg)  
@@ -253,6 +244,11 @@ El **salto de línea** consiste en mover los rodillos de sujección del papel pa
 Ahora el siguiente carácter se imprime justo debajo del de la línea superior, en la misma vertical
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-16-carro.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
+
+### TODO
 
 El proceso de impresión de mensajes con **caracteres diferentes** es similar. Lo que varía es la **colocación de las palancas**, y su geometría. Pero todas ellas **impactan** en **la posición actual del cursor**. Eso sí, sólo puede impactar una cada vez, o de lo contrario las palancas chocan entre sí y la máquina se bloquea
 
