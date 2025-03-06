@@ -80,6 +80,10 @@ El **mecanismo de estampación** es similar al de los [Sellos](https://es.wikipe
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-sello-01.svg)  
 
+En esta foto vemos más detalles. Observamos que el sello está en relieve: hay partes que sobresalen y otras que están hacia el interior. Las partes que sobresalen son las que reciben la tinta y son las que se imprimen en color azul (el de la tinta). Las zonas del interior no reciben tinta y por eso en el papel salen **en blanco**. También observamos que el sello y su impresión tienen una **simetría especular**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png) 
+
 🚧 TODO 🚧
 
 
@@ -91,13 +95,9 @@ En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos v
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-mensaje-impreso.png)  
 
-¿Cómo logramos esto? ¿Cómo conseguimos imprimir los caracteres con tinta sobre el papel, y que sean siempre los mismos? Una forma es utilizar **sellos**. Los sellos son unas superficies (normalmente de goma) que tienen en relieve el carácter, símbolo o dibujos que queremos **estampar** en un papel. El sello se moja en tinta y se estampa en el papel. La transferencia de tinta entre el sello y el papel se hace mediante **presión**
+¿Cómo logramos esto? ¿Cómo conseguimos imprimir los caracteres con tinta sobre el papel, y que sean siempre los mismos? 
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-sello-01.svg)  
-
-En esta foto vemos más detalles. Observamos que el sello está en relieve: hay partes que sobresalen y otras que están hacia el interior. Las partes que sobresalen son las que reciben la tinta y son las que se imprimen en color azul (el de la tinta). Las zonas del interior no reciben tinta y por eso en el papel salen **en blanco**. También observamos que el sello y su impresión tienen una **simetría especular**
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png)  
+ 
 
 Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos es mostrar mensajes formados por caracteres, creamos un **sello** para cada **letra**. Este sería el sello para la letra **L**. Está formado por el propio sello, que está en relieve y un **mango** para ejercer la presión y realizar la impresión
 
