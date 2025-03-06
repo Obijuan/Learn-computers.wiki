@@ -93,6 +93,19 @@ Para imprimir un único carácter, como por ejemplo la letra **L**, lo primero q
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
 
+Vemos que la **L** del sello está **al revés**, para que cuando se imprime salga en su posición correcta
+
+En estas imágenes se muestra el **proceso de impresión**: 
+
+1. Partimos del escenario inicial: con un papel y el sello
+2. Ponemos la tinta en el sello (apretando contra el tampón de tinta)
+3. Presionamos el sello contra el papel
+4. Retiramos el sello. La letra **L** se muestra, con la orientación correcta
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-08-sello-05.svg)  
+
+Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel, en posiciones diferentes
+
 🚧 TODO 🚧
 
 
@@ -112,16 +125,6 @@ Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
 
-Vemos que la **L** del sello está **al revés**, para que cuando se imprime salga en su posición correcta. En estas imágenes se muestra el proceso: 
-
-1. Partimos del escenario inicial: con un papel y el sello
-2. Ponemos la tinta en el sello (apretando contra el tampón de tinta)
-3. Presionamos el sello contra el papel
-4. Retiramos el sello. La letra **L** se muestra, con la orientación correcta
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-08-sello-05.svg)  
-
-Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel
 
 ¿Y cómo hacemos para imprimir el mensaje "HOLA"?. En este caso necesitamos tener **4 sellos**, uno para cada letra
 
