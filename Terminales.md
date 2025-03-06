@@ -180,12 +180,14 @@ Para realizar la impresión se necesita aplicar **tinta** sobre el sello que est
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-05-tinta.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
+### Cursor
 
-Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que sube y baja la cinta. Su misión también es la de tensar la cinta y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente
+Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que **sube y baja** la cinta. Su misión también es la de **tensar la cinta** y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-06-cursor.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Este es el mecanismo básico de impresión de un carácter. Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
 
