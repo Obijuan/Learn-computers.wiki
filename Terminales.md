@@ -109,12 +109,16 @@ Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la
 
 ## Imprimiendo una palabra
 
+Para imprimir una palabra bastaría con tener los **sellos** de **TODOS** sus caracteres, y realizar la estampación **secuencialmente**, carácter a carácter. Se comienza por el primer carácter, luego se coloca el siguiente a su derecha y así sucesivamente hasta completar la impresión
+
+Por ejemplo, si queremos imprimir el mensaje **HOLA** el mecanismo sería el siguiente:
+
+
+
 🚧 TODO 🚧
 
 
 # Imprimiendo caracteres sobre papel
-
-Lo que queremos es **Imprimir caracteres estándar** sobre el papel. Es decir, que todos los caracteres siempre se impriman de la misma forma. Por ejemplo, si queremos imprimir una **A**, queremos que siempre sea la misma **A**, y NO que cambie el estilo según la persona que lo imprime
 
 En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos veces. Los caracteres de ambas palabras son **exactamente iguales**, como es de esperar
 
