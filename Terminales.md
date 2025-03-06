@@ -292,6 +292,6 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * Terminal (wikipedia): https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica) 
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
 
-<! Referencias >
+<!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"
 [2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"
