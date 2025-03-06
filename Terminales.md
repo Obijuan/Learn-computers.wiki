@@ -10,6 +10,7 @@
   * [Imprimiendo una palabra](#imprimiendo-una-palabra)  
   * [Conceptos nuevos](#conceptos-nuevos)  
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
+  * [Principio de funcionamiento](#principio-de-funcionamiento)  
 
 🚧 TODO 🚧
 
