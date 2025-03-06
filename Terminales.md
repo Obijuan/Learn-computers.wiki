@@ -18,6 +18,7 @@
     * [Carro](#carro)  
   * [Impresión de 2 caracteres iguales](#impresi%C3%B3n-de-2-caracteres-iguales)  
   * [Retorno de carro y salto de línea](#retorno-de-carro-y-salto-de-l%C3%ADnea)  
+  * [Escritura de un mensaje](#escritura-de-un-mensaje)   
 
 🚧 TODO 🚧
 
