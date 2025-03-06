@@ -203,14 +203,6 @@ La misión del carro es **mover el papel** a **derecha** o **izquierda** para fi
 
 ## Impresión de 2 caracteres iguales
 
-(DEBUG)  
-🚧 TODO 🚧
-
-### TODO
-Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
-
-Esto se consigue porque 
-
 Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la **posición inferior**, y la panlanca en la **posición de reposo**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-08-mensaje-AA.svg)  
@@ -230,6 +222,14 @@ Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente cará
 En esta **animación** se muestra el proceso de impresión del **mensaje AA**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-12-mensaje-AA.gif)  
+
+(DEBUG)  
+🚧 TODO 🚧
+
+### TODO
+Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
+
+Esto se consigue porque 
 
 Los caracteres se van escribiendo de izquierda a derecha, mientras el carro se mueve de derecha a izquierda. Llega un momento en el que los 
 caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en el papel, y por tanto **ya no caben más**. El cursor se encuentra situado en el **extremo derecho** de la línea
