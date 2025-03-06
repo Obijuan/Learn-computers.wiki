@@ -12,6 +12,7 @@
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
   * [Principio de funcionamiento](#principio-de-funcionamiento)  
     * [Palanca de impacto](#palanca-de-impacto)  
+    * [Rodillos de sujección y arrastre del papel](#rodillos-de-sujecci%C3%B3n-y-arrastre-del-papel)  
 
 🚧 TODO 🚧
 
