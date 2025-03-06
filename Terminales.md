@@ -39,7 +39,7 @@ Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel.
 Otro gran invento de la humanidad fue apilar y agrupar estas páginas para formar un [códice](https://es.wikipedia.org/wiki/C%C3%B3dice). Es en realidad un **libro**, pero como está escrito a mano se denomina **códice**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-02-codice.jpg)  
-[2] Códice del Mio Cid. Fuente: Wikipedia  
+[Códice del Mio Cid][2]. Fuente: Wikipedia  
 
 En estos códices, a pesar de estar escritos a mano, se aprecian perfectamente los **caracteres**, las **líneas** y las **páginas**
 
@@ -282,10 +282,10 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 # Créditos
 
-[1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Esto es una prueba..."
+[1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"
+[2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"
 
-* [12] Foto del terminal Televideo 925. Dominio público, https://commons.wikimedia.org/w/index.php?curid=493141  
-* [2] Foto del código de Mio Cid. De Zarateman - Treballo de qui la cargó, CC0, https://commons.wikimedia.org/w/index.php?curid=71740105  
+
 * [3](De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público, https://commons.wikimedia.org/w/index.php?curid=68618)  
 * [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 
