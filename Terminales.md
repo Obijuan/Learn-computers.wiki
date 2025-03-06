@@ -14,7 +14,7 @@
 Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente las interfaces con los computadores son gráficas, sin embargo nos centraremos sólo en las **interfaces de texto**, y por tanto veremos los **terminales de texto**, que son los clásicos
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Intro-01-Terminal.jpg)  
-[Terminal Televideo 925][1] . Fuente: Wikipedia
+Foto: [Terminal Televideo 925][1] . Fuente: Wikipedia
 
 Frente al terminal se sitúa **el usuario** que **escribe comandos** a través del **teclado**. Estos comandos llegan al **ordenador**, que los ejecuta y envía los resultados en la **pantalla** de salida
 
@@ -39,7 +39,7 @@ Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel.
 Otro gran invento de la humanidad fue apilar y agrupar estas páginas para formar un [códice](https://es.wikipedia.org/wiki/C%C3%B3dice). Es en realidad un **libro**, pero como está escrito a mano se denomina **códice**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-02-codice.jpg)  
-[Códice del Mio Cid][2]. Fuente: Wikipedia  
+Foto: [Códice del Mio Cid][2]. Fuente: Wikipedia  
 
 En estos códices, a pesar de estar escritos a mano, se aprecian perfectamente los **caracteres**, las **líneas** y las **páginas**
 
