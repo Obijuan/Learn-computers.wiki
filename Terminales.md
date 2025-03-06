@@ -106,6 +106,8 @@ En estas imágenes se muestra el **proceso de impresión**:
 
 Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel, en posiciones diferentes
 
+## Imprimiendo una palabra
+
 🚧 TODO 🚧
 
 
