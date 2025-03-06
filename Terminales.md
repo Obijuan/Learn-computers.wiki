@@ -294,10 +294,10 @@ En este **esquema** se recopilan todas estas ideas:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-23-IO-esquema.svg)  
 
+### Mecanismo de impresión
+
 (DEBUG)  
 🚧 TODO 🚧
-
-### TODO
 
 Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, enlaces, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondiente
 
