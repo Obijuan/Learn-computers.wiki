@@ -223,18 +223,19 @@ En esta **animación** se muestra el proceso de impresión del **mensaje AA**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-12-mensaje-AA.gif)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
-### TODO
-Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
-
-Esto se consigue porque 
+## Impresión 2 líneas: Retorno de carro y salto de línea
 
 Los caracteres se van escribiendo de izquierda a derecha, mientras el carro se mueve de derecha a izquierda. Llega un momento en el que los 
 caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en el papel, y por tanto **ya no caben más**. El cursor se encuentra situado en el **extremo derecho** de la línea
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-13-carro.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
+
+### TODO
+
+
 
 Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **salto de línea** y **retorno de carro**. El **retorno de carro** consiste en llevar el carro hacia la derecha, de manera que el cursor se encuentre ahora en el **extremo izquierdo**, al comienzo de la línea actual
 
