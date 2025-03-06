@@ -67,7 +67,7 @@ Foto: [Página de códice][3] Fuente: Wikipedia
 
 Lo que nos interesa es **escribir caracteres estándares** más rápidamente. Con la caligrafía y los tipos de letra logramos la **estandarización**, pero NO la velocidad. Los códices siguen siendo obras de arte. Son copias únicas. Cada página escrita es una obra de arte, hecha a mano
 
-La solución llegó con [la imprenta](https://es.wikipedia.org/wiki/Imprenta), que nos permitió crear **copias** de los documentos escritos más rápidamente
+La solución llegó con [la imprenta](https://es.wikipedia.org/wiki/Imprenta), que nos permitió crear **copias** de los documentos escritos más rápidamente. Ahora los códices ya no son obras de arte, y pasan a llamarse **libros**. Pero en esta sesión NO estamos interesados en la imprenta ni la reproducción masiva de libros, sino en su **principio de funcionamiento**: la **estampación** de imágenes y texto sobre el papel
 
 
 🚧 TODO 🚧
