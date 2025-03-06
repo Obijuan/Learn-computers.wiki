@@ -8,7 +8,6 @@
   * [Mecanismo](#mecanismo)  
   * [Imprimiendo un carácter](#imprimiendo-un-car%C3%A1cter)  
   * [Imprimiendo una palabra](#imprimiendo-una-palabra)  
-* [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
 
 🚧 TODO 🚧
