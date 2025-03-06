@@ -315,6 +315,8 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-27-IO-tecla-palanca-anim.gif)  
 
+## Conceptos nuevos
+
 (DEBUG)  
 🚧 TODO 🚧
 
