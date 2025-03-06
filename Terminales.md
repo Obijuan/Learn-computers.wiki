@@ -139,11 +139,11 @@ En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven so
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-15-sellos-7.gif)  
 
-Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto**. La ventaja es, como hemos visto, que todos los caracteres salen iguales. Aunque es una técnica manual
-
-🚧 TODO 🚧
+Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto**. La ventaja es, como hemos visto, que todos los caracteres salen iguales. Aunque es una técnica manual, es el mismo principio de funcionamiento que usa **la máquina de escribir**
 
 # La máquina de escribir
+
+🚧 TODO 🚧
 
 Seguimos nuestro viaje hacia los terminales. Esta técnica de **impresión por impacto** es la que usan las **máquinas de escribir**. Con ellas podemos imprimir **caracteres estándares** e iguales sobre **un papel**. Pero este proceso de imprimir es más elaborado, y aunque es también **manual**, permite una **mayor velocidad**. Basta con apretar las teclas para generar el impacto sobre el papel, y obtener la impresión de los caracteres
 
