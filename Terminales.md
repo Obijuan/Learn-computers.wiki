@@ -16,6 +16,7 @@
     * [Cinta de tinta](#cinta-de-cinta)   
     * [Cursor](#cursor)  
     * [Carro](#carro)  
+  * [Impresión de 2 caracteres iguales](#impresi%C3%B3n-de-2-caracteres-iguales)  
 
 🚧 TODO 🚧
 
