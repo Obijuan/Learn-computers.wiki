@@ -50,7 +50,7 @@ En los códices de **Leonardo Da Vinci**, además del texto aparecen **dibujos**
 La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **letra diferente**. Lo que nos interesa es **estandarizar** la letra. Eso se consiguió mediante la [calibrafía](https://es.wikipedia.org/wiki/Caligraf%C3%ADa) y definiendo **tipos de letras**. Mediante la **caligrafía** las personas se ejercitan y aprenden a dibujar los caracteres de manera estándar. Los textos se hacen más claros y fáciles de leer
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-caligrafia.png)  
-[3] Fuente: Wikipedia
+Foto: [Página de códice][3] Fuente: Wikipedia
 
 # Estampado de caracteres
 
@@ -293,5 +293,6 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
 
 <!-- Referencias -->
-[1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"
-[2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"
+[1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
+[2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
+[3]: https://commons.wikimedia.org/w/index.php?curid=68618 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
