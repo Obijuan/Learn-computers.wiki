@@ -166,6 +166,8 @@ Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos *
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-03-palanca.svg)  
 
+### Rodillos de sujección y arrastre del papel
+
 (DEBUG)  
 🚧 TODO 🚧
 
