@@ -17,6 +17,7 @@
     * [Cursor](#cursor)  
     * [Carro](#carro)  
   * [Impresión de 2 caracteres iguales](#impresi%C3%B3n-de-2-caracteres-iguales)  
+  * [Impresión de 2 líneas: Retorno de carro y salto de línea](#impresi%C3%B3n-2-l%C3%ADneas-retorno-de-carro-y-salto-de-l%C3%ADnea)  
 
 🚧 TODO 🚧
 
