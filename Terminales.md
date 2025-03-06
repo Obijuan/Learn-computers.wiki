@@ -52,6 +52,14 @@ La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-caligrafia.png)  
 Foto: [Página de códice][3] Fuente: Wikipedia
 
+## Recapitulación de conceptos:
+
+* Carácter
+* Línea
+* Página
+* Tipo de letra
+
+
 # Estampado de caracteres
 
 
