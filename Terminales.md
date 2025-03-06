@@ -235,7 +235,7 @@ Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **s
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-14-carro.svg)  
 
-El **salto de línea** consiste en mover los rodillos de sujección del papel para que el cursor apunte a la siguiente línea
+El **salto de línea** consiste en mover los rodillos de sujección del papel para que el cursor apunte a la **siguiente línea**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-15-carro.svg)  
 
