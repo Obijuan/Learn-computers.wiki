@@ -84,9 +84,13 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png) 
 
-## Estampado de caracteres
+## Imprimiendo un carácter
 
-En el caso de la imprenta se utilizan **planchas** grandes, que imprimin una **página completa**. Sin embargo nosotros no estamos interesados en eso, sino en el **estampado individual** de cada carácter
+En el caso de la imprenta se utilizan **planchas** grandes, que imprimen una **página completa**. Sin embargo nosotros no estamos interesados en eso, sino en el **estampado individual** de cada carácter. Lo denominamos **impresión de un carácter**
+
+Para imprimir un único carácter, como por ejemplo la letra **L**, lo primero que necesitamos es crear un **sello** para esa letra. Está formado por el propio sello, que está en relieve y un **mango** para ejercer la presión y realizar la impresión
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
 
 🚧 TODO 🚧
 
