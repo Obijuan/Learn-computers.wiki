@@ -185,11 +185,11 @@ Para realizar la impresión se necesita aplicar **tinta** sobre el sello que est
 
 ### Cursor
 
-Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que **sube y baja** la cinta. Su misión también es la de **tensar la cinta** y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente
+Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente carácter**. Este cursor es el que **sube y baja** la cinta. Su misión también es la de **tensar la cinta** y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente. Este es el mecanismo básico de impresión de un carácter
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-06-cursor.svg)  
 
-Este es el mecanismo básico de impresión de un carácter
+El cursor tiene un **ancho fijo**. Por ello, todos los caracteres tiene también el **mismo ancho**. Es decir, que los sellos de las palancas tienen todos la misma anchura
 
 ### Carro
 
