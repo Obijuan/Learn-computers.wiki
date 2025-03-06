@@ -5,6 +5,7 @@
 * [Escritura manual](#escritura-manual)  
   * [Recapitulación de conceptos](#recapitulaci%C3%B3n-de-conceptos)  
 * [Estampado de caracteres](#estampado-de-caracteres)  
+  * [Mecanismo](#mecanismo)  
 * [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
 
