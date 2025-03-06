@@ -6,6 +6,7 @@
   * [Recapitulación de conceptos](#recapitulaci%C3%B3n-de-conceptos)  
 * [Estampado de caracteres](#estampado-de-caracteres)  
   * [Mecanismo](#mecanismo)  
+  * [Imprimiendo un carácter](#imprimiendo-un-car%C3%A1cter)  
 * [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
 
