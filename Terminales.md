@@ -48,7 +48,7 @@ En los códices de **Leonardo Da Vinci**, además del texto aparecen **dibujos**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-codice-da-vinci.svg)  
 
-La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **letra diferente**. Lo que nos interesa es **estandarizar** la letra. Eso se consiguió mediante la [calibrafía](https://es.wikipedia.org/wiki/Caligraf%C3%ADa) y definiendo **tipos de letras**. Mediante la **caligrafía** las personas se ejercitan y aprenden a dibujar los caracteres de manera estándar. Los textos se hacen más claros y fáciles de leer
+La escritura manual es **artesanal**. Además, cada uno de nosotros tiene una **letra diferente**. Lo que nos interesa es **estandarizar** la letra. Eso se consiguió mediante la [caligrafía](https://es.wikipedia.org/wiki/Caligraf%C3%ADa) y definiendo **tipos de letras**. Mediante la **caligrafía** las personas se ejercitan y aprenden a dibujar los caracteres de manera estándar. Los textos se hacen más claros y fáciles de leer
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-caligrafia.png)  
 Foto: [Página de códice][3] Fuente: Wikipedia
