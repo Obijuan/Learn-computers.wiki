@@ -84,6 +84,10 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png) 
 
+## Estampado de caracteres
+
+En el caso de la imprenta se utilizan **planchas** grandes, que imprimin una **página completa**. Sin embargo nosotros no estamos interesados en eso, sino en el **estampado individual** de cada carácter
+
 🚧 TODO 🚧
 
 
