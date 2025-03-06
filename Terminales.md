@@ -42,14 +42,13 @@ Otro gran invento de la humanidad fue apilar y agrupar estas páginas para forma
 
 En estos códices, a pesar de estar escritos a mano, se aprecian perfectamente los **caracteres**, las **líneas** y las **páginas**
 
-En los códices de **Leonardo Da Vinci**, además del texto aparecen dibujos. Podemos decir que en papel se pueden representar gráficos ademas de texto. Sin embargo, nosotros sólo nos centraremos en la **información textual**
+En los códices de **Leonardo Da Vinci**, además del texto aparecen **dibujos**. Podemos decir que en papel se pueden representar **gráficos** ademas de texto. Sin embargo, nosotros sólo nos centraremos en la **información textual**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-codice-da-vinci.svg)  
 
 🚧 TODO 🚧
 
 * Estandarización: Caligrafía
-* https://es.wikipedia.org/wiki/C%C3%B3dice
 * Concepto: Escribir instrucciones. Recibir respuesta.
 
 # Imprimiendo caracteres sobre papel
