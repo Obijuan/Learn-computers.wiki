@@ -38,16 +38,13 @@ Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel.
 Otro gran invento de la humanidad fue apilar y agrupar estas páginas para formar un [códice](https://es.wikipedia.org/wiki/C%C3%B3dice). Es en realidad un **libro**, pero como está escrito a mano se denomina **códice**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-02-codice.jpg)  
-[2] Códice del Mio Cid. Fuente: Wikipedia
+[2] Códice del Mio Cid. Fuente: Wikipedia  
 
+En estos códices, a pesar de estar escritos a mano, se aprecian perfectamente los **caracteres**, las **líneas** y las **páginas**
 
-
-
-Cuando se tienen varias **páginas** escritas  
 
 🚧 TODO 🚧
 
-* ¿Códices?
 * Estandarización: Caligrafía
 * https://es.wikipedia.org/wiki/C%C3%B3dice
 * Concepto: Escribir instrucciones. Recibir respuesta.
