@@ -176,12 +176,12 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
 
 ### Cinta de cinta
 
-(DEBUG)  
-🚧 TODO 🚧
-
-Pero... ¿y la tinta? ¿Cómo se aplica la tinta al carácter para que al impactar sobre el papel se imprima? Se coloca una **cinta entintada** entre el papel el carácter, de forma que el carácter golpea sobre esta cinta, en vez de directamente sobre el papel, y es la cinta la que produce la impresión. Cuando la palanca se mueve a la posición de impresión, la cinta sube, al retirarse a la posición de reposo baja
+Para realizar la impresión se necesita aplicar **tinta** sobre el sello que está en la palanca. Las máquinas de escribir lo hacen una manera muy ingeniosa. En vez de utilizar un **tampón** externo, tienen una **cinta entintada** situada entre el papel y el carácter, de forma la palanca golpea sobre esta cinta, en vez de directamente sobre el papel, y es la cinta la que produce la impresión. Cuando la palanca se mueve a la posición de impresión, la cinta sube. Al retirarse a la posición de reposo, baja
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-05-tinta.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente caraćter**. Este cursor es el que sube y baja la cinta. Su misión también es la de tensar la cinta y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente
 
