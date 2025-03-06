@@ -187,10 +187,15 @@ Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde i
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-06-cursor.svg)  
 
+Este es el mecanismo básico de impresión de un carácter
+
+### Carro
+
 (DEBUG)  
 🚧 TODO 🚧
 
-Este es el mecanismo básico de impresión de un carácter. Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
+### TODO
+Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
 
 Esto se consigue porque la máquina de escribir está formada por **dos partes independientes** con movimiento relativo entre ellas. Por un lado tenemos el **carro**, que es el que lleva los **cilindros** de sujección del papel, y por otro lado **el cuerpo** de la máquina
 
