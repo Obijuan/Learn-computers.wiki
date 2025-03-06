@@ -58,6 +58,8 @@ Foto: [Página de códice][3] Fuente: Wikipedia
 * Línea
 * Página
 * Tipo de letra
+* Anchura en caracteres
+* Altura en caracteres
 
 
 # Estampado de caracteres
