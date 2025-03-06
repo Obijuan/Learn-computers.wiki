@@ -243,6 +243,8 @@ Ahora el siguiente carácter se imprime justo debajo del de la línea superior, 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-16-carro.svg)  
 
+## Escritura de un mensaje
+
 (DEBUG)  
 🚧 TODO 🚧
 
