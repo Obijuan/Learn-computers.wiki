@@ -200,6 +200,8 @@ El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cue
 
 La misión del carro es **mover el papel** a **derecha** o **izquierda** para fijar la posición donde se imprimirá el **siguiente carácter**
 
+## Impresión de 2 caracteres iguales
+
 (DEBUG)  
 🚧 TODO 🚧
 
