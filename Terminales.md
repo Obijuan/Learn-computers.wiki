@@ -13,6 +13,7 @@
   * [Principio de funcionamiento](#principio-de-funcionamiento)  
     * [Palanca de impacto](#palanca-de-impacto)  
     * [Rodillos de sujección y arrastre del papel](#rodillos-de-sujecci%C3%B3n-y-arrastre-del-papel)  
+    * [Cinta de tinta](#cinta-de-cinta)   
 
 🚧 TODO 🚧
 
