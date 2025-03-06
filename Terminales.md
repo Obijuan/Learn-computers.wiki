@@ -152,7 +152,7 @@ Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto
 La máquina de escribir permite **imprimir mensajes** en papel utilizando **caracteres estándares**. La ventaja es que cada carácter se imprime siempre **EXACTAMENTE IGUAL**, y por tanto los mensaje salen siempre iguales. Ya no es necesario que el usuario sepa caligrafía, sino que basta con que apriete **teclas**. Aunque este proceso también es manual, permite **mayor velodiad** de escritura. Sobre todo si el usuario sabe **mecanografía**, y por tanto tiene memorizadas las posiciones de las teclas
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-01.jpg)  
-(Fuente: Wikipedia [1]: Máquina de escribir Underwood n.º 3 de carro ancho, fabricada en 1929 con teclado español)  
+Foto: [Máquina de escribir Underwood nº 3][4] de carro ancho. Fabricada en 1929 con teclado españo. Fuente: Wikipedia
 
 🚧 TODO 🚧
 
@@ -318,7 +318,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * [1] Foto del terminal Televideo 925. Dominio público. https://commons.wikimedia.org/w/index.php?curid=493141
 * [2] De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público. https://commons.wikimedia.org/w/index.php?curid=71740105
 * [3] De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público, https://commons.wikimedia.org/w/index.php?curid=68618  
-* [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
+* [4] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 
 # Enlaces:
 
@@ -329,3 +329,4 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
 [2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
 [3]: https://commons.wikimedia.org/w/index.php?curid=68618 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
+[4]: https://commons.wikimedia.org/w/index.php?curid=17789085 "Foto de máquina de escribir. By Brass hat - Own work, CC0"
