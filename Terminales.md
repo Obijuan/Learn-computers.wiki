@@ -277,11 +277,7 @@ En esta **animación** vemos el funcionamiento:
 
 Es importante observar que TODOS los caracteres tienen el mismo tamaño. Esto es lo que se conoce como **fuentes monoespacio**: Todos los caracteres, incluido el espacio, ocupan el mismo ancho. Es decir, que las placas que llevan el relieve de los caracteres tienen todos el mismo ancho. Y también el movimiento del carro hacia la izquierda es SIEMPRE de la misma distancia: un carácter
 
-(DEBUG)  
-🚧 TODO 🚧
-
-### TODO
-
+## Entradas y Salidas de la máquina
 
 En la máquina de escribir ya podemos detectar los elementos de **entrada** y **salida**. La entrada son las **teclas**, que el usuario pulsa ejerciendo una **fuerza mecánica** sobre ellas. La salida es el **papel** con los **caracteres impresos**. Para generar esa salida, hay **3 acciones de salida**, que llamamos **actuaciones**:
 
@@ -296,6 +292,11 @@ Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la te
 En este **esquema** se recopilan todas estas ideas:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-23-IO-esquema.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
+
+### TODO
 
 Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, enlaces, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondiente
 
