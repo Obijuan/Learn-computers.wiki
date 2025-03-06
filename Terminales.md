@@ -277,7 +277,7 @@ En esta **animación** vemos el funcionamiento:
 
 Es importante observar que TODOS los caracteres tienen el mismo tamaño. Esto es lo que se conoce como **fuentes monoespacio**: Todos los caracteres, incluido el espacio, ocupan el mismo ancho. Es decir, que las placas que llevan el relieve de los caracteres tienen todos el mismo ancho. Y también el movimiento del carro hacia la izquierda es SIEMPRE de la misma distancia: un carácter
 
-## Entradas y Salidas de la máquina
+## Entradas y Salidas  
 
 En la máquina de escribir ya podemos detectar los elementos de **entrada** y **salida**. La entrada son las **teclas**, que el usuario pulsa ejerciendo una **fuerza mecánica** sobre ellas. La salida es el **papel** con los **caracteres impresos**. Para generar esa salida, hay **3 acciones de salida**, que llamamos **actuaciones**:
 
