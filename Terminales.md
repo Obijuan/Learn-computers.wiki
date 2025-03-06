@@ -192,17 +192,21 @@ Este es el mecanismo básico de impresión de un carácter
 
 ### Carro
 
+La máquina de escribir está formada por **dos partes independientes** con movimiento relativo entre ellas. Por un lado tenemos el **carro**, que es el que lleva los **rodillos** de sujección del papel, y por otro lado **el cuerpo** de la máquina
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-07-base-carro.svg)  
+
+El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cuerpo** de la máquina. La cinta y el **cursor** están en el cuerpo de la máquina, por tanto NO se mueven
+
+La misión del carro es **mover el papel** a **derecha** o **izquierda** para fijar la posición donde se imprimirá el **siguiente carácter**
+
 (DEBUG)  
 🚧 TODO 🚧
 
 ### TODO
 Ahora vamos a ver cómo se imprimen dos caracteres seguidos iguales. Nos falta un último mecanismo: movimiento horizontal para que los caracteres se impriman uno a la derecha del otro, y no se sobre-impriman en el mismo lugar
 
-Esto se consigue porque la máquina de escribir está formada por **dos partes independientes** con movimiento relativo entre ellas. Por un lado tenemos el **carro**, que es el que lleva los **cilindros** de sujección del papel, y por otro lado **el cuerpo** de la máquina
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-07-base-carro.svg)  
-
-El **carro** es móvil, y se mueve a izquierda y a derecha con respecto al **cuerpo** de la máquina. La cinta y el **cursor** están en el cuerpo de la máquina, por tanto NO se mueven 
+Esto se consigue porque 
 
 Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la **posición inferior**, y la panlanca en la **posición de reposo**
 
