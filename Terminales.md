@@ -318,12 +318,21 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 ## Conceptos nuevos
 
+* Cursor
+* Retorno de carro
+* Salto de línea
+
+# Máquina de escribir elétrica
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Máquina de escribir: Asociación mecánica entre tecla (entrada) y salida (impacto en papel)
-  * Conceptos: Cursor, posición, espacio, carro, retorno de carro, salto de línea
-* Máquina de escribir eléctrica (Asociación entre tecla y actuador: electrónica)
+* (Asociación entre tecla y actuador: electrónica)
+
+(DEBUG)  
+🚧 TODO 🚧
+
+# TODO
 * Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
   * Comunicación entre máquinas
 * Teletipo se puede conectar a computador: Su primer periférico
