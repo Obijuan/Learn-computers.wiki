@@ -157,16 +157,14 @@ Foto: [Máquina de escribir Underwood nº 3][4] de carro ancho. Fabricada en 192
 
 ## Principio de funcionamiento
 
-🚧 TODO 🚧
-
-Esta técnica de **impresión por impacto** es la que usan las **máquinas de escribir**. Con ellas podemos imprimir **caracteres estándares** e iguales sobre **un papel**. Pero este proceso de imprimir es más elaborado, y aunque es también **manual**, permite una **mayor velocidad**. Basta con apretar las teclas para generar el impacto sobre el papel, y obtener la impresión de los caracteres
-
-
-No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
+Las máquinas de escribir utilizan la técnica de **Impresión por impacto**, similar a la de los sellos. No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
 
 Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos **en relieve** (y con simetría de espejo, igual que los sellos) que están unidos a una **palanca** que lo hace moverse adelante y atrás, alrededor de un **eje**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-03-palanca.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su parte superior (rodillo 2) para sujetar el papel. La palanca con el carácter a imprimir tiene **dos posiciones**: Una es la de **impacto** situada sobre el papel y la otra es la de **reposo**. Cuando el usuario aprieta la tecla asociada a ese carácter, se mueve desde la posición de reposo a la de impacto. Al dejar de apretar la tecla, retorna a la de reposo
 
