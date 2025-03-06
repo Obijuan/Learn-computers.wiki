@@ -20,6 +20,7 @@
   * [Retorno de carro y salto de línea](#retorno-de-carro-y-salto-de-l%C3%ADnea)  
   * [Escritura de un mensaje](#escritura-de-un-mensaje)   
   * [Salida de la máquina](#salida-de-la-m%C3%A1quina)  
+  * [Entradas y salidas](#entradas-y-salidas)  
 
 🚧 TODO 🚧
 
