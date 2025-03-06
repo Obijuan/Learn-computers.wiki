@@ -176,7 +176,7 @@ El **papel** lo mueve un **rodillo** (rodillo 1) que tiene otro rodillo en su pa
 
 ### Cinta de cinta
 
-Para realizar la impresión se necesita aplicar **tinta** sobre el sello que está en la palanca. Las máquinas de escribir lo hacen de una manera muy ingeniosa. En vez de utilizar un **tampón** externo, tienen una **cinta entintada** situada entre el papel y el carácter, de forma la palanca golpea sobre esta cinta, en vez de directamente sobre el papel, y es la cinta la que produce la impresión. Cuando la palanca se mueve a la posición de impresión, la cinta sube. Al retirarse a la posición de reposo, baja
+Para realizar la impresión se necesita aplicar **tinta** sobre el sello que está en la palanca. Las máquinas de escribir lo hacen de una manera muy ingeniosa. En vez de utilizar un **tampón** externo, tienen una **cinta entintada** situada entre el **papel** y el **sello**, de forma que la palanca golpea sobre esta cinta, en vez de directamente sobre el papel, y es la cinta la que produce la impresión. Cuando la palanca se mueve a la posición de impresión, la cinta sube. Al retirarse a la posición de reposo, baja
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-05-tinta.svg)  
 
