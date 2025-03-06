@@ -22,6 +22,7 @@
     * [Esquema de impresión](#esquema-de-impresi%C3%B3n)  
   * [Entradas y salidas](#entradas-y-salidas)  
     * [Mecanismo de impresión](#mecanismo-de-impresi%C3%B3n)   
+  * [Conceptos nuevos](#conceptos-nuevos-1)  
 
 🚧 TODO 🚧
 
