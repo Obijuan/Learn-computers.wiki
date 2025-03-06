@@ -224,7 +224,7 @@ En esta **animación** se muestra el proceso de impresión del **mensaje AA**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-12-mensaje-AA.gif)  
 
-## Impresión 2 líneas: Retorno de carro y salto de línea
+## Retorno de carro y salto de línea
 
 Los caracteres se van escribiendo de izquierda a derecha, mientras el carro se mueve de derecha a izquierda. Llega un momento en el que los 
 caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en el papel, y por tanto **ya no caben más**. El cursor se encuentra situado en el **extremo derecho** de la línea
