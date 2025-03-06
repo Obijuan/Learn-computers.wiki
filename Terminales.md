@@ -140,6 +140,12 @@ En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven so
 
 Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto**. La ventaja es, como hemos visto, que todos los caracteres salen iguales. Aunque es una técnica manual, es el mismo principio de funcionamiento que usa **la máquina de escribir**
 
+## Conceptos nuevos
+
+* Impresión de un carácter
+* Impresión de un mensaje
+* Impresión por impacto
+
 # La máquina de escribir
 
 🚧 TODO 🚧
