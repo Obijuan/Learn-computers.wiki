@@ -3,6 +3,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Escritura manual](#escritura-manual)  
+* [Estampado de caracteres](#estampado-de-caracteres)  
 * [Imprimiendo caracteres sobre papel](#imprimiendo-caracteres-sobre-papel)  
 * [La máquina de escribir](#la-m%C3%A1quina-de-escribir)  
 
