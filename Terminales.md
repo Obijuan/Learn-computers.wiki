@@ -119,13 +119,6 @@ En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos v
 
 ¿Cómo logramos esto? ¿Cómo conseguimos imprimir los caracteres con tinta sobre el papel, y que sean siempre los mismos? 
 
- 
-
-Vamos a profundizar más sobre esta idea de **estampado**. Como lo que queremos es mostrar mensajes formados por caracteres, creamos un **sello** para cada **letra**. Este sería el sello para la letra **L**. Está formado por el propio sello, que está en relieve y un **mango** para ejercer la presión y realizar la impresión
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-07-sello-04.svg)  
-
-
 ¿Y cómo hacemos para imprimir el mensaje "HOLA"?. En este caso necesitamos tener **4 sellos**, uno para cada letra
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-09-sellos-01.png)  
