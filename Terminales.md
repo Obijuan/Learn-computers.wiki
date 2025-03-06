@@ -157,7 +157,9 @@ Foto: [Máquina de escribir Underwood nº 3][4] de carro ancho. Fabricada en 192
 
 ## Principio de funcionamiento
 
-Las máquinas de escribir utilizan la técnica de **Impresión por impacto**, similar a la de los sellos. No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
+Las máquinas de escribir utilizan la técnica de **Impresión por impacto**, similar a la de los sellos. No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**, y los **elementos principales**
+
+### Palanca de impacto
 
 Los sellos del apartado anterior son ahora **pequeños caracteres** metálicos **en relieve** (y con simetría de espejo, igual que los sellos) que están unidos a una **palanca** que lo hace moverse adelante y atrás, alrededor de un **eje**
 
