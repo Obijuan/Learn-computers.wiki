@@ -310,7 +310,7 @@ La tecla está situada sobre una pieza en forma de **U** con un **segundo eje** 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-25-IO-tecla.svg)  
 
-En esta figura se muestra la **interacción** entre ambos mecanismos. Al apretar la tecla, la pieza en **U** bascula lo que genera que su parte izquierda empuje la palanca, llevándola a la posición de impresión del carácter. Al soltar el botón el sistema vuelve a su posición de reposo gracias al **muelle de recuperación** que se encarga de tirar de la palanca hacia abajo y esta a su vez hace bascular la pieza en **U** a su posición de reposo
+En esta figura se muestra la **interacción** entre ambos mecanismos. Al apretar la tecla, la pieza en **U** bascula, lo que genera que su parte izquierda empuje la palanca, llevándola a la posición de impresión del carácter. Al soltar el botón el sistema vuelve a su posición de reposo gracias al **muelle de recuperación** que se encarga de tirar de la palanca hacia abajo y esta a su vez hace bascular la pieza en **U** a su posición de reposo
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-26-IO-tecla-palanca.svg)  
 
