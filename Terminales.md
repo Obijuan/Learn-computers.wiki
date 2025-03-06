@@ -282,9 +282,9 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 # Créditos
 
-[1]: https://commons.wikimedia.org/w/index.php?curid=493141   Esto es una prueba...
+[1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Esto es una prueba..."
 
-* [1] Foto del terminal Televideo 925. Dominio público, https://commons.wikimedia.org/w/index.php?curid=493141  
+* [12] Foto del terminal Televideo 925. Dominio público, https://commons.wikimedia.org/w/index.php?curid=493141  
 * [2] Foto del código de Mio Cid. De Zarateman - Treballo de qui la cargó, CC0, https://commons.wikimedia.org/w/index.php?curid=71740105  
 * [3](De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público, https://commons.wikimedia.org/w/index.php?curid=68618)  
 * [1] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
