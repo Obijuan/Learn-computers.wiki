@@ -149,14 +149,16 @@ Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto
 
 # La máquina de escribir
 
-La máquina de escribir permite **imprimir mensajes** en papel utilizando **caracteres estándares**. La ventaja es que cada carácter se imprime siempre **EXACTAMENTE IGUAL**, y por tanto los mensaje salen siempre iguales. Ya no es necesario que el usuario sepa caligrafía, sino que basta con que apriete **teclas**. Aunque este proceso también es manual, permite **mayor velodiad** de escritura. Sobre todo si el usuario sabe **mecanografía**, y por tanto tiene memorizadas las posiciones de las teclas
+La [máquina de escribir](https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir) permite **imprimir mensajes** en papel utilizando **caracteres estándares**. La ventaja es que cada carácter se imprime siempre **EXACTAMENTE IGUAL**, y por tanto los mensaje salen siempre iguales. Ya no es necesario que el usuario sepa caligrafía, sino que basta con que apriete **teclas**. Aunque este proceso también es manual, permite **mayor velodiad** de escritura. Sobre todo si el usuario sabe **mecanografía**, y por tanto tiene memorizadas las posiciones de las teclas
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-01.jpg)  
 Foto: [Máquina de escribir Underwood nº 3][4] de carro ancho. Fabricada en 1929 con teclado españo. Fuente: Wikipedia
 
+## Principio de funcionamiento
+
 🚧 TODO 🚧
 
-Seguimos nuestro viaje hacia los terminales. Esta técnica de **impresión por impacto** es la que usan las **máquinas de escribir**. Con ellas podemos imprimir **caracteres estándares** e iguales sobre **un papel**. Pero este proceso de imprimir es más elaborado, y aunque es también **manual**, permite una **mayor velocidad**. Basta con apretar las teclas para generar el impacto sobre el papel, y obtener la impresión de los caracteres
+Esta técnica de **impresión por impacto** es la que usan las **máquinas de escribir**. Con ellas podemos imprimir **caracteres estándares** e iguales sobre **un papel**. Pero este proceso de imprimir es más elaborado, y aunque es también **manual**, permite una **mayor velocidad**. Basta con apretar las teclas para generar el impacto sobre el papel, y obtener la impresión de los caracteres
 
 
 No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**
