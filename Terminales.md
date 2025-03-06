@@ -111,22 +111,7 @@ Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la
 
 Para imprimir una palabra bastaría con tener los **sellos** de **TODOS** sus caracteres, y realizar la estampación **secuencialmente**, carácter a carácter. Se comienza por el primer carácter, luego se coloca el siguiente a su derecha y así sucesivamente hasta completar la impresión
 
-Por ejemplo, si queremos imprimir el mensaje **HOLA** el mecanismo sería el siguiente:
-
-
-
-🚧 TODO 🚧
-
-
-# Imprimiendo caracteres sobre papel
-
-En esta foto vemos un ejemplo. Hemos impreso en papel el mensaje **HOLA**, dos veces. Los caracteres de ambas palabras son **exactamente iguales**, como es de esperar
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-03-mensaje-impreso.png)  
-
-¿Cómo logramos esto? ¿Cómo conseguimos imprimir los caracteres con tinta sobre el papel, y que sean siempre los mismos? 
-
-¿Y cómo hacemos para imprimir el mensaje "HOLA"?. En este caso necesitamos tener **4 sellos**, uno para cada letra
+Por ejemplo, si queremos imprimir el mensaje **HOLA** necesitamos tener **4 sellos**, uno para cada letra
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-09-sellos-01.png)  
 
@@ -155,6 +140,8 @@ En esta **Animación** vemos el proceso completo. Aunque los sellos se mueven so
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-15-sellos-7.gif)  
 
 Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto**. La ventaja es, como hemos visto, que todos los caracteres salen iguales. Aunque es una técnica manual
+
+🚧 TODO 🚧
 
 # La máquina de escribir
 
