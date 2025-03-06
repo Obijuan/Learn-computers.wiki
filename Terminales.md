@@ -231,6 +231,12 @@ caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-13-carro.svg)  
 
+🚧 Nota: Modificar figura: cursor fuera del papel
+
+Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **salto de línea** y **retorno de carro**. El **retorno de carro** consiste en llevar el carro hacia la derecha, de manera que el cursor se encuentre ahora en el **extremo izquierdo**, al comienzo de la línea actual
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-14-carro.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
@@ -238,9 +244,7 @@ caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en 
 
 
 
-Para seguir escribiendo hay que realizar **dos operaciones** que denominamos **salto de línea** y **retorno de carro**. El **retorno de carro** consiste en llevar el carro hacia la derecha, de manera que el cursor se encuentre ahora en el **extremo izquierdo**, al comienzo de la línea actual
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-14-carro.svg)  
 
 El **salto de línea** consiste en mover los rodillos de sujección del papel para que el cursor apunte a la siguiente línea
 
