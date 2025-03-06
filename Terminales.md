@@ -25,7 +25,7 @@ En esta sesión vamos a realizar un **viaje** hacia los terminales, partiendo de
 
 # Escritura manual
 
-El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque permitió plasmar el **conocimiento** en elementos externos a nuestra mente, y poder así **almacenarlos**, y **transmitirlos** a las siguientes generaciones
+El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque permitió plasmar el **conocimiento** en elementos externos a la mente, y poder así **almacenarlos**, y **transmitirlos** a las siguientes generaciones
 
 Los **soportes** donde escribir fueron evolucionando hasta llegar al **papel** y la **tinta**. Aquí es donde comenzamos nuestro viaje. El problema a resolver es cómo plasmar **símbolos** y **caracteres** en un papel. Una vez en ese soporte, ya se pueden **almacenar**, **transportar** y **leer**
 
