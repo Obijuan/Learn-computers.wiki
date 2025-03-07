@@ -331,11 +331,7 @@ Las **máquinas de escribir eléctricas** son funcionalmente iguales a las mecá
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-01-intro.svg)  
 
-Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes **actuadores**: palancas de golpeo, movimiento del cursor arriba, abajo y movimiento del carro hacia la izquierda. El usuario aprieta una tecla con **suavidad** y se genera el impacto correspondiente. El resultado de esto es que estas máquinas funcionan **más rápidamente** y son mucho más cómodas para el usaurio
-
-
-
-
+Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes **actuadores**: palancas de golpeo, movimiento del cursor arriba, abajo y movimiento del carro hacia la izquierda. El usuario aprieta una tecla con **suavidad** y se genera el impacto correspondiente. El resultado de esto es que estas máquinas funcionan **más rápidamente** y son mucho **más cómodas** para el usaurio
 
 
 (DEBUG)  
