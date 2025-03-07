@@ -348,16 +348,13 @@ Si quieres conocer más detalles sobre las entradas digitales tienes más inform
 
 Si este pulso lo interpretamos dentro del contexto de **la lógica digital**, en realidad lo que tenemos es **un bit de información** para cada tecla. Cuando la tecla está en reposo se lee el **bit 0**. Cuando la tecla se aprieta se genera el **bit 1**
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-03-teclado-bit.svg)  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
 
-
-
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-03-teclado-bit.svg)  
-
-* Cuaderno técnico 10: Entradas y pulsadores
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores
 
 lo que genera un impulso eléctrico que es **procesado** por un circuito controlador que acciona el actuador correspondiente para mover la palanca asociada a la tecla y realizar el impacto
 
