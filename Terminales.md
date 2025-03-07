@@ -342,7 +342,7 @@ Cada tecla funciona igual que los **interruptores eléctricos**. Al pulsarla lo 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
 
-El circuito que se muestra es el genérico usado para un pulsador típico. Está alimentado por una **tensión positiva VCC**, que típicamente es de 5v ó 3.3v en los circuitos digitales actuales (pero podría ser cualquier otra tensión). El negativo es **GND**. Se utiliza una **resistencia de pull-up** para obtener la tensión **GND** o **VCC** según que el pulsador esté apretado o no
+El circuito que se muestra es el genérico usado para un **pulsador** típico. Está alimentado por una **tensión positiva VCC**, que típicamente es de 5v ó 3.3v en los circuitos digitales actuales (pero podría ser cualquier otra tensión). El negativo es **GND**. Se utiliza una **resistencia de pull-up** para obtener la tensión **GND** o **VCC** según que el pulsador esté apretado o no
 
 Si quieres conocer más detalles sobre las entradas digitales tienes más información en [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 
