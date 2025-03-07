@@ -339,6 +339,10 @@ Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes
 (DEBUG)  
 🚧 TODO 🚧
 
+https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg
+
+
+
 lo que genera un impulso eléctrico que es **procesado** por un circuito controlador que acciona el actuador correspondiente para mover la palanca asociada a la tecla y realizar el impacto
 
 por contra, 
