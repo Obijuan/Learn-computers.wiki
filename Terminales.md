@@ -354,8 +354,14 @@ En esta **animación** se muestra gráficamente el funcionamiento
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-04-teclado-bit-anim.gif)  
 
+La salida de cada tecla es ahora un número, de 1 bit. Los bits de todas las teclas del teclado se codifican en un **número**, asignado a esa tecla. Así, la salida del circuito del teclado es un número: el **código de la tecla** 
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-05-teclado.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
+
+
 
 
 lo que genera un impulso eléctrico que es **procesado** por un circuito controlador que acciona el actuador correspondiente para mover la palanca asociada a la tecla y realizar el impacto
