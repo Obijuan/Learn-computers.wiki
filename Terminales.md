@@ -350,7 +350,9 @@ Si este pulso lo interpretamos dentro del contexto de **la lógica digital**, en
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-03-teclado-bit.svg)  
 
+En esta **animación** se muestra gráficamente el funcionamiento
 
+(Animación)  
 
 (DEBUG)  
 🚧 TODO 🚧
