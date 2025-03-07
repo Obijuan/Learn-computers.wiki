@@ -344,8 +344,9 @@ Cada tecla funciona igual que los **interruptores eléctricos**. Al pulsarla se 
 
 El circuito que se muestra es el genérico usado para un **pulsador** típico. Está alimentado por una **tensión positiva VCC**, que típicamente es de 5v ó 3.3v en los circuitos digitales actuales (pero podría ser cualquier otra tensión). El negativo es **GND**. Se utiliza una **resistencia de pull-up** para obtener la tensión **GND** o **VCC** según que el pulsador esté apretado o no
 
-Si quieres conocer más detalles sobre las entradas digitales tienes más información en [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
+Si quieres conocer más detalles sobre las entradas digitales tienes más información en el [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 
+Si este pulso lo interpretamos dentro del contexto de **la lógica digital**, en realidad lo que tenemos es **un bit de información** para cada tecla. Cuando la tecla está en reposo se lee el **bit 0**. Cuando la tecla se aprieta se genera el **bit 1**
 
 
 (DEBUG)  
