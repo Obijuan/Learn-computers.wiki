@@ -329,6 +329,8 @@ Las máquinas de escribir son **mecánicas**. Esto significa que la **energía**
 
 Las **máquinas de escribir eléctricas** son funcionalmente iguales a las mecánicas, con las mismas acciones: Impacto de la palanca, movimiento del cursor arriba-abajo, y desplazamiento del carro a la izquierda. Los elementos son los mismos: Carro, teclado, rodillo, papel, cursor... En estas imágenes lo podemos comprobar para la máquina de escribir eléctrica **modelo Olivetti TEKNE 3**
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-01-intro.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
