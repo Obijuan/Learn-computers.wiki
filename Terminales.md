@@ -23,7 +23,7 @@
   * [Entradas y salidas](#entradas-y-salidas)  
     * [Mecanismo de impresión](#mecanismo-de-impresi%C3%B3n)   
   * [Conceptos nuevos](#conceptos-nuevos-1)  
-* [Máquina de escribir eléctrica](#m%C3%A1quina-de-escribir-el%C3%A9trica)  
+* [Máquina de escribir eléctrica](#m%C3%A1quina-de-escribir-el%C3%A9ctrica)  
 
 🚧 TODO 🚧
 
@@ -323,7 +323,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * Retorno de carro
 * Salto de línea
 
-# Máquina de escribir elétrica
+# Máquina de escribir eléctrica
 
 Las máquinas de escribir son **mecánicas**. Esto significa que la **energía** para accionar las palancas e imprimir los caracteres proviene directamente de la **pulsación de teclas**. Es el usuario el que aplica una **fuerza** sobre la tecla, que se **transmite** al sistema de impacto a través de los **mecanismos internos**. Para que se produzca correctamente esta transmisión hay que apretar la tecla relativamente con fuerza, y hay que hundirla mucho
 
