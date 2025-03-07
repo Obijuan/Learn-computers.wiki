@@ -338,7 +338,7 @@ Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes
 
 El teclado de la máquina de escribir eléctrica se comporta de **manera similar** a la tradicional: Cuando el usuario aprieta una tecla, se realiza la impresión del carácter en el papel, y el carro se mueve un carácter a la izquierda para que el cursor apunte a la siguiente posición, sin embargo ahora la **fuerza** de presión ejercida por el usuario NO se transmite mecánicamente, sino **eléctricamente**
 
-Cada tecla funciona igual que los **interruptores eléctricos**. Al pulsarla lo que hace se hace es que se **cierra un circuito** y se obtiene una **tensión** en un **cable de entrada** (indicado como **In** en la figura). Al dejar de apretar la tecla, esta vuelve a su posición original gracias a un **muelle** de recuperación, lo que provoca que el circuito se abra y la tensión del cable de entrada cambie. El resultado es que la pulsación de la tecla provoca **un pulso eléctrico** en el cable
+Cada tecla funciona igual que los **interruptores eléctricos**. Al pulsarla se **cierra un circuito** y se obtiene una **tensión** en un **cable de entrada** (indicado como **In** en la figura). Al dejar de apretar la tecla, esta vuelve a su posición original gracias a un **muelle** de recuperación, lo que provoca que el circuito se abra y la tensión del cable de entrada cambie. El resultado es que la pulsación de la tecla provoca **un pulso eléctrico** en el cable
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
 
