@@ -24,6 +24,7 @@
     * [Mecanismo de impresión](#mecanismo-de-impresi%C3%B3n)   
   * [Conceptos nuevos](#conceptos-nuevos-1)  
 * [Máquina de escribir eléctrica](#m%C3%A1quina-de-escribir-el%C3%A9ctrica)  
+  * [Teclado de entrada](#teclado-de-entrada)  
 
 🚧 TODO 🚧
 
