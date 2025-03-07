@@ -336,8 +336,12 @@ Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes
 
 ## Teclado de entrada
 
+
+
 (DEBUG)  
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
 
