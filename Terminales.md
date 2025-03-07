@@ -358,6 +358,8 @@ La salida de cada tecla es ahora un número, de 1 bit. Los bits de todas las tec
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-05-teclado.svg)  
 
+## Impresión de salida
+
 (DEBUG)  
 🚧 TODO 🚧
 
