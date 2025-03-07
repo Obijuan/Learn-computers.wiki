@@ -344,7 +344,6 @@ por contra,
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://www.facebook.com/marketplace/item/880226649169799/  
 * (Asociación entre tecla y actuador: electrónica)
 
 (DEBUG)  
