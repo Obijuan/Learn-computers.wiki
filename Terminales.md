@@ -343,7 +343,7 @@ Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-02-teclado.svg)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-03-teclado-bit.svg)  
 
 * Cuaderno técnico 10: Entradas y pulsadores
 https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores
