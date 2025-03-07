@@ -375,6 +375,7 @@ por contra,
 🚧 TODO 🚧
 
 * (Asociación entre tecla y actuador: electrónica)
+* Tecla ENTER
 
 (DEBUG)  
 🚧 TODO 🚧
