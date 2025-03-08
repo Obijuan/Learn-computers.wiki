@@ -369,12 +369,13 @@ En esta **animación** vemos su funcionamiento
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-07-palanca-anim.gif)  
 
-(DEBUG)  
-🚧 TODO 🚧
+Dado que tenemos una palanca por cada carácter a imprimir, la información que recibe el actuador es en realidad un **código de carácter**, y a partir de ese número acciona la palanca correspondiente. Ese número llega por el bus **Car**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-08-palancas.svg)  
 
-* Palanca a mover determinada por un código de carácter (Dibujo)  
+(DEBUG)  
+🚧 TODO 🚧
+
 * Otro actuador: Movimiento cursor arriba-abajo
 * Otro actuador: Movimiento carro izquierda, derecha, retorno de carro
 * Otro atuador: Salto de línea
