@@ -372,6 +372,8 @@ En esta **animación** vemos su funcionamiento
 (DEBUG)  
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-08-palancas.svg)  
+
 * Palanca a mover determinada por un código de carácter (Dibujo)  
 * Otro actuador: Movimiento cursor arriba-abajo
 * Otro actuador: Movimiento carro izquierda, derecha, retorno de carro
