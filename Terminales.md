@@ -381,6 +381,7 @@ Además de la impresión de caracteres, hay actuadores para el resto de acciones
 
 * **Movimiento del papel**. El papel se mueve un carácter arriba con la señalal **LF**, lo que se conoce como un **salto de línea**. Si la señal vale 0, entonces permanece en la línea actual
 
+En esta figura se esquematizan todos los **actuadores**, con sus respectivas señales de control:
 
 (Dibujo)  
 
