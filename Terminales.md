@@ -388,18 +388,19 @@ En esta figura se esquematizan todos los **actuadores**, con sus respectivas se�
 
 ## Controlador
 
+En la máquina de escribir no eléctrica, hemos visto cómo la salida está ligada a la entrada a través de mecanismos. Sin embargo, en la eléctrica la asociación entre el **teclado** y la **impresión de caracteres** está determinado por un circuito **controlador**
+
+Las teclas pulsadas son **números de entrada** que llegan a este controlador, que provocan otro **número de salida**: el carácter a imprimir (si lo hay), además de otras acciones de control como retorno de carro, salto de línea etc...
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-10-controlador.svg)  
+
+El que las teclas y los caracteres sean **números** es un gran salto evolutivo, y tiene un fuerte impacto en la aparición del terminal, como veremos en el apartado siguiente
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
-
-lo que genera un impulso eléctrico que es **procesado** por un circuito controlador que acciona el actuador correspondiente para mover la palanca asociada a la tecla y realizar el impacto
-
-por contra, 
-
-(DEBUG)  
-🚧 TODO 🚧
-
-* (Asociación entre tecla y actuador: electrónica)
 * Tecla ENTER
 
 (DEBUG)  
