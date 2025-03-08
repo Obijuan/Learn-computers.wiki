@@ -361,6 +361,10 @@ La salida de cada tecla es ahora un número, de 1 bit. Los bits de todas las tec
 
 ## Impresión de salida
 
+La **palanca** que mueve el sello con el carácter a imprimir ya no se acciona mecánicamente a partir de la fuerza aplicada a la tecla por el usuario, sino que lo mueve un **un actuador**. Dado que la palanca tiene sólo dos posiciones: reposo e impacto, sólo necesitamos un **bit** para controlar cada una de las palancas
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
