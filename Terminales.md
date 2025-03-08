@@ -373,10 +373,20 @@ Dado que tenemos una palanca por cada carácter a imprimir, la información que 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-08-palancas.svg)  
 
+Además de la impresión de caracteres, hay actuadores para el resto de acciones:
+
+* **Movimiento del cursor arriba-abajo**: es el movimiento para subir la cinta entintada y que la palanca golpee en ella. La señal la llamamos **Cursor-up**. Cuando está a 1, el cursor sube y cuando se pone a 0 baja a su **posición de reposo**
+
+* **Movimiento del carro**. El carro tiene 3 señales de control: **Derecha**, **Izquierda** y **CR**, que sirven para llevar el carro una posición a la izquierda, una a la derecha o realizar un **retorno de carro**, que consiste en llevar el Carro al extremo derecho
+
+* **Movimiento del papel**. El papel se mueve un carácter arriba con la señalal **LF**, lo que se conoce como un **salto de línea**. Si la señal vale 0, entonces permanece en la línea actual
+
+
+(Dibujo)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Otro actuador: Movimiento cursor arriba-abajo
 * Otro actuador: Movimiento carro izquierda, derecha, retorno de carro
 * Otro atuador: Salto de línea
 
