@@ -27,6 +27,7 @@
   * [Teclado de entrada](#teclado-de-entrada)  
   * [Impresión de salida](#impresi%C3%B3n-de-salida)  
   * [Controlador](#controlador)  
+  
 
 🚧 TODO 🚧
 
@@ -396,7 +397,7 @@ Las teclas pulsadas son **números de entrada** que llegan a este controlador, q
 
 El que las teclas y los caracteres sean **números** es un gran salto evolutivo, y tiene un fuerte impacto en la aparición del terminal, como veremos en el apartado siguiente
 
-
+## La tecla ENTER
 
 (DEBUG)  
 🚧 TODO 🚧
