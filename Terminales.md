@@ -367,7 +367,7 @@ La **palanca** que mueve el sello con el carácter a imprimir ya no se acciona m
 
 En esta **animación** vemos su funcionamiento
 
-(Animación)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-07-palanca-anim.gif)  
 
 (DEBUG)  
 🚧 TODO 🚧
