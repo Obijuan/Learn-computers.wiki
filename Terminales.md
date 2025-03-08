@@ -385,6 +385,8 @@ En esta figura se esquematizan todos los **actuadores**, con sus respectivas se�
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-09-actuadores.svg)  
 
+## Controlador
+
 (DEBUG)  
 🚧 TODO 🚧
 
