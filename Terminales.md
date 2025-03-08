@@ -396,7 +396,7 @@ Las teclas pulsadas son **números de entrada** que llegan a este controlador, q
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-10-controlador.svg)  
 
-El que las teclas y los caracteres sean **números** es un gran salto evolutivo, y tiene un fuerte impacto en la aparición del terminal, como veremos en el apartado siguiente
+El que las teclas y los caracteres sean **números** es un gran salto evolutivo, y tiene un fuerte impacto en la aparición del terminal, como veremos más adelante
 
 ## La tecla ENTER
 
