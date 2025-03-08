@@ -383,13 +383,10 @@ Además de la impresión de caracteres, hay actuadores para el resto de acciones
 
 En esta figura se esquematizan todos los **actuadores**, con sus respectivas señales de control:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-09-actuadores.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
-
-* Otro actuador: Movimiento carro izquierda, derecha, retorno de carro
-* Otro atuador: Salto de línea
 
 
 lo que genera un impulso eléctrico que es **procesado** por un circuito controlador que acciona el actuador correspondiente para mover la palanca asociada a la tecla y realizar el impacto
