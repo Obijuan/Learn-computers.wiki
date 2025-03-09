@@ -27,7 +27,8 @@
   * [Teclado de entrada](#teclado-de-entrada)  
   * [Impresión de salida](#impresi%C3%B3n-de-salida)  
   * [Controlador](#controlador)  
-* [La tecla ENTER](#la-tecla-enter)  
+  * [La tecla ENTER](#la-tecla-enter)  
+  * [Conceptos nuevos](#conceptos-nuevos-2)  
   
 
 🚧 TODO 🚧
