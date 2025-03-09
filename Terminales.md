@@ -418,9 +418,10 @@ Los [Teletipos](https://es.wikipedia.org/wiki/Teletipo) funcionan de manera simi
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-01-prototipo.png)   
 Foto: [Puma telex terminal][5] Fuente: Wikipedia  
 
-A diferencia de las máquinas de escribir, los rodillos que fijan el papel **NO forman** parte del carro. No se desplazan de izquierda a derecha, lo que permite que los teletipos se alimenten mediante [papel continuo](https://es.wikipedia.org/wiki/Papel_continuo)
+A diferencia de las máquinas de escribir, los rodillos que fijan el papel **NO forman** parte del carro. No se desplazan de izquierda a derecha, lo que permite que los teletipos se alimenten mediante [papel continuo](https://es.wikipedia.org/wiki/Papel_continuo). Esto permite que los **textos impresos** no se limiten a una única página, sino que se pueden escribir de manera continua y casi **infinita**, sin interrupciones
 
-
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-02-papel-continuo.png)  
+Foto: [Papel continuo][6] Fuente: Wikipedia  
 
 El carro sigue sigue siendo móvil, pero ahora contiene el Cursor. Es decir, que el cursor es móvil, de izquierda a derecha. El carro tiene un mecanismo mejorado de impresión de caracteres por lo que ya no hay palancas, sino que está todo dentro del propio carro
 
@@ -470,3 +471,4 @@ El carro sigue sigue siendo móvil, pero ahora contiene el Cursor. Es decir, que
 [3]: https://commons.wikimedia.org/w/index.php?curid=68618 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
 [4]: https://commons.wikimedia.org/w/index.php?curid=17789085 "Foto de máquina de escribir. By Brass hat - Own work, CC0"  
 [5]: https://commons.wikimedia.org/w/index.php?curid=1816247 "Foto de un Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5" 
+[6]: https://commons.wikimedia.org/w/index.php?curid=16147192   "Foto de papael continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0" 
