@@ -446,7 +446,7 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 (DEBUG)  
 🚧 TODO 🚧
 
-* Caracteres asignados a códigos... unificación teclado-papel. POr la línea de transmisión sólo van códigos estandarizados... A partir del año 67 ya se unifican con el Código ASCII
+* Caracteres asignados a códigos... unificación teclado-papel. POr la línea de transmisión sólo van códigos estandarizados... A partir del año 63 ya se unifican con el Código ASCII
 
 # TODO
 * Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
