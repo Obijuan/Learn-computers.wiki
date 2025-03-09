@@ -416,7 +416,9 @@ Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la t
 Los **teletipos** funcionan de manera similar a una **Máquina de escribir eléctrica**. Tienen un **teclado**, un **carro** y un **papel** de salida donde se **imprimen los caracteres**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-01-prototipo.png)   
-Foto: [Teletipo][5] Fuente: Wikipedia  
+Foto: [Puma telex terminal][5] Fuente: Wikipedia  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
