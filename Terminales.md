@@ -427,7 +427,9 @@ El **carro** sigue sigue siendo **móvil**, pero ahora contiene el **cursor**. E
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-03-carro.svg)  
 
+En esta **animación** se muestra un esquema de funcionamiento del teletipo cuando está imprimiendo un mensaje de 2 líneas. Se puede ver cómo es el cursor el que se mueve, y que el papel contínuo está fijo
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-04-mensaje-anim.gif)  
 
 (DEBUG)  
 🚧 TODO 🚧
