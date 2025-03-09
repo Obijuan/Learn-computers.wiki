@@ -423,7 +423,11 @@ A diferencia de las máquinas de escribir, los rodillos que fijan el papel **NO 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-02-papel-continuo.png)  
 Foto: [Papel continuo][6] Fuente: Wikipedia  
 
-El carro sigue sigue siendo móvil, pero ahora contiene el Cursor. Es decir, que el cursor es móvil, de izquierda a derecha. El carro tiene un mecanismo mejorado de impresión de caracteres por lo que ya no hay palancas, sino que está todo dentro del propio carro
+El **carro** sigue sigue siendo **móvil**, pero ahora contiene el **cursor**. Es decir, que el **cursor es móvil**, de izquierda a derecha. El carro tiene un mecanismo mejorado de impresión de caracteres por lo que ya **no hay palancas**, sino que está todo **dentro del propio carro**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-03-carro.svg)  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
