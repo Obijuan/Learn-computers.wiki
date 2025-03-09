@@ -416,6 +416,7 @@ Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la t
 Los **teletipos** funcionan de manera similar a una **Máquina de escribir eléctrica**. Tienen un **teclado**, un **carro** y un **papel** de salida donde se **imprimen los caracteres**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-01-prototipo.png)   
+Foto: [Teletipo][5] Fuente: Wikipedia  
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -448,7 +449,7 @@ Los **teletipos** funcionan de manera similar a una **Máquina de escribir eléc
 * [2] De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público. https://commons.wikimedia.org/w/index.php?curid=71740105
 * [3] De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público, https://commons.wikimedia.org/w/index.php?curid=68618  
 * [4] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
-* [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=1816247
+* [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, 
 
 # Enlaces:
 
@@ -460,4 +461,5 @@ Los **teletipos** funcionan de manera similar a una **Máquina de escribir eléc
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
 [2]: https://commons.wikimedia.org/w/index.php?curid=71740105 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
 [3]: https://commons.wikimedia.org/w/index.php?curid=68618 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
-[4]: https://commons.wikimedia.org/w/index.php?curid=17789085 "Foto de máquina de escribir. By Brass hat - Own work, CC0"
+[4]: https://commons.wikimedia.org/w/index.php?curid=17789085 "Foto de máquina de escribir. By Brass hat - Own work, CC0"  
+[5]: https://commons.wikimedia.org/w/index.php?curid=1816247 "Foto de un Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5" 
