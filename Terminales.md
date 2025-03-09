@@ -29,7 +29,7 @@
   * [Controlador](#controlador)  
   * [La tecla ENTER](#la-tecla-enter)  
   * [Conceptos nuevos](#conceptos-nuevos-2)  
-* [El Teletipo (TTY)](#el-teletipo)
+* [El Teletipo (TTY)](#el-teletipo-tty)  
   
 
 🚧 TODO 🚧
