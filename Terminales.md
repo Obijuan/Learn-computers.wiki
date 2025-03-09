@@ -29,7 +29,7 @@
   * [Controlador](#controlador)  
   * [La tecla ENTER](#la-tecla-enter)  
   * [Conceptos nuevos](#conceptos-nuevos-2)  
-* [El Teletipo](#el-teletipo) (TTY)  
+* [El Teletipo (TTY)](#el-teletipo)
   
 
 🚧 TODO 🚧
@@ -411,7 +411,7 @@ Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la t
 * Tecla ENTER
 * Los caracteres y teclas están codificados internamente como **Números**
 
-# El Teletipo
+# El Teletipo (TTY)  
 
 (DEBUG)  
 🚧 TODO 🚧
