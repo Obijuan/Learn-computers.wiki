@@ -410,6 +410,8 @@ Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la t
 * Tecla ENTER
 * Los caracteres y teclas están codificados internamente como **Números**
 
+# El Teletipo
+
 (DEBUG)  
 🚧 TODO 🚧
 
