@@ -427,9 +427,13 @@ El **carro** sigue sigue siendo **móvil**, pero ahora contiene el **cursor**. E
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-03-carro.svg)  
 
-En esta **animación** se muestra un esquema de funcionamiento del teletipo cuando está imprimiendo un mensaje de 2 líneas. Se puede ver cómo es el cursor el que se mueve, y que el papel contínuo está fijo
+En esta **animación** se muestra un esquema de funcionamiento del teletipo cuando está imprimiendo un mensaje de 2 líneas. Se puede ver cómo es el cursor el que se mueve, y que el papel contínuo está fijo. El mensaje **TTY** es el acrónimo utilizado para denotar el Teletipo
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-04-mensaje-anim.gif)  
+
+En este **vídeo de Youtube** se muestra el funcionamiento de un **Teletipo real**
+
+https://www.youtube.com/watch?v=heVKTnZhaHE
 
 (DEBUG)  
 🚧 TODO 🚧
