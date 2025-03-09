@@ -433,12 +433,11 @@ En esta **animación** se muestra un esquema de funcionamiento del teletipo cuan
 
 En este **vídeo de Youtube** se muestra el funcionamiento de un **Teletipo real**
 
-https://www.youtube.com/watch?v=heVKTnZhaHE
+[![Click to see the youtube video](http://img.youtube.com/vi/heVKTnZhaHE/0.jpg)](https://www.youtube.com/watch?v=heVKTnZhaHE)   
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Video del teletipo funcionando: https://www.youtube.com/watch?v=heVKTnZhaHE
 
 # TODO
 * Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
