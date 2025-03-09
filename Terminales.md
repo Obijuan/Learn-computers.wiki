@@ -479,7 +479,7 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 * [3] De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público, https://commons.wikimedia.org/w/index.php?curid=68618  
 * [4] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 * [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, 
-* [6] De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=16147192  
+* [6] Foto de papel continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=16147192  
 
 # Enlaces:
 
