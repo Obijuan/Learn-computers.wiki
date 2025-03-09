@@ -432,6 +432,8 @@ El **carro** sigue sigue siendo **móvil**, pero ahora contiene el **cursor**. E
 (DEBUG)  
 🚧 TODO 🚧
 
+* Video del teletipo funcionando: https://www.youtube.com/watch?v=heVKTnZhaHE
+
 # TODO
 * Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
   * Comunicación entre máquinas
