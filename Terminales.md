@@ -442,11 +442,12 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-05-transmision.svg)  
 
+## Funcionamiento  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-## Código de caracteres
+## Código ASCII
 
 * Caracteres asignados a códigos... unificación teclado-papel. POr la línea de transmisión sólo van códigos estandarizados... A partir del año 63 ya se unifican con el Código ASCII
 
