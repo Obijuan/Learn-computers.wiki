@@ -445,6 +445,18 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 
 ## Funcionamiento  
 
+El **teletipo** funciona igual que una **máquina de escribir eléctrica*: todo lo que escribimos en el teclado se **imprime** en el papel de salida. Estos caracteres que le llegan por su teclado los denominamos **caracteres locales**. Son los que ha escrito el **usuario local**
+
+Sin embargo, la máquina también es capaz de imprimir los caracteres que recibe de la máquina remota, que han sido escritos por el usuario remoto. Es lo que llamamos los **caracteres remotos**. Por tanto, el teletipo es una máquina de escribir electrónica que **imprime** en el papel tanto **los caracteres locales** como los **remotos**
+
+Además, cada vez que apretamos una tecla en el **teclado local**, el carácter correspondiente se imprime en el papel y se **envía** hacia el teletipo remoto
+
+Este comportamiento es el que se describe gráficamente en este **esquema**:
+
+(Dibujo)
+
+El comportamiento de imprimir en la máquina local los caracteres locales lo denominamos **eco local**. Se supone que lo que escribimos queremos que llegue al teletipo remoto, pero se imprime una **copia local** en nuestro papel
+
 (DEBUG)  
 🚧 TODO 🚧
 
