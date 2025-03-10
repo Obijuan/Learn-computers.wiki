@@ -451,11 +451,11 @@ Sin embargo, la máquina también es capaz de imprimir los caracteres que recibe
 
 Además, cada vez que apretamos una tecla en el **teclado local**, el carácter correspondiente se imprime en el papel y se **envía** hacia el teletipo remoto
 
-Este comportamiento es el que se describe gráficamente en este **esquema**:
+Este comportamiento es el que se describe gráficamente en este **esquema**. Del teletipo sale un cable (OUT) que va hacia el teletipo remoto, y recibo otro cable (IN) que viene del remoto
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-06-esquema.svg)  
 
-El comportamiento de imprimir en la máquina local los caracteres locales lo denominamos **eco local**. Se supone que lo que escribimos queremos que llegue al teletipo remoto, pero se imprime una **copia local** en nuestro papel
+El comportamiento de imprimir en la máquina local los caracteres locales lo denominamos **eco local**. Se supone que lo que escribimos queremos que llegue al teletipo remoto, pero se imprime una **copia local** en nuestro papel, gracias el eco local
 
 (DEBUG)  
 🚧 TODO 🚧
