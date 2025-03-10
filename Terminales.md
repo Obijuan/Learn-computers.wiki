@@ -31,6 +31,7 @@
   * [Conceptos nuevos](#conceptos-nuevos-2)  
 * [El Teletipo (TTY)](#el-teletipo-tty)  
   * [Transmisión de mensajes](#transmisi%C3%B3n-de-mensajes)  
+  * [Funcionamiento](#funcionamiento)  
   
 
 🚧 TODO 🚧
