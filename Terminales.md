@@ -33,6 +33,7 @@
   * [Transmisión de mensajes](#transmisi%C3%B3n-de-mensajes)  
   * [Funcionamiento](#funcionamiento)  
   
+  
 
 🚧 TODO 🚧
 
@@ -456,6 +457,12 @@ Este comportamiento es el que se describe gráficamente en este **esquema**. Del
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-06-esquema.svg)  
 
 El comportamiento de imprimir en la máquina local los caracteres locales lo denominamos **eco local**. Se supone que lo que escribimos queremos que llegue al teletipo remoto, pero se imprime una **copia local** en nuestro papel, gracias el eco local
+
+En este esquema vemos el funcionamiento de **dos teletipos** conectados a través de una **línea de transmisión**. Esta línea consta de 2 hilos de datos (más GND). Un hilo va en la dirección del Teletipo 1 hacia el 2, y el otro hilo en la dirección contraria: del teletipo 2 al 1
+
+Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una tecla, por ejemplo, en el teletipo 1, esta se imprime en en el papel del teletipo 1 (eco local) y además se envía al teletipo 2, que llega como **carácer remoto** y se imprime en su papel
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-07-esquema.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
