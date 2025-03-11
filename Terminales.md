@@ -544,6 +544,9 @@ Estos son el resto de código de control, que se están **en deshuso**
 (DEBUG)  
 🚧 TODO 🚧
 
+* Numeros y la codificación BCD
+* Bits para convertir en mayúsculas y vice-versa
+
 ## El primer terminal
 
 * Teletipo se puede conectar a computador: Su primer periférico
