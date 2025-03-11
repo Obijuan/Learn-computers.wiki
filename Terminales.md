@@ -538,9 +538,6 @@ Estos son el resto de código de control, que se están **en deshuso**
 | **RS**            |  0x1E  | Separador de registro (record separator)            |
 | **US**            |  0x1F  | Separador de unidad (unit separator)                |
 
-(DEBUG)  
-🚧 TODO 🚧
-
 ### Caracteres visibles
 
 (DEBUG)  
