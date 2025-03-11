@@ -33,6 +33,7 @@
   * [Transmisión de mensajes](#transmisi%C3%B3n-de-mensajes)  
   * [Funcionamiento](#funcionamiento)  
   * [Codificaciones de caracteres](#codificaci%C3%B3n-de-caracteres)  
+  * [Código ASCII](#c%C3%B3digo-ascii)  
   
   
 
