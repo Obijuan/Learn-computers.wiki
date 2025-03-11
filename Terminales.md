@@ -488,24 +488,35 @@ A partir del **año 1967** se estandarizó el **código ASCII**, que es el que s
 * Todas los ordenadores utilizan esta representación interna
 * Código de 7 bits...
 
-# TODO
+## El primer terminal
 
-* Apartado: Los primeros terminales  
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
-* Separación teclado-impresión: Dispositivos diferentes
-* Bifurcación: Periférico para sólo imprimir: Impresora
+* Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
+* El Teletype Model 33 ASR fue muy popular como terminal de entrada/salida para las computadoras PDP-8 y PDP-11.
+* DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
+
+(DEBUG)  
+🚧 TODO 🚧
+
+## Conceptos nuevos
+
+(DEBUG)  
+🚧 TODO 🚧
+
+# Vídeo Terminal
+
 * Papel pasa a ser electrónico: Vídeo
 * Aparición vídeo terminal (VT)
-* Caracteres y caracteres especiales
-* Es interesante ver cómo las ideas se van hilando entre ellas, y se van perfeccionando. Unas salen a partir de otras...
+* Separación teclado-impresión: Dispositivos diferentes
+* Bifurcación: Periférico para sólo imprimir: Impresora
+
+(DEBUG)  
+🚧 TODO 🚧
 
 ## TODO
 * Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
-* Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
-* El Teletype Model 33 ASR fue muy popular como terminal de entrada/salida para las computadoras PDP-8 y PDP-11.
-* DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
 * VT01 y VT02 (finales de los 60 - principios de los 70). Eran terminales gráficos vectoriales primitivos, usados en sistemas como el PDP-1 y PDP-4.
 * El VT05 (1975) fue el primer terminal de video alfanumérico de DEC que se popularizó y sirvió como precursor de la famosa serie VT100.
 
