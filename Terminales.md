@@ -475,8 +475,8 @@ Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una t
 * Caracteres asignados a códigos... unificación teclado-papel. POr la línea de transmisión sólo van códigos estandarizados... A partir del año 63 ya se unifican con el Código ASCII
 
 # TODO
-* Teletipo: Los caracteres pueden venir el exterior. Las teclas se pueden "enviar" al exterior
-  * Comunicación entre máquinas
+
+* Apartado: Los primeros terminales  
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Separación teclado-impresión: Dispositivos diferentes
