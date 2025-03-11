@@ -521,7 +521,10 @@ Estos son el resto de código de control, que se están **en deshuso**
 | **VT**            |  0x0B  | Tabulación vertical (vertical tab)       |
 | **FF**            |  0x0C  | Avance de página (form feed)             |  
 | **SO**            |  0x0E  | Desactivar mayúsculas (shift out)        |
-| **SI**            |  0x0F  | Activar mayúsculas (shift in)            |
+| **SI**            |  0x0F  | Activar mayúsculas (shift in)            |  
+| **DLE**           |  0x10  | Escape vínculo de datos (data link escape) |
+| **DC1**           |  0x11  | Control de dispositivo 1                   |
+
 
 (DEBUG)  
 🚧 TODO 🚧
