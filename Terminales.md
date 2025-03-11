@@ -522,9 +522,21 @@ Estos son el resto de código de control, que se están **en deshuso**
 | **FF**            |  0x0C  | Avance de página (form feed)             |  
 | **SO**            |  0x0E  | Desactivar mayúsculas (shift out)        |
 | **SI**            |  0x0F  | Activar mayúsculas (shift in)            |  
-| **DLE**           |  0x10  | Escape vínculo de datos (data link escape) |
-| **DC1**           |  0x11  | Control de dispositivo 1                   |
-
+| **DLE**           |  0x10  | Escape vínculo de datos (data link escape)  |  
+| **DC1**           |  0x11  | Control de dispositivo 1 (device control 1) |  
+| **DC2**           |  0x12  | Control de dispositivo 2 (device control 2) |  
+| **DC3**           |  0x13  | Control de dispositivo 3 (device control 3) |  
+| **DC4**           |  0x14  | Control de dispositivo 4 (device control 4) |  
+| **NAK**           |  0x15  | Acuse de recibo negativo (negative ack.)    |  
+| **SYN**           |  0x16  | Síncronía en espera (synchronous idle)      |  
+| **ETB**           |  0x17  | Fin del bloque de transmisión (end of trans. block) |
+| **CAN**           |  0x18  | Cancelar (cancel)                                   |
+| **EM**            |  0x19  | Fin del medio (end of medium)                       |
+| **SUB**           |  0x1A  | Substitución (substitute)                           |
+| **FS**            |  0x1C  | Separador de archivo  (file separator)              |
+| **GS**            |  0x1D  | Separador de grupo (group separator)                |
+| **RS**            |  0x1E  | Separador de registro (record separator)            |
+| **US**            |  0x1F  | Separador de unidad (unit separator)                |
 
 (DEBUG)  
 🚧 TODO 🚧
