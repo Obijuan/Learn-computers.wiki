@@ -493,6 +493,28 @@ Los **bits de mayor peso** determinan el **grupo del carácter**: códigos de co
 
 ### Códigos de control
 
+TODOS los códigos de control tienen los **2 bits de mayor peso** a **00**. En total hay 32 caracteres de control, pero de todos ellos sólo hay unos pocos que se utilizan actualmente. El resto estaban pensados para la implementación de protocolos de transmisión de caracteres, pero han quedado obsoletos y no se usan
+
+Estos son los códigos de control que se suelen usar:
+
+| Código de control | Número | Descripción |
+|-------------------|--------|-------------|
+| **BEL**           | 0x07   | Campana (Bell). Emisión de un pitido   |
+| **BS**            | 0x08   | Retroceso. (Back Space)                |
+| **HT**            | 0x09   | Tabulación horizontal (Horizontal tab) |
+| **LF**            | 0x0A   | Salto de línea (Line Feed)             |
+| **CR**            | 0x0D   | Retorno de carro (carriage return)     |
+| **ESC**           | 0x1B   | Escape                                 |
+
+Estos son el resto de código de control, que se están **en deshuso**
+
+| Código de control | Número | Descripción |
+|-------------------|--------|-------------|
+| **NULL**          |  0x00  | Carácter nulo (null character)           |
+| **SOH**           |  0x01  | Inicio de encabezado (start of heading)  |
+| **STX**           |  0x02  | Inicio de texto (start of text)          |
+| **ETX**           |  0x03  | Fin de texto (end of text)               |
+
 (DEBUG)  
 🚧 TODO 🚧
 
