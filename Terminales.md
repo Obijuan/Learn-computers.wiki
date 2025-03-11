@@ -34,6 +34,7 @@
   * [Funcionamiento](#funcionamiento)  
   * [Codificaciones de caracteres](#codificaci%C3%B3n-de-caracteres)  
   * [Código ASCII](#c%C3%B3digo-ascii)  
+    * [Códigos de control](#c%C3%B3digos-de-control)  
   
   
 
