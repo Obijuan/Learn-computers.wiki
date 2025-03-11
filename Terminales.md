@@ -509,12 +509,19 @@ Estos son los códigos de control que se suelen usar:
 
 Estos son el resto de código de control, que se están **en deshuso**
 
-| Código de control | Número | Descripción |
-|-------------------|--------|-------------|
-| **NULL**          |  0x00  | Carácter nulo (null character)           |
-| **SOH**           |  0x01  | Inicio de encabezado (start of heading)  |
-| **STX**           |  0x02  | Inicio de texto (start of text)          |
-| **ETX**           |  0x03  | Fin de texto (end of text)               |
+| Código de control | Número | Descripción |  
+|-------------------|--------|-------------|  
+| **NULL**          |  0x00  | Carácter nulo (null character)           |  
+| **SOH**           |  0x01  | Inicio de encabezado (start of heading)  |  
+| **STX**           |  0x02  | Inicio de texto (start of text)          |  
+| **ETX**           |  0x03  | Fin de texto (end of text)               |  
+| **EOT**           |  0x04  | Fin de transmisión (end of transmission) |  
+| **ENQ**           |  0x05  | Consulta (enquiry)                       |
+| **ACK**           |  0x06  | Acuse de recibo (acknowledge)            |
+| **VT**            |  0x0B  | Tabulación vertical (vertical tab)       |
+| **FF**            |  0x0C  | Avance de página (form feed)             |  
+| **SO**            |  0x0E  | Desactivar mayúsculas (shift out)        |
+| **SI**            |  0x0F  | Activar mayúsculas (shift in)            |
 
 (DEBUG)  
 🚧 TODO 🚧
