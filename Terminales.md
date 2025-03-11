@@ -464,6 +464,8 @@ Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una t
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-07-esquema.svg)  
 
+## Codificación de caracteres
+
 (DEBUG)  
 🚧 TODO 🚧
 
