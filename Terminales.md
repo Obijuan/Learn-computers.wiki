@@ -484,7 +484,9 @@ A partir del **año 1967** se estandarizó el **código ASCII**, que es el que s
 (DEBUG)  
 🚧 TODO 🚧
 
-* Caracteres asignados a códigos... unificación teclado-papel. POr la línea de transmisión sólo van códigos estandarizados... A partir del año 63 ya se unifican con el Código ASCII
+* Caracteres asignados a códigos... 
+* Todas los ordenadores utilizan esta representación interna
+* Código de 7 bits...
 
 # TODO
 
