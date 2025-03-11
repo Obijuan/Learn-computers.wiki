@@ -483,9 +483,9 @@ A partir del **año 1967** se estandarizó el **código ASCII**, que es el que s
 
 En el mundo de los **sistemas digitales** TODO es número. Las imágenes son números. Los sonidos son números. Los programas son números... y como no podía ser de otra forma, los **caracteres son números**
 
-Actualmente todos los computadores y dispositivos del mundo utilizan el **código ASCII** como base para representar los caracteres. Se trata de un **código de 7 bits**, lo que nos permite representar un total de **128 caracteres diferentes**. Dado que la unidad mínima de información en **informática** es el byte,  todos los caracteres se representan mediante **8 bits** (al menos). En los **caracteres ASCII puros**, el **bit de mayor peso** siempre está a **0**
+Actualmente todos los computadores y dispositivos del mundo utilizan el [código ASCII](https://es.wikipedia.org/wiki/ASCII) como base para representar los caracteres. Se trata de un **código de 7 bits**, lo que nos permite representar un total de **128 caracteres diferentes**. Dado que la unidad mínima de información en **informática** es el byte,  todos los caracteres se representan mediante **8 bits** (al menos). En los **caracteres ASCII puros**, el **bit de mayor peso** siempre está a **0**
 
-Los primeros **32 caracters** (con códigos del 0 al 31) son **caracters de control**, mientras que el resto son **caracteres visibles** (del 32 al 127). En esta tabla se muestra la tabla ASCII
+Los primeros **32 caracters** (con códigos del 0 al 31) son **caracters de control**, mientras que el resto son **caracteres visibles** (del 32 al 127). En esta tabla se muestra la **tabla ASCII**
 
 (Dibujo)  
 
