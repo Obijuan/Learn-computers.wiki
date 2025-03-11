@@ -489,11 +489,9 @@ Los primeros **32 caracters** (con códigos del 0 al 31) son **caracters de cont
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-08-ASCII.svg)  
 
-Los bits de mayor peso determinan el grupo del carácter: códigos de control, Número, letra mayúscula o letra minúscula
+Los **bits de mayor peso** determinan el **grupo del carácter**: códigos de control, Número, letra mayúscula o letra minúscula
 
 ### Códigos de control
-
-Los bits de mayor peso de
 
 (DEBUG)  
 🚧 TODO 🚧
