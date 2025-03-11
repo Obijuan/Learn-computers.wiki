@@ -467,6 +467,17 @@ Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una t
 
 ## Codificación de caracteres
 
+Ya vimos cómo en la **máquina de escribir eléctrica** el teclado está mecanicamente desacoplado del papel. Tanto los **caracteres** como las **teclas** se condifican como **números**, que en realidad son **impulsos eléctricos** transmitidos por los cables. Estos números los define el fabricante, y pueden ser cualesquiera. Sólo se usan a nivel interno por lo que el usuario en realidad le son indiferentes
+
+Sim embargo, en los **teletipos** es necesario **estandarizar** los códigos de los caracteres para que se puedan comunicar entre ellos, incluso si son teletipos de **diferentes fabricantes**. Esta necesidad de estandarización viene el **mundo de las comunicaciones**
+
+Los códigos utilizados para la comunicación deben tener en cuenta también **las acciones**. Por ello el **conjunto total de caracteres** se divide en **dos grupos**:
+
+* **Caracteres visibles**: Son los caracteres que ve el usuario, y que se imprimen en el papel. El **espacio** está incluideo dentro de esta categoría
+* **Caracteres de control**: Son números que no tiene representación sino que al recibirlos el teletipo realiza **una acción** como por ejemplo **retorno de carro**, **salto de línea**, hacer sonar una **campana**.... 
+
+A partir del **año 1967** se estandarizó el **código ASCII**, que es el que se usa actualmente
+
 (DEBUG)  
 🚧 TODO 🚧
 
