@@ -549,6 +549,9 @@ La **fila 3** se corresponde con los **dígitos decimales**: 0-9. Sus 3 bits de 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-09-ASCII-digitos.svg)  
 
+Las **filas 4** y **5** se corresponden con las **LETRAS MAYÚSCULAS**, y las **filas 6** y **7** con las **letras minúsculas**. Todas las letras mayúsuculas tienen el **bit 6** a **1** y el **bit 5** a **0**. Basta con cambiar al bit 5 a **1** para **pasar de mayúsculas a minúsculas**, y viceversa. Esto es equivalente a **sumar el valor 0x40** al código ascii de una mayúscula, para convertirla a su minúsucula equivalente. Y viceversa. Si tenemos una letra minúscula y le restamos el valor 0x40, se convertirá en mayúscula
+
+(Dibujo)  
 
 (DEBUG)  
 🚧 TODO 🚧
