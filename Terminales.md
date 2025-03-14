@@ -570,6 +570,8 @@ Las **filas 4** y **5** se corresponden con las **LETRAS MAYÚSCULAS**, y las **
 (DEBUG)  
 🚧 TODO 🚧
 
+* Tecla Control y caracteres de control
+
 ## Conceptos nuevos
 
 (DEBUG)  
