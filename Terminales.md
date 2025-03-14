@@ -547,7 +547,8 @@ Si nos fijamos en la tabla ascii presentada en el apartado anterior, vemos que e
 
 La **fila 3** se corresponde con los **dígitos decimales**: 0-9. Sus 3 bits de mayor peso tienen el valor **011** (3 en hexa) y los 4 bits de menor peso se corresponden con el **número en binario**. Así, el carácter con código 0x30 es el **dígito 0**, el 0x31 es el **dígito 1**... y el 0x39 es el **dígito 9**. Basta con quedarnos con el **nibble** inferior para obtener su conversión a binario. Esto es muy útil porque ¡No hay que hacer cálculos!
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-09-ASCII-digitos.svg)  
+
 
 (DEBUG)  
 🚧 TODO 🚧
