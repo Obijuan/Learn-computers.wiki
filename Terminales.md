@@ -565,11 +565,15 @@ Los **códigos de control** de la **fila 0** se generan apretando la **tecla con
 
 ## El primer terminal
 
+Los teletipos fueron los **primero terminales**. Sus señales de **IN** y **OUT** no se conectan a **líneas de transmisión** sino directamente las mismas señales de entrada/salida de **un computador** (Típicamente mediante las señales TX/RX de la comunicación serie asíncrona)
+
+(Dibujo)   
 
 
 (DEBUG)  
 🚧 TODO 🚧
 
+* https://es.wikipedia.org/wiki/Teletipo_Modelo_33#/media/Archivo:TTY33ASR.jpg
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
