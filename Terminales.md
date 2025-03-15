@@ -570,7 +570,7 @@ Los teletipos fueron los **primero terminales**. Sus señales de **IN** y **OUT*
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-12-terminal-esquema.svg)  
 
-Los terminales también reciben el nombre de **consolas**. Cuando se usan para dialogar con los computadores dejan de ser entidades autónomas para convertirse en **periféricos** del propio computador
+Los terminales también reciben el nombre de **consolas**. Cuando se usan para **dialogar** con los computadores dejan de ser entidades autónomas para convertirse en **periféricos** del propio computador
 
 Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33) en la década de los 60. Se hizo muy popular como terminal de las computadoras [PDP-8](https://es.wikipedia.org/wiki/PDP-8) y [PDP-11](https://es.wikipedia.org/wiki/PDP-11)  
 
@@ -584,10 +584,19 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 ## Conceptos nuevos
 
-(DEBUG)  
-🚧 TODO 🚧
+* Papel continuo
+* Cursor móvil
+* TTY
+* Eco local
+* Caracteres de control
+* Código ASCII
+* Tecla Control
+* Terminal
 
 # Vídeo Terminal
+
+(DEBUG)  
+🚧 TODO 🚧
 
 * Papel pasa a ser electrónico: Vídeo
 * Aparición vídeo terminal (VT)
