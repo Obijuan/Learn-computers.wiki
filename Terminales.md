@@ -578,10 +578,8 @@ Foto: [Teletipo ASR-33][7] Fuente: Wikipedia
 
 A partir de 1968, aparecieron los [Terminales DECWriter](https://en.wikipedia.org/wiki/DECwriter) (LA30, LA36, LA120), basados en **matrices de puntos**. Se utilizaban también para la comunicación con las computadoras PDP
 
-(Fotos)  
-
-(DEBUG)  
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-14-terminal-decwriter.svg)  
+Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 ## Conceptos nuevos
 
@@ -614,7 +612,9 @@ A partir de 1968, aparecieron los [Terminales DECWriter](https://en.wikipedia.or
 * [4] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 * [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, 
 * [6] Foto de papel continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=16147192  
-* [7] Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003
+* [7] Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003  
+* [8]: https://commons.wikimedia.org/w/index.php?curid=115500010 "By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  "
+* [8-bis]: https://commons.wikimedia.org/w/index.php?curid=4580743 "By User LPfi on the Swedish Wikipedia (on Commons: LPfi) - Own work, CC BY-SA 3.0,  "  
 
 # Enlaces:
 
@@ -630,3 +630,5 @@ A partir de 1968, aparecieron los [Terminales DECWriter](https://en.wikipedia.or
 [5]: https://commons.wikimedia.org/w/index.php?curid=1816247 "Foto de un Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5" 
 [6]: https://commons.wikimedia.org/w/index.php?curid=16147192   "Foto de papael continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0"  
 [7]: https://commons.wikimedia.org/w/index.php?curid=36769003  "Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, "
+[8]: https://commons.wikimedia.org/w/index.php?curid=115500010 "By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  "
+
