@@ -573,8 +573,7 @@ Los terminales también reciben el nombre de **consolas**. Cuando se usan para d
 
 Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33)  
 
-(Dibujo)  
-
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-13-terminal-asr-33.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
