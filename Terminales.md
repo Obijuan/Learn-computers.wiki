@@ -565,6 +565,11 @@ Los **códigos de control** de la **fila 0** se generan apretando la **tecla con
 
 ## El primer terminal
 
+
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
@@ -585,6 +590,7 @@ Los **códigos de control** de la **fila 0** se generan apretando la **tecla con
 * Aparición vídeo terminal (VT)
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
+* Nuevas acciones de control: movimiento del cursor, atributos, borrar hasta el final de la línea...
 
 (DEBUG)  
 🚧 TODO 🚧
