@@ -573,12 +573,13 @@ Los terminales también reciben el nombre de **consolas**. Cuando se usan para d
 
 Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33)  
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-13-terminal-asr-33.svg)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-13-terminal-asr-33.svg)   
+Foto: [Teletipo ASR-33][7] Fuente: Wikipedia  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003  
+
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
@@ -619,6 +620,7 @@ Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wik
 * [4] Foto de máquina de escribir. By Brass hat - Own work, CC0, https://commons.wikimedia.org/w/index.php?curid=17789085
 * [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, 
 * [6] Foto de papel continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=16147192  
+* [7] Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003
 
 # Enlaces:
 
@@ -632,4 +634,5 @@ Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wik
 [3]: https://commons.wikimedia.org/w/index.php?curid=68618 "De Gerard Brils - Fotografía propia de Adrian Pingstone, febrero de 2005, Dominio público"  
 [4]: https://commons.wikimedia.org/w/index.php?curid=17789085 "Foto de máquina de escribir. By Brass hat - Own work, CC0"  
 [5]: https://commons.wikimedia.org/w/index.php?curid=1816247 "Foto de un Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5" 
-[6]: https://commons.wikimedia.org/w/index.php?curid=16147192   "Foto de papael continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0" 
+[6]: https://commons.wikimedia.org/w/index.php?curid=16147192   "Foto de papael continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0"  
+[7]: https://commons.wikimedia.org/w/index.php?curid=36769003  "Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, "
