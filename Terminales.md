@@ -579,6 +579,7 @@ Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wik
 (DEBUG)  
 🚧 TODO 🚧
 
+* De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003  
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
