@@ -567,13 +567,18 @@ Los **códigos de control** de la **fila 0** se generan apretando la **tecla con
 
 Los teletipos fueron los **primero terminales**. Sus señales de **IN** y **OUT** no se conectan a **líneas de transmisión** sino directamente las mismas señales de entrada/salida de **un computador** (Típicamente mediante las señales TX/RX de la comunicación serie asíncrona)
 
-(Dibujo)   
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-12-terminal-esquema.svg)  
+
+Los terminales también reciben el nombre de **consolas**. Cuando se usan para dialogar con los computadores dejan de ser entidades autónomas para convertirse en **periféricos** del propio computador
+
+Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33)  
+
+(Dibujo)  
 
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://es.wikipedia.org/wiki/Teletipo_Modelo_33#/media/Archivo:TTY33ASR.jpg
 * Teletipo se puede conectar a computador: Su primer periférico
 * Primera consola!
 * Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
