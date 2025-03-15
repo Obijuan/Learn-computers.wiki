@@ -624,12 +624,9 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 * [5] Foto del Teletipo. De The original uploader was Kierant de Wikipedia en inglés. - Transferido desde en.wikipedia a Commons., CC BY 2.5, 
 * [6] Foto de papel continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=16147192  
 * [7] Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003  
-* [8]: https://commons.wikimedia.org/w/index.php?curid=115500010 "By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  "
+* [8]: Foto de la PDP-11 conectada a un Teletipo DECWriter, By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  https://commons.wikimedia.org/w/index.php?curid=115500010
+* [8-bis]: Foto del teletipo DECWriter, By User LPfi on the Swedish Wikipedia (on Commons: LPfi) - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=4580743
 
-
-
------
-* [8-bis]: https://commons.wikimedia.org/w/index.php?curid=4580743 "By User LPfi on the Swedish Wikipedia (on Commons: LPfi) - Own work, CC BY-SA 3.0,  "  
 
 # Enlaces:
 
