@@ -558,10 +558,9 @@ Las **filas 4** y **5** se corresponden con las **LETRAS MAYÚSCULAS**, y las **
 
 Para generar algunos caracteres de control se utilizan **teclas específicas**, como **ESC** o **DEL**. Sin embargo es posible generar otros utilizando una tecla especial denominada **CONTROL** y una letra MAYÚSCULA. El código de control generado, con esta técnica, es el código ASCII de la LETRA MAYÚSCULA con su **bit 6** a **0**. Así por ejemplo, si pulsamos **CONTROL-H** se genera el código **BS** (BackSpace). El código ASCII de la **letra H** es: **0x48**, y al poner a 0 su bit 6 se convierte en el código **0x08** que es el del **BS**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-11-ASCII-control.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
+Los **códigos de control** de la **fila 0** se generan apretando la **tecla control** + las letras de **la fila 4**. Los códigos de control de la **fila 1** se generan con **control+** las letras de la **fila 5**. Así, viendo la tabla ASCII sabemos qué tecla apretar para generar cada carácter de control
 
 ## El primer terminal
 
