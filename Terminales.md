@@ -576,10 +576,9 @@ Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wik
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-13-terminal-asr-33.svg)   
 Foto: [Teletipo ASR-33][7] Fuente: Wikipedia  
 
-(DEBUG)  
-🚧 TODO 🚧
+A partir de 1968, aparecieron los [Terminales DECWriter](https://en.wikipedia.org/wiki/DECwriter) (LA30, LA36, LA120), basados en **matrices de puntos**. Se utilizaban también para la comunicación con las computadoras PDP
 
-* DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
+(Fotos)  
 
 (DEBUG)  
 🚧 TODO 🚧
