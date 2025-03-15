@@ -571,7 +571,7 @@ Los teletipos fueron los **primero terminales**. Sus señales de **IN** y **OUT*
 
 Los terminales también reciben el nombre de **consolas**. Cuando se usan para dialogar con los computadores dejan de ser entidades autónomas para convertirse en **periféricos** del propio computador
 
-Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33)  
+Uno de los primeros teletipos usados como terminal fue el [AS-33](https://es.wikipedia.org/wiki/Teletipo_Modelo_33) en la década de los 60. Se hizo muy popular como terminal de las computadoras [PDP-8](https://es.wikipedia.org/wiki/PDP-8) y [PDP-11](https://es.wikipedia.org/wiki/PDP-11)  
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-13-terminal-asr-33.svg)   
 Foto: [Teletipo ASR-33][7] Fuente: Wikipedia  
@@ -579,11 +579,6 @@ Foto: [Teletipo ASR-33][7] Fuente: Wikipedia
 (DEBUG)  
 🚧 TODO 🚧
 
-
-* Teletipo se puede conectar a computador: Su primer periférico
-* Primera consola!
-* Teletipos (TTY, ASR-33, ASR-35) (década de 1960)
-* El Teletype Model 33 ASR fue muy popular como terminal de entrada/salida para las computadoras PDP-8 y PDP-11.
 * DECwriter (LA30, LA36, LA120) (1968 en adelante): Eran terminales de impresión basados en matrices de puntos, utilizados para la comunicación con los sistemas PDP.
 
 (DEBUG)  
