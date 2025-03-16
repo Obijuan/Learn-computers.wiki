@@ -452,6 +452,8 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-05-transmision.svg)  
 
+La comunicación entre los teletipos es **serie asíncrona**, en la que por las líneas se transmisión se envían los bits de los caracteres a una determinada velocidad en **bits por segundos** (que en este caso son también baudios). Las velocidades de los primeros teletipos eran de **45 baudios**, y luego pasaron a **110 baudios**
+
 ## Funcionamiento  
 
 El **teletipo** funciona igual que una **máquina de escribir eléctrica**: todo lo que escribimos en el teclado se **imprime** en el papel de salida. Estos caracteres que le llegan por su teclado los denominamos **caracteres locales**. Son los que ha escrito el **usuario local**
@@ -593,6 +595,8 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 * Código ASCII
 * Tecla Control
 * Terminal
+* Velocidad en bit por segundo
+* Baudios
 
 # Vídeo Terminal
 
