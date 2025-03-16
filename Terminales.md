@@ -631,6 +631,10 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 * https://terminals-wiki.org/wiki/index.php/DEC_VT05
 * https://vt100.net/docs/vt05-rm/
 
+(DEBUG)  
+🚧 TODO 🚧
+* Pantallas CRT  
+
 ## Conceptos nuevos
 
 * VT
