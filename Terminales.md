@@ -617,7 +617,7 @@ Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
 (Dibujo)  
-Foto: [terminal VT05][10]. Fuente: Terminals-wiki  
+Foto: [Terminal VT05][10]. Fuente: Terminals-wiki  
 
 En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
 
