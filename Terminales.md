@@ -615,6 +615,7 @@ El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de v
 * Velocidad máxima: 2400 baudios
 * Pantallas CRT
 * https://terminals-wiki.org/wiki/index.php/DEC_VT05
+* https://vt100.net/docs/vt05-rm/
 
 ## Conceptos nuevos
 
