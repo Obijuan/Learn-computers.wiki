@@ -607,9 +607,17 @@ Fotos: [Video Terminal DEC VT220][9]. Fuente: Wikipedia
 
 En los primeros video terminales la pantalla se limitaba a **imitar** el comportamiento de los **teletipos**. Las acciones eran las mismas. Pero ahora en el monitor se pueden hacer cosas nuevas, como por ejemplo **mover el cursor**, **limpiar la pantalla**, **editar texto**... por ello aparecen **nuevas acciones** que se controlan mediante **caracteres de control** y la combinación de la **tecla CONTROL + letra**. El comportamiendo exacto depende del **modelo de terminal**. Cada **videoterminal** tiene sus propios caracteres de control, definidos en su **manual de usuario**
 
-Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4
+Una **gran mejora** es la **mayor velocidad** de estos terminales. Al NO ser mecánicos, la velocidad de impresión de los caracteres en la pantalla es mucho mayor, y por tanto la velocidad de transmisión también lo puede ser
 
-El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa serie VT100
+Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4. La familia de terminales **VTx** de DEC se hizo muy popular y marcó un estándar a seguir. Veremos los detalles de algunos de los modelos más importantes
+
+## VT05
+
+El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
+
+(Dibujo)  
+
+En la [wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -635,8 +643,7 @@ El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de v
 * IBM 2260 Video Display. It used a sonic delay line to refresh the screen. See http://en.wikipedia.org/wiki/IBM_2260
 
 ## OTROS
-* Velocidad de transmisión: Baudios. Se introduce en los teletipos... Buscar información sobre velocidades típicas!
-* Los videoterminales son MUCHO más rápidos.....
+
 
 # Terminales virtuales
 
@@ -669,6 +676,7 @@ El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de v
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
 * Historia de los Video terminales: * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
 * Terminal wiki: https://terminals-wiki.org/wiki/index.php/Main_Page  
+* [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
