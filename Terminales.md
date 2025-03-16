@@ -617,8 +617,9 @@ Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
 (Dibujo)  
+Foto: [terminal VT05][10]. Fuente: Terminals-wiki  
 
-En la [wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
+En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -668,6 +669,7 @@ En la [wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05) p
 * [8]: Foto de la PDP-11 conectada a un Teletipo DECWriter, By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  https://commons.wikimedia.org/w/index.php?curid=115500010
 * [8-bis]: Foto del teletipo DECWriter, By User LPfi on the Swedish Wikipedia (on Commons: LPfi) - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=4580743
 * [9]: Foto del Video Terminal DEC VT220. By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=98843032  
+* [10]: Foto del terminal VT05. Terminals-wiki. License: Attribution-Share Alike 3.0 Unported. https://terminals-wiki.org/wiki/index.php/File:VT05.jpg 
 
 
 # Enlaces:
@@ -689,4 +691,5 @@ En la [wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05) p
 [7]: https://commons.wikimedia.org/w/index.php?curid=36769003  "Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, "
 [8]: https://commons.wikimedia.org/w/index.php?curid=115500010 "By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  "
 [9]: https://commons.wikimedia.org/w/index.php?curid=98843032  "By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0,"  
+[10]: https://terminals-wiki.org/wiki/index.php/File:VT05.jpg "Foto del terminal VT05. Terminals-wiki. License: Attribution-Share Alike 3.0 Unported]"
 
