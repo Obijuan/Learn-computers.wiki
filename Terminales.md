@@ -618,6 +618,8 @@ Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT
 (DEBUG)  
 🚧 TODO 🚧
 
+* https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos
+
 ## VT05
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
@@ -639,7 +641,6 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 
 (DEBUG)  
 🚧 TODO 🚧
-* Pantallas CRT  
 
 ## Conceptos nuevos
 
