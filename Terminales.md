@@ -612,6 +612,11 @@ Una **gran mejora** es la **mayor velocidad** de estos terminales. Al NO ser mec
 
 Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4. La familia de terminales **VTx** de DEC se hizo muy popular y marcó un estándar a seguir. Veremos los detalles de algunos de los modelos más importantes
 
+## Pantalla CRT
+
+(DEBUG)  
+🚧 TODO 🚧
+
 ## VT05
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
@@ -639,6 +644,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 
 * VT
 * Pantalla de vídeo
+* Pantalla CRT
 
 (DEBUG)  
 🚧 TODO 🚧
