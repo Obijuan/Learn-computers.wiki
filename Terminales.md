@@ -607,6 +607,15 @@ Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa serie VT100
 
+(DEBUG)  
+🚧 TODO 🚧
+* Solo caracteres ASCII en mayúscula
+* Resolución de 20 filas x 72 columnas
+* Permite posicionar el cursor en cualquier posición
+* Velocidad máxima: 2400 baudios
+* Pantallas CRT
+* https://terminals-wiki.org/wiki/index.php/DEC_VT05
+
 ## Conceptos nuevos
 
 * VT
@@ -618,8 +627,11 @@ El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de v
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
+* IBM 2260 Video Display. It used a sonic delay line to refresh the screen. See http://en.wikipedia.org/wiki/IBM_2260
 
-
+## OTROS
+* Velocidad de transmisión: Baudios. Se introduce en los teletipos... Buscar información sobre velocidades típicas!
+* Los videoterminales son MUCHO más rápidos.....
 
 # Terminales virtuales
 
@@ -651,6 +663,7 @@ El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de v
 * Terminal (wikipedia): https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica) 
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
 * Historia de los Video terminales: * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
+* Terminal wiki: https://terminals-wiki.org/wiki/index.php/Main_Page  
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
