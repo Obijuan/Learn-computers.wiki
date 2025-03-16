@@ -603,7 +603,7 @@ Fotos: [Video Terminal DEC VT220][9]. Fuente: Wikipedia
 
 En los primeros video terminales la pantalla se limitaba a **imitar** el comportamiento de los **teletipos**. Las acciones eran las mismas. Pero ahora en el monitor se pueden hacer cosas nuevas, como por ejemplo **mover el cursor**, **limpiar la pantalla**, **editar texto**... por ello aparecen **nuevas acciones** que se controlan mediante **caracteres de control** y la combinación de la **tecla CONTROL + letra**. El comportamiendo exacto depende del **modelo de terminal**. Cada **videoterminal** tiene sus propios caracteres de control, definidos en su **manual de usuario**
 
-Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa DEC, a finales de los años 60. Se utilizan con el PDP-1 y PDP-4
+Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa serie VT100
 
