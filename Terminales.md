@@ -598,7 +598,7 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El papel se sustituye por una **pantalla de vídeo**, pasando a ser un **papel electrónico**. Lo mismo que ocurre con el papel se **emula** ahora en la pantalla de vídeo: impresión de caracteres, movimiento del cursor, retorno de carro, salto de línea...
 
-(Foto)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-01-intro-vt220.jpg)  
 
 ## Conceptos nuevos
 
@@ -608,6 +608,7 @@ Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El p
 (DEBUG)  
 🚧 TODO 🚧
 
+* By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=98843032
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
 * Nuevas acciones de control: movimiento del cursor, atributos, borrar hasta el final de la línea...
