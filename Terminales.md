@@ -608,7 +608,6 @@ Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El p
 (DEBUG)  
 🚧 TODO 🚧
 
-* By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=98843032
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
 * Nuevas acciones de control: movimiento del cursor, atributos, borrar hasta el final de la línea...
@@ -618,6 +617,11 @@ Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El p
 * El VT05 (1975) fue el primer terminal de video alfanumérico de DEC que se popularizó y sirvió como precursor de la famosa serie VT100.
 
 # Terminales virtuales
+
+(DEBUG)  
+🚧 TODO 🚧
+
+# Terminales por software
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -633,6 +637,7 @@ Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El p
 * [7] Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, https://commons.wikimedia.org/w/index.php?curid=36769003  
 * [8]: Foto de la PDP-11 conectada a un Teletipo DECWriter, By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  https://commons.wikimedia.org/w/index.php?curid=115500010
 * [8-bis]: Foto del teletipo DECWriter, By User LPfi on the Swedish Wikipedia (on Commons: LPfi) - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=4580743
+* [9]: Foto del Video Terminal DEC VT220. By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=98843032  
 
 
 # Enlaces:
@@ -650,4 +655,5 @@ Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El p
 [6]: https://commons.wikimedia.org/w/index.php?curid=16147192   "Foto de papael continuo. De ArnoldReinhold - Trabajo propio, CC BY-SA 3.0"  
 [7]: https://commons.wikimedia.org/w/index.php?curid=36769003  "Foto del teletipo ASR-33. De Rama & Musée Bolo - Trabajo propio, CC BY-SA 2.0 fr, "
 [8]: https://commons.wikimedia.org/w/index.php?curid=115500010 "By U.S. Army Natick Soldier Systems Center - Digital Commonwealth, Public Domain,  "
+[9]: https://commons.wikimedia.org/w/index.php?curid=98843032  "By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0,"  
 
