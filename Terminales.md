@@ -596,24 +596,30 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 # Vídeo Terminal
 
+Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El papel se sustituye por una **pantalla de vídeo**, pasando a ser un **papel electrónico**. Lo mismo que ocurre con el papel se **emula** ahora en la pantalla de vídeo: impresión de caracteres, movimiento del cursor, retorno de carro, salto de línea...
+
+(Foto)  
+
+## Conceptos nuevos
+
+* VT
+* Pantalla de vídeo
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Papel pasa a ser electrónico: Vídeo
-* Aparición vídeo terminal (VT)
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
 * Nuevas acciones de control: movimiento del cursor, atributos, borrar hasta el final de la línea...
-
-(DEBUG)  
-🚧 TODO 🚧
-
-## TODO
 * Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
 * VT01 y VT02 (finales de los 60 - principios de los 70). Eran terminales gráficos vectoriales primitivos, usados en sistemas como el PDP-1 y PDP-4.
 * El VT05 (1975) fue el primer terminal de video alfanumérico de DEC que se popularizó y sirvió como precursor de la famosa serie VT100.
 
+# Terminales virtuales
+
+(DEBUG)  
+🚧 TODO 🚧
 
 # Créditos
 
