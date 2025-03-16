@@ -603,7 +603,9 @@ Fotos: [Video Terminal DEC VT220][9]. Fuente: Wikipedia
 
 En los primeros video terminales la pantalla se limitaba a **imitar** el comportamiento de los **teletipos**. Las acciones eran las mismas. Pero ahora en el monitor se pueden hacer cosas nuevas, como por ejemplo **mover el cursor**, **limpiar la pantalla**, **editar texto**... por ello aparecen **nuevas acciones** que se controlan mediante **caracteres de control** y la combinación de la **tecla CONTROL + letra**. El comportamiendo exacto depende del **modelo de terminal**. Cada **videoterminal** tiene sus propios caracteres de control, definidos en su **manual de usuario**
 
+Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa DEC, a finales de los años 60. Se utilizan con el PDP-1 y PDP-4
 
+El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa serie VT100
 
 ## Conceptos nuevos
 
@@ -615,11 +617,9 @@ En los primeros video terminales la pantalla se limitaba a **imitar** el comport
 
 * Separación teclado-impresión: Dispositivos diferentes
 * Bifurcación: Periférico para sólo imprimir: Impresora
-* Nuevas acciones de control: movimiento del cursor, atributos, borrar hasta el final de la línea...
-* Primer video-terminal: VT05: https://en.wikipedia.org/wiki/VT05
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
-* VT01 y VT02 (finales de los 60 - principios de los 70). Eran terminales gráficos vectoriales primitivos, usados en sistemas como el PDP-1 y PDP-4.
-* El VT05 (1975) fue el primer terminal de video alfanumérico de DEC que se popularizó y sirvió como precursor de la famosa serie VT100.
+
+
 
 # Terminales virtuales
 
@@ -650,6 +650,7 @@ En los primeros video terminales la pantalla se limitaba a **imitar** el comport
 * [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 * Terminal (wikipedia): https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica) 
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
+* Historia de los Video terminales: * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
