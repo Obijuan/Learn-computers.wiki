@@ -646,6 +646,8 @@ Los **Monitores CRT** fueron los primeros en aparecen. Están basados en el [Tub
 
 El [Tubo de rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) se utiliza para representar **información visual** en los monitores, osciloscopios, televisores y radares. Este elemento es común a todos estos dipositivos. Lo que cambia es la electrónica usada para controlarlo
 
+Vamos a describir el CRT **paso a paso**, añadiendo paulativamente los diferentes elementos. No se muestran todos los detalles. Sólo lo necesario para entender la idea de su funcionamiento
+
 (Dibujo)  
 
 (DEBUG)  
