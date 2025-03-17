@@ -642,6 +642,10 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 Los **Monitores CRT** fueron los primeros en aparecen. Están basados en el [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT)
 
+(DEBUG)  
+🚧 TODO 🚧
+* Foto de un monitor CRTs, para que se aprecie lo que ocupa de fondo...
+
 #### Tubos de rayos catódicos
 
 El [Tubo de rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) se utiliza para representar **información visual** en los monitores, osciloscopios, televisores y radares. Este elemento es común a todos estos dipositivos. Lo que cambia es la electrónica usada para controlarlo
