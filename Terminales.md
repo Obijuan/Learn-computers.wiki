@@ -656,12 +656,6 @@ Vamos a describir el CRT **paso a paso**, añadiendo paulativamente los diferent
 (DEBUG)  
 🚧 TODO 🚧
 
-(Dibujo)  
-
-(DEBUG)  
-🚧 TODO 🚧
-* Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=48928866
-
 #### Pantallas CRT
 
 * Electrónica, funcionamiento.... elegir otro nombre para la sección
