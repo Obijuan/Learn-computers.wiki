@@ -43,6 +43,7 @@
   * [Pantallas de vídeo](#pantallas-de-v%C3%ADdeo)  
     * [Ventajas del uso de pantallas](#ventajas-del-uso-de-pantallas)  
     * [Monitores CRT](#monitores-crt)  
+      * [Tubos de rayos catódicos](#tubos-de-rayos-cat%C3%B3dicos)  
   * [VT05](#vt05)  
   
   
