@@ -639,8 +639,7 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 ### Monitores CRT
 
-(DEBUG)  
-🚧 TODO 🚧
+Los **Monitores CRT** fueron los primeros en aparecen. Están basados en el [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT)
 
 #### Tubos de rayos catódicos
 
