@@ -41,6 +41,7 @@
   * [Conceptos nuevos](#conceptos-nuevos-3)  
 * [Vídeo terminal](#v%C3%ADdeo-terminal)  
   * [Pantallas de vídeo](#pantallas-de-v%C3%ADdeo)  
+    * [Ventajas del uso de pantallas](#ventajas-del-uso-de-pantallas)  
   * [VT05](#vt05)  
   
   
