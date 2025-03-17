@@ -611,7 +611,7 @@ En los primeros video terminales la pantalla se limitaba a **imitar** el comport
 
 Una **gran mejora** es la **mayor velocidad** de estos terminales. Al NO ser mecánicos, la velocidad de impresión de los caracteres en la pantalla es mucho mayor, y por tanto la velocidad de transmisión también lo puede ser
 
-Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4. La familia de terminales **VTx** de DEC se hizo muy popular y marcó un estándar a seguir. Veremos los detalles de algunos de los modelos más importantes
+Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT02 de la empresa [DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation), a finales de los años 60. Se utilizan con el PDP-1 y PDP-4. La familia de terminales **VTx** de DEC se hizo muy popular y marcó un estándar a seguir. Veremos los detalles de algunos de los modelos más importantes en las siguientes secciones
 
 ## Pantalla CRT
 
