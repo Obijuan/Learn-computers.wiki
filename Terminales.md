@@ -40,7 +40,7 @@
   * [El primer terminal](#el-primer-terminal)  
   * [Conceptos nuevos](#conceptos-nuevos-3)  
 * [Vídeo terminal](#v%C3%ADdeo-terminal)  
-  * [Pantalla CRT](#pantalla-crt)  
+  * [Pantallas de vídeo](ht#pantallas-de-v%C3%ADdeo)  
   * [VT05](#vt05)  
   
   
