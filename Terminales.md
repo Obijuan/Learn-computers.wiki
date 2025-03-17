@@ -640,7 +640,7 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 ### Monitores CRT
 
-Los **Monitores CRT** fueron los primeros en aparecen. Están basados en el [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT)
+Los **Monitores CRT** fueron los primeros que aparecieron. En su interior tienen un [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT), y por ello tienen una gran profundidad y **ocupan mucho espacio**, frente a las pantallas planas LCD actuales
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -656,6 +656,7 @@ Vamos a describir el CRT **paso a paso**, añadiendo paulativamente los diferent
 
 (DEBUG)  
 🚧 TODO 🚧
+* Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=48928866
 
 #### Pantallas CRT
 
