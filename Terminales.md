@@ -640,11 +640,9 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 ### Monitores CRT
 
-Los **Monitores CRT** fueron los primeros que aparecieron. En su interior tienen un [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT), y por ello tienen una gran profundidad y **ocupan mucho espacio**, frente a las pantallas planas LCD actuales
+Los **Monitores CRT** fueron los primeros que aparecieron. En su interior tienen un [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT), y por ello tienen gran grosor (profundidad) y **ocupan mucho espacio**, frente a las pantallas planas LCD actuales
 
-(DEBUG)  
-🚧 TODO 🚧
-* Foto de un monitor CRTs, para que se aprecie lo que ocupa de fondo...
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-04-monitor-crt.svg)  
 
 #### Tubos de rayos catódicos
 
