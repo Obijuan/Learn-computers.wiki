@@ -655,6 +655,8 @@ Vamos a describir el CRT **paso a paso**, añadiendo paulativamente los diferent
 
 Empezamos por el propio tubo, que puede tener diferentes formas. En su interior está hecho el vacío. Uno de los extremos es más ancho y grande, y es el que se usa de **pantalla**. Su parte interior está recubierta de un material que brilla cuando los electrones impactan sobre él. Típicamente se usaba fósforo, y que genera un color verde. Por eso las pantallas originales eran **verdes** (y monocromas). La pantalla es uniforme, pero nosotros la dibujaremos con un **centro** y los dos ejes x e y, para usarlos como referencia
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-06-crt-tubo.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
