@@ -657,6 +657,8 @@ Empezamos por el propio tubo, que puede tener diferentes formas. En su interior 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-06-crt-tubo.svg)  
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-07-crt-emisor.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
