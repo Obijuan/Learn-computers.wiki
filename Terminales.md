@@ -657,6 +657,8 @@ Empezamos por el propio tubo, que puede tener diferentes formas. En su interior 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-06-crt-tubo.svg)  
 
+Dentro del tubo hay un **emisor de electrones**, que está conectado a una **fuente de alimentación** (Tensión V+). Emite un **haz de electrones** que van en línea recta hacia el **centro de la pantalla**. Este haz incide sobre la pantalla, que tiene en su parte interior un película de **fósforo** que **emite luz** al impactar los electrones. Lo que vemos es un **punto** luminoso en el centro de la pantalla
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-07-crt-emisor.svg)  
 
 (DEBUG)  
