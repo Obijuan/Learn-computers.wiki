@@ -659,7 +659,11 @@ Empezamos por el propio tubo, que puede tener diferentes formas. En su interior 
 
 Dentro del tubo hay un **emisor de electrones**, que está conectado a una **fuente de alimentación** (Tensión V+). Emite un **haz de electrones** que van en línea recta hacia el **centro de la pantalla**. Este haz incide sobre la pantalla, que tiene en su parte interior un película de **fósforo** que **emite luz** al impactar los electrones. Lo que vemos es un **punto** luminoso en el centro de la pantalla
 
+La **intensidad del haz** se regula con una entrada de tensión $ V_b $. Si la tensión es 0, NO hay emisión de electrones. Si la tensión es la máxima, se genera un haz con muchos electrones, lo que provoca que el punto **luzca con mayor intensidad**
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-07-crt-emisor.svg)  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
