@@ -671,6 +671,14 @@ En la trayectoria del haz de electrones también se sitúan otras dos placas, co
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-09-crt-deflector-x.svg)  
 
+Cuando se activan **ambas placas de deflexión**, horizontal y vertical, aplicando sobre ellas las tensiones $V_x$ e $V_y$ respectivamente, logramos que el haz de electrones se posiciones en **cualquier parte de la pantalla**. Así podemos dibujar un punto en cualquier punto (x,y) de la pantalla, sin mas que aplicar las tensiones $V_x$ e $V_y$ correctas
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-10-crt-deflector-x-y.svg)  
+
+De manera esquemática el **tubo de rayos catódicos** lo podemos representar como una pantalla que tiene 2 entradas de alimentación: $V_+$ y GND, y 3 entradas analógicas correspondientes al brillo ($V_b$), Posición x ($V_x$) y posición Y ($V_y$)
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-11-crt-conexiones.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
