@@ -679,15 +679,11 @@ De manera esquemática el **tubo de rayos catódicos** lo podemos representar co
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-11-crt-conexiones.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
-#### Pantallas CRT
-
-* Electrónica, funcionamiento.... elegir otro nombre para la sección
+#### Electrónica
 
 (DEBUG)  
 🚧 TODO 🚧
+
 
 ### Monitores LCD
 
