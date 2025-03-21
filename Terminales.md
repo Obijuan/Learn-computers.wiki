@@ -44,6 +44,7 @@
     * [Ventajas del uso de pantallas](#ventajas-del-uso-de-pantallas)  
     * [Monitores CRT](#monitores-crt)  
       * [Tubos de rayos catódicos](#tubos-de-rayos-cat%C3%B3dicos)  
+      * [Electrónica](#electr%C3%B3nica)  
   * [VT05](#vt05)  
   
   
