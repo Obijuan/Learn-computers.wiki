@@ -688,9 +688,11 @@ Por otro lado, al finalizar un barrido horizontal el haz avanza hacia la siguien
 
 En esta figura se muestra este proceso de **rasterización**:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-12-crt-rasterizacion.svg)  
 
+Cuando se produce el retroceso vertical, se ha completado el dibujo de un **fotograma**, que también denominamos **frame**. Este proceso de rasterización se repite continuamente a una frecuencia mayor a **50Hz** para que se produzca la ilusión óptica de la visualización de una imagen en el ojo humano
 
+#### Funcionamiento interno del monitor
 
 (DEBUG)  
 🚧 TODO 🚧
