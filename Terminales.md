@@ -45,7 +45,6 @@
     * [Monitores CRT](#monitores-crt)  
       * [Tubos de rayos catódicos](#tubos-de-rayos-cat%C3%B3dicos)  
       * [Rasterización](#rasterizaci%C3%B3n)  
-      * [Electrónica](#electr%C3%B3nica)  
   * [VT05](#vt05)  
   
   
