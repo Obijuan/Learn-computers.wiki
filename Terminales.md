@@ -680,7 +680,7 @@ De manera esquemática el **tubo de rayos catódicos** lo podemos representar co
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-11-crt-conexiones.svg)  
 
-#### Electrónica
+#### Rasterización
 
 (DEBUG)  
 🚧 TODO 🚧
