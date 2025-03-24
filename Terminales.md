@@ -695,6 +695,16 @@ Cuando se produce el retroceso vertical, se ha completado el dibujo de un **foto
 
 #### Señales de vídeo y sincronización  
 
+El monitor tiene 2 conectores. Uno es el de **alimentación**, que se enchufa a la red eléctrica. El otro conector lleva las señales al CRT para generar las imágenes
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-13-crt-electronica.svg)  
+
+El **circuito de barrido horizontal** genera una señal triángular, lo que produce el barrido horizontal: El haz se mueve de izquierda a derecha. La señal **HSYNC** indica que el haz debe realizar el **retroceso horizontal**. Lo que hace es que se inicializa la tensión **vx** y se emite un nuevo diente de sierra
+
+La misma señal **HSYNC** hace que el **circuito de barrido vertical** incremente el valor de la tensión **vy** para apuntar a la siguiente línea. Cuando se recibe la señal **VSYNC** se comienza el **retroceso vertical**
+
+Para tener un poco más de intuición sobre cómo funcionan estas señales, vamos a ver un **ejemplo muy sencillo**. Supongamos que tenemos un monitor ficticio de **resolución 4x2 píxeles**: sólo 2 filas de 4 píxeles cada una
+
 (DEBUG)  
 🚧 TODO 🚧
 
