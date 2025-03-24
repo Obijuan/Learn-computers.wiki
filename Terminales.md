@@ -722,8 +722,6 @@ Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denom
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos
-
 ## VT05
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
