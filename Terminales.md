@@ -742,6 +742,9 @@ Los píxeles se activan de uno en uno, secuencialmente, según llega la señal d
 
 ## Funcionamiento
 
+El funcionamiento del **videoterminal** es similar al del teletipo. Todos los caracteres que se teclean se envían por la línea serie al computador (TX), y también hacia el propio terminal si está activo el **modo local** (eco local). Los caracteres recibidos desde el computador se procesan primero, para determinar si son **caracteres visibles** o bien **caracteres de control**
+
+Los **caracteres visibles** se almacenan en la memoria del terminal
 
 (DEBUG)  
 🚧 TODO 🚧
