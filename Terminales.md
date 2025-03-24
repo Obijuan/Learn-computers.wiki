@@ -806,7 +806,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://terminals-wiki.org/wiki/index.php/DEC_VT50
+* https://terminals-wiki.org/wiki/index.php/DEC_VT100
 
 ## Conceptos nuevos
 
