@@ -746,6 +746,14 @@ La última capa es el **cristal** donde se **muestran los píxeles**. Las moléc
 (DEBUG)  
 🚧 TODO 🚧
 
+## Funcionamiento
+
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* Con independencia de si el monitor es CRT o LCD, el video terminal almacena en una memoria los caracteres recibidos. Estos caracteres son los que se dibujan en la pantalla (refresco) a partir de la CGROM
+
 ## VT05
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
