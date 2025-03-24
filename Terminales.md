@@ -776,6 +776,17 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 * Teclas para movimiento del cursor: UP, DOWN, LEFT, RIGHT
 * Tecla para llevar el cursor a HOME
 
+### Caracteres de control
+
+| Código | ID  | Tecla  | Descripción |
+|--------|-----|--------|-------------|
+| 7      | BEL | Ctrl-G | Sonido de campana |
+| 8      | BS  | Ctrl-H | Cursor izquierda  |
+| 0x18   |     |        | Cursor derecha    |
+| 
+
+* 
+
 (DEBUG)  
 🚧 TODO 🚧
 
