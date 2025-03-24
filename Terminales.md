@@ -733,13 +733,10 @@ El funcionamiento es totalmente diferente a los CRTs. Veremos un **ejemplo MUY S
 
 La pantalla está formada por **3 capas** apiladas. Una de ellas es **emisora de luz** (polarizada). En el centro se sitúa una capa con las **moléculas de cristal líquido**, organizadas en un array de 3 x 2. Estas **moléculas** son las definen nuestros **píxeles**. Están todas ellas interconectadas, fila a fila, y columna a columna. De esta forma se puede activar cada pixel sin más que aplicar una tensión a la fila y columna correspondiente
 
-(DEBUG)  
-🚧 TODO 🚧
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-15-lcd.svg)  
 
 La última capa es el **cristal** donde se **muestran los píxeles**. Las moléculas de cristal líquido **cambian su alineación** con la tensión aplicada. Con una cierta alineación, dejan pasar la luz polarizada, y el **pixel** en cuestión **será visible**. Pero si se aplica otra tensión diferente, las moléculas se alinean en otra dirección, NO dejando pasar la luz. En los LCDs monocromos sólo se tienen estos dos estados: dejar pasar o no la luz. Pero cambiando el ángulo se consiguen diferentes intensidades lo que permite tener niveles de grises
 
- 
 
 (DEBUG)  
 🚧 TODO 🚧
