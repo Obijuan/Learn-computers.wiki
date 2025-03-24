@@ -748,12 +748,14 @@ Los **caracteres visibles** se almacenan en **la memoria del terminal**, en la d
 
 El proceso se repite con el resto de líneas de la primera fila de caracteres, y así sucesivamente con todas las filas de caracteres. El proceso se resume en **este esquema**
 
-(DEBUG)  
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-17-memoria.svg)  
 
-* Con independencia de si el monitor es CRT o LCD, el video terminal almacena en una memoria los caracteres recibidos. Estos caracteres son los que se dibujan en la pantalla (refresco) a partir de la CGROM
+Si lo que se recibe es un **carácter de control**, no se almacena en memoria, sino que se procesa y se actúa en consecuencia. Por ejemplo borrar el carácter, mover el cursor, emitir un pitido, etc...
 
 ## VT05
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
