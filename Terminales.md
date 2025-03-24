@@ -45,7 +45,7 @@
     * [Monitores CRT](#monitores-crt)  
       * [Tubos de rayos catódicos](#tubos-de-rayos-cat%C3%B3dicos)  
       * [Rasterización](#rasterizaci%C3%B3n)  
-      * [Funcionamiento interno del monitor](#funcionamiento-interno-del-monitor)  
+      * [Señales de vídeo y sincronización](#se%C3%B1ales-de-v%C3%ADdeo-y-sincronizaci%C3%B3n)  
   * [VT05](#vt05)  
   
   
