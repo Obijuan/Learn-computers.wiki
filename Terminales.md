@@ -723,7 +723,7 @@ Si quieres aprender más sobre los circuitos implicados en el control de las pan
 
 ### Monitores LCD
 
-Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **señales de sintronización vertical** y **horizontal**, **refresco**, **rasteización**, etc...
+Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **señales de sintronización vertical** y **horizontal**, **refresco**, **rasterización**, etc...
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-16-lcd-monitor.jpg)  
 Foto: [Monitor LCD][14]. Fuente: Wikipedia
