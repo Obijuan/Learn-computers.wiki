@@ -47,6 +47,7 @@
       * [Rasterización](#rasterizaci%C3%B3n)  
       * [Señales de vídeo y sincronización](#se%C3%B1ales-de-v%C3%ADdeo-y-sincronizaci%C3%B3n)  
     * [Monitores LCD](#monitores-lcd)  
+  * [Funcionamiento](#funcionamiento-1)  
   * [VT05](#vt05)  
   
   
