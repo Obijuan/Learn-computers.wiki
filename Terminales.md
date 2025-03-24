@@ -782,13 +782,16 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 |--------|-----|--------|-------------|
 | 7      | BEL | Ctrl-G | Sonido de campana |
 | 8      | BS  | Ctrl-H | Cursor izquierda  |
+| 9      | HT  |        | Tabulador horizontal |
+| 0x0A   | LF  |        | Salto de linea |
+| 0x0B   |     |        | Cursor abajo |
+| 0x0D   | CR  |        | Retorno de carro |
+| 0x0E   | CAD |        | Direct Cursor Addressing: Posicionar el cursor |
 | 0x18   |     |        | Cursor derecha    |
-| 
-
-* 
-
-(DEBUG)  
-🚧 TODO 🚧
+| 0x1A   |     |        | Cursor arriba
+| 0x1D   | HOME |        | Cursor al inicio |
+| 0x1E   | EOL  |        | Borrar hasta el final de la linea |
+| 0x1F   | EOS  |        | Borrar desde el cursor hasta la última linea |
 
 ## Conceptos nuevos
 
