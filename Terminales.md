@@ -752,7 +752,7 @@ El proceso se repite con el resto de líneas de la primera fila de caracteres, y
 
 Si lo que se recibe es un **carácter de control**, no se almacena en memoria, sino que se procesa y se actúa en consecuencia. Por ejemplo borrar el carácter, mover el cursor, emitir un pitido, etc...
 
-La **CGROM** es la memoria donde están almacenados **los píxeles** que componen cada uno de los caracteres. Por ejemplo, el Carácter 'A' de 7x5 píxeles estaría almacenado en esta memoria de la siguiente manera:
+La **CGROM** es la memoria donde están almacenados **los píxeles** que componen cada uno de los caracteres. Por ejemplo, el Carácter 'A' de 5x7 píxeles estaría almacenado en esta memoria de la siguiente manera:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-18-cgrom-A.svg)  
 
