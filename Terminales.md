@@ -703,7 +703,19 @@ El **circuito de barrido horizontal** genera una señal triángular, lo que prod
 
 La misma señal **HSYNC** hace que el **circuito de barrido vertical** incremente el valor de la tensión **vy** para apuntar a la siguiente línea. Cuando se recibe la señal **VSYNC** se comienza el **retroceso vertical**
 
-Para tener un poco más de intuición sobre cómo funcionan estas señales, vamos a ver un **ejemplo muy sencillo**. Supongamos que tenemos un monitor ficticio de **resolución 4x2 píxeles**: sólo 2 filas de 4 píxeles cada una
+Para tener un poco más de intuición sobre cómo funcionan estas señales, vamos a ver un **ejemplo muy sencillo**. Supongamos que tenemos un monitor ficticio de **resolución 4x2 píxeles**: sólo 2 filas de 4 píxeles cada una. En la pantalla se está mostrando este patrón, en el que hay 4 píxeles encendidos y 4 apagados:
+
+```
+🔴 🔴 
+ 🔴 🔴  
+```
+
+En esta figura se muestra el **valor de todas las señales**. Todas ellas son **digitales**: lo que se envían son 2 valores de tensión diferentes que representan los bits 0 y 1. El valor de los 8 píxeles se envía en serie a través de la señal de vídeo. Primero el valor de los 4 píxeles de la primera línea, y luego los 4 de la segunda. Cada vez que se termina una línea, se activa la señal HSYNC. Cuando se termina de enviar la segunda línea, se activan HSYNC y VSYNC, y se vuelve a comenzar
+
+(Dibujo)  
+
+
+Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denomina refresco. Al menos hay que enviar las 2 líneas a una frecuencia de 50Hz, para que sea apreciable por el ojo humano 
 
 (DEBUG)  
 🚧 TODO 🚧
