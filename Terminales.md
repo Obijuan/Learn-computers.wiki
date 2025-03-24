@@ -693,7 +693,7 @@ En esta figura se muestra este proceso de **rasterización**:
 
 Cuando se produce el retroceso vertical, se ha completado el dibujo de un **fotograma**, que también denominamos **frame**. Este proceso de rasterización se repite continuamente a una frecuencia mayor a **50Hz** para que se produzca la ilusión óptica de la visualización de una imagen en el ojo humano
 
-#### Funcionamiento interno del monitor
+#### Señales de vídeo y sincronización  
 
 (DEBUG)  
 🚧 TODO 🚧
