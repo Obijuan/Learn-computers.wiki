@@ -719,6 +719,8 @@ En esta figura se muestra el **valor de todas las señales**. Todas ellas son **
 
 Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denomina **refresco**. Al menos hay que enviar 50 frames por segundo (frecuencia de 50Hz), para que sea apreciable por el ojo humano 
 
+Si quieres aprender más sobre los circuitos implicados en el control de las pantallas, puedes consultar [el Cuaderno Técnico 20][12] y el [Cuaderno técnico][13] de FPGAs Libres
+
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -839,4 +841,10 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 [9]: https://commons.wikimedia.org/w/index.php?curid=98843032  "By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0,"  
 [10]: https://terminals-wiki.org/wiki/index.php/File:VT05.jpg "Foto del terminal VT05. Terminals-wiki. License: Attribution-Share Alike 3.0 Unported]"
 [11]: https://commons.wikimedia.org/w/index.php?curid=48928866 "Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0" 
+[12]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs "Cuaderno técnico 20 de FPGAs Libres: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs"
+[13]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs "Cuaderno técnico 21 de FPGAs Libres: Pantallas de video. Fundamentos. Matriz de 4x4 LEDs"
+
+
+
+https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs
 
