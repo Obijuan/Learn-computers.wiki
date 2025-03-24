@@ -725,8 +725,10 @@ Si quieres aprender más sobre los circuitos implicados en el control de las pan
 
 Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **senañeles de sintronización vertical** y **horizontal**, **refresco**, **rasteización**, etc...
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-16-lcd-monitor.jpg)  
+Foto: [Monitor LCD][14]. Fuente: Wikipedia
 (Dibujo de un monitor LCD)  
-Oleh Blue tooth7 - Karya sendiri, CC BY 3.0, https://id.wikipedia.org/w/index.php?curid=469034
+
 (DEBUG)  
 🚧 TODO 🚧
 
@@ -814,6 +816,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 * [9]: Foto del Video Terminal DEC VT220. By Tom Page - https://www.flickr.com/photos/tompagenet/34430050852/, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=98843032  
 * [10]: Foto del terminal VT05. Terminals-wiki. License: Attribution-Share Alike 3.0 Unported. https://terminals-wiki.org/wiki/index.php/File:VT05.jpg 
 * [11]: Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0. https://commons.wikimedia.org/w/index.php?curid=48928866 
+* [14]: Foto de un monitor LCD. By Karya sendiri, CC BY 3.0, https://id.wikipedia.org/w/index.php?curid=469034
 
 # Enlaces:
 
@@ -838,8 +841,6 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 [11]: https://commons.wikimedia.org/w/index.php?curid=48928866 "Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0" 
 [12]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs "Cuaderno técnico 20 de FPGAs Libres: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs"
 [13]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs "Cuaderno técnico 21 de FPGAs Libres: Pantallas de video. Fundamentos. Matriz de 4x4 LEDs"
+[14]: https://id.wikipedia.org/w/index.php?curid=469034 "Foto de un monitor LCD. By Karya sendiri, CC BY 3.0"
 
-
-
-https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs
 
