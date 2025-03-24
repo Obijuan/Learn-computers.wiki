@@ -737,9 +737,7 @@ La pantalla está formada por **3 capas** apiladas. Una de ellas es **emisora de
 
 La última capa es el **cristal** donde se **muestran los píxeles**. Las moléculas de cristal líquido **cambian su alineación** con la tensión aplicada. Con una cierta alineación, dejan pasar la luz polarizada, y el **pixel** en cuestión **será visible**. Pero si se aplica otra tensión diferente, las moléculas se alinean en otra dirección, NO dejando pasar la luz. En los LCDs monocromos sólo se tienen estos dos estados: dejar pasar o no la luz. Pero cambiando el ángulo se consiguen diferentes intensidades lo que permite tener niveles de grises
 
-
-(DEBUG)  
-🚧 TODO 🚧
+Los píxeles se activan de uno en uno, secuencialmente, según llega la señal de vídeo. Por eso el concepto de **raster de escaneo** sigue vigente. No hay un haz, pero sí un pixel que será el siguiente en refrescarse. Este proceso se realiza igual que con los CRTs: **escaneo horizontal** y **escaneo vertical**
 
 ## Funcionamiento
 
