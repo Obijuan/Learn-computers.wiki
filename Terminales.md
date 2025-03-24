@@ -719,6 +719,10 @@ Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denom
 
 ### Monitores LCD
 
+Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **senañeles de sintronización** vertical y horizontal, **refresco**, etc...
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
