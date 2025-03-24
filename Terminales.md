@@ -752,10 +752,9 @@ El proceso se repite con el resto de líneas de la primera fila de caracteres, y
 
 Si lo que se recibe es un **carácter de control**, no se almacena en memoria, sino que se procesa y se actúa en consecuencia. Por ejemplo borrar el carácter, mover el cursor, emitir un pitido, etc...
 
-## VT05
+En las siguientes secciones vamos a ver algunos de los **videterminales** más usados
 
-(DEBUG)  
-🚧 TODO 🚧
+## VT05
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
