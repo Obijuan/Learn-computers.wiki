@@ -767,15 +767,14 @@ Foto: [Terminal VT05][10]. Fuente: Terminals-wiki
 
 En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
 
-(DEBUG)  
-🚧 TODO 🚧
-* Solo caracteres ASCII en mayúscula
+* 63 Caracteres de 5x7 píxeles. Sólo caracteres en Mayúsculas
 * Resolución de 20 filas x 72 columnas
-* Permite posicionar el cursor en cualquier posición
+* Posibilidad de colocar el cursor en cualquier posición
 * Velocidad máxima: 2400 baudios
-* Pantallas CRT
-* https://terminals-wiki.org/wiki/index.php/DEC_VT05
-* https://vt100.net/docs/vt05-rm/
+* Pantalla CRT
+* Cursor parpadeante
+* Teclas para movimiento del cursor: UP, DOWN, LEFT, RIGHT
+* Tecla para llevar el cursor a HOME
 
 (DEBUG)  
 🚧 TODO 🚧
