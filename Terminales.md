@@ -794,6 +794,20 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 | 0x1E   | EOL  |        | Borrar hasta el final de la linea |
 | 0x1F   | EOS  |        | Borrar desde el cursor hasta la última linea |
 
+## VT50
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* https://terminals-wiki.org/wiki/index.php/DEC_VT50
+
+## VT100
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* https://terminals-wiki.org/wiki/index.php/DEC_VT50
+
 ## Conceptos nuevos
 
 * VT
