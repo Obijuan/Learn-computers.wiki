@@ -726,6 +726,10 @@ Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denom
 
 Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **senañeles de sintronización vertical** y **horizontal**, **refresco**, **rasteización**, etc...
 
+(Dibujo de un monitor LCD)  
+(DEBUG)  
+🚧 TODO 🚧
+
 El funcionamiento es totalmente diferente a los CRTs. Veremos un **ejemplo MUY SIMPLIFICADO** de una pantalla de sólo **6 píxeles**, agrupados en dos filas de 3 píxeles cada una. La idea es mostrar el **principio de funcionamiento**, pero sin entrar en los detalles
 
 La pantalla está foramda por **3 capas** apiladas. Una de ellas es **emisora de luz** (polarizada). En el centro se sitúa una capa con las **moléculas de cristal líquido**, organizadas en un array de 3 x 2. Estas **moléculas** son las definen nuestros **píxeles**. Están todas ellas interconectadas, fila a fila, y columna a columna. De esta forma se puede activar cada pixel sin más que aplicar una tensión a la fila y columna correspondiente
