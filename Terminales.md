@@ -717,11 +717,24 @@ En esta figura se muestra el **valor de todas las señales**. Todas ellas son **
 
 Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denomina refresco. Al menos hay que enviar las 2 líneas a una frecuencia de 50Hz, para que sea apreciable por el ojo humano 
 
+
+(DEBUG)  
+🚧 TODO 🚧
+* Referencia al cuaderno técnico sobre Displays
+
 ### Monitores LCD
 
-Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **senañeles de sintronización** vertical y horizontal, **refresco**, etc...
+Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **senañeles de sintronización vertical** y **horizontal**, **refresco**, **rasteización**, etc...
 
+El funcionamiento es totalmente diferente a los CRTs. Veremos un **ejemplo MUY SIMPLIFICADO** de una pantalla de sólo **6 píxeles**, agrupados en dos filas de 3 píxeles cada una. La idea es mostrar el **principio de funcionamiento**, pero sin entrar en los detalles
 
+La pantalla está foramda por **3 capas** apiladas. Una de ellas es **emisora de luz** (polarizada). En el centro se sitúa una capa con las **moléculas de cristal líquido**, organizadas en un array de 3 x 2. Estas **moléculas** son las definen nuestros **píxeles**. Están todas ellas interconectadas, fila a fila, y columna a columna. De esta forma se puede activar cada pixel sin más que aplicar una tensión a la fila y columna correspondiente
+
+(Dibujo)  
+
+La última capa es el **cristal** donde se **muestran los píxeles**. Las moléculas de cristal líquido **cambian su alineación** con la tensión aplicada. Con una cierta alineación, dejan pasar la luz polarizada, y el **pixel** en cuestión **será visible**. Pero si se aplica otra tensión diferente, las moléculas se alinean en otra dirección, NO dejando pasar la luz. En los LCDs monocromos sólo se tienen estos dos estados: dejar pasar o no la luz. Pero cambiando el ángulo se consiguen diferentes intensidades lo que permite tener niveles de grises
+
+ 
 
 (DEBUG)  
 🚧 TODO 🚧
