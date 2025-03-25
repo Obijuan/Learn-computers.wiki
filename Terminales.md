@@ -794,12 +794,12 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 | 0x1E   | EOL  |        | Borrar hasta el final de la linea |
 | 0x1F   | EOS  |        | Borrar desde el cursor hasta la última linea |
 
-## VT50
+## VT52
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://terminals-wiki.org/wiki/index.php/DEC_VT50
+* https://terminals-wiki.org/wiki/index.php/DEC_VT52
 
 ## VT100
 
@@ -807,6 +807,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 🚧 TODO 🚧
 
 * https://terminals-wiki.org/wiki/index.php/DEC_VT100
+* Mirar manual.. en principio ya incluye secuencias ANSI!!
 
 ## Conceptos nuevos
 
@@ -817,10 +818,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 (DEBUG)  
 🚧 TODO 🚧
 
-* Separación teclado-impresión: Dispositivos diferentes
-* Bifurcación: Periférico para sólo imprimir: Impresora
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
-* IBM 2260 Video Display. It used a sonic delay line to refresh the screen. See http://en.wikipedia.org/wiki/IBM_2260
 
 ## OTROS
 
