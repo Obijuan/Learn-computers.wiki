@@ -796,10 +796,15 @@ Estos son los **caracteres de control** implementados
 
 ## VT52
 
+El [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52) (1977) fue otro modelo muy popular de DEC, de la **serie VT5x**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-02-vt05.jpg)  
+Foto: [Terminal VT52][15]. Fuente: Terminals-wiki  
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://terminals-wiki.org/wiki/index.php/DEC_VT52
+* 
 * Manual de usuario: https://manx-docs.org/details.php/1,3016  
 
 ## VT100
@@ -849,6 +854,8 @@ Estos son los **caracteres de control** implementados
 * [10]: Foto del terminal VT05. Terminals-wiki. License: Attribution-Share Alike 3.0 Unported. https://terminals-wiki.org/wiki/index.php/File:VT05.jpg 
 * [11]: Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0. https://commons.wikimedia.org/w/index.php?curid=48928866 
 * [14]: Foto de un monitor LCD. By Karya sendiri, CC BY 3.0, https://id.wikipedia.org/w/index.php?curid=469034
+* [15]: Foto del Video Terminal DEC VT52. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg
+
 
 # Enlaces:
 
