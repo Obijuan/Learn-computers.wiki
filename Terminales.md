@@ -850,6 +850,7 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 (DEBUG)  
 🚧 TODO 🚧
 
+* Manual de usuario: https://vt100.net/docs/vt100-ug/  
 * https://terminals-wiki.org/wiki/index.php/DEC_VT100
 * Mirar manual.. en principio ya incluye secuencias ANSI!!  
 * Mirar qué atributos tiene
