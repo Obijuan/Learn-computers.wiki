@@ -854,6 +854,7 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 * https://terminals-wiki.org/wiki/index.php/DEC_VT100
 * Mirar manual.. en principio ya incluye secuencias ANSI!!  
 * Mirar qué atributos tiene
+* https://bitsavers.org/pdf/dec/terminal/vt100/EK-VT100-UG-002_VT100_User_Guide_Jan79.pdf
 
 ## Conceptos nuevos
 
