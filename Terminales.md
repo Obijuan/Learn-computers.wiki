@@ -49,7 +49,6 @@
     * [Monitores LCD](#monitores-lcd)  
   * [Funcionamiento](#funcionamiento-1)  
   * [VT05](#vt05)  
-    * [Caracteres de control](#caracteres-de-control)   
   
   
 
@@ -777,7 +776,7 @@ En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/inde
 * Teclas para movimiento del cursor: UP, DOWN, LEFT, RIGHT
 * Tecla para llevar el cursor a HOME
 
-### Caracteres de control
+Estos son los **caracteres de control** implementados
 
 | Código | ID  | Tecla  | Descripción |
 |--------|-----|--------|-------------|
