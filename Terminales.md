@@ -881,5 +881,5 @@ Foto: [Terminal VT52][15]. Fuente: Terminals-wiki
 [12]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-v%C3%ADdeo.-Fundamentos.-Display-de-1x4-LEDs "Cuaderno técnico 20 de FPGAs Libres: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs"
 [13]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs "Cuaderno técnico 21 de FPGAs Libres: Pantallas de video. Fundamentos. Matriz de 4x4 LEDs"
 [14]: https://id.wikipedia.org/w/index.php?curid=469034 "Foto de un monitor LCD. By Karya sendiri, CC BY 3.0"
-
+[15]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg "Foto del Video Terminal DEC VT52. By Terminal-wiki - "  
 
