@@ -49,6 +49,7 @@
     * [Monitores LCD](#monitores-lcd)  
   * [Funcionamiento](#funcionamiento-1)  
   * [VT05](#vt05)  
+  * [VT52](#vt52)  
   
   
 
