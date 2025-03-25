@@ -798,7 +798,7 @@ Estos son los **caracteres de control** implementados
 
 El [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52) (1977) fue otro modelo muy popular de DEC, de la **serie VT5x**
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-02-vt05.jpg)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-19-vt52.png)  
 Foto: [Terminal VT52][15]. Fuente: Terminals-wiki  
 
 (DEBUG)  
