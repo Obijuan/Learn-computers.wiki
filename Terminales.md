@@ -800,6 +800,7 @@ Estos son los **caracteres de control** implementados
 🚧 TODO 🚧
 
 * https://terminals-wiki.org/wiki/index.php/DEC_VT52
+* Manual de usuario: https://manx-docs.org/details.php/1,3016  
 
 ## VT100
 
