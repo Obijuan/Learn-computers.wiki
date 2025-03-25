@@ -801,11 +801,13 @@ El [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52) (1977) fue otro mo
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-19-vt52.png)  
 Foto: [Terminal VT52][15]. Fuente: Terminals-wiki  
 
+En [su manual de usuario](https://manx-docs.org/details.php/1,3016) se encuentran todos los detalles. Resumimos los aspectos más relevantes:
+
+* 
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* 
-* Manual de usuario: https://manx-docs.org/details.php/1,3016  
 
 ## VT100
 
