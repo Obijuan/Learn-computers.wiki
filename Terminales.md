@@ -769,9 +769,9 @@ Foto: [Terminal VT05][10]. Fuente: Terminals-wiki
 En la [wiki de terminales (Terminals-wiki)](https://terminals-wiki.org/wiki/index.php/DEC_VT05) podemos encontrar mucha informacion sobre el terminal VT05, así como [su manual de usuario](https://vt100.net/docs/vt05-rm/). A continuación resumimos la información más relevante
 
 * 63 Caracteres de 5x7 píxeles. Sólo caracteres en Mayúsculas
-* Resolución de 20 filas x 72 columnas
+* Resolución de **20x72** (filas x columnas)
 * Posibilidad de colocar el cursor en cualquier posición
-* Velocidad máxima: 2400 baudios
+* Velocidad máxima: **2400 baudios**
 * Pantalla CRT
 * Cursor parpadeante
 * Teclas para movimiento del cursor: UP, DOWN, LEFT, RIGHT
@@ -803,11 +803,46 @@ Foto: [Terminal VT52][15]. Fuente: Terminals-wiki
 
 En [su manual de usuario](https://manx-docs.org/details.php/1,3016) se encuentran todos los detalles. Resumimos los aspectos más relevantes:
 
-* 
+* Ya soporta caracteres tanto en MAYÚSCULAS como en minúsculas. Por ello incorpora las teclas nuevas **Shift** y **Caps Lock**
+* Resolución de **24x80** (filas x columnas)
+* Velocidad máxima:  **9600 baudios**
+* Secuencias de escape mediante el carácter **ESC**
 
-(DEBUG)  
-🚧 TODO 🚧
+En estes terminal ya se empiezan a utilizar muchas señales de control, y por tanto los caracters de control ASCII se **quedan cortos**. Por ello se incluye el **carácter de escape ESC** segudio de un número de 7 bits para (representado por un carácter) para generar más acciones de control. Técnicamente ya no son carácter de control, sino **secuencias de ESCAPE**
 
+Estos son los **caracteres de control** implementados
+
+| Código | ID | Descripción |
+|--------|----|-------------|
+| 0x07   | BEL | Sonar la campana |
+| 0x08   | BS | Cursor a la izquierda |
+| 0x09   | TAB | Tabulación horizontal |
+| 0x0A   | LF | Salto de línea |
+| 0x0D   | CR | Retorno de carro |
+
+Y estas son las **Secuencias de ESCAPE**
+
+| Secuencia | Descripción      |
+|-----------|------------------|
+| ESC A     | Cursor arriba    |
+| ESC B     | Cursor abajo     |
+| ESC C     | Cursor derecha   |
+| ESC D     | Cursor izquierda | 
+| ESC F     | Entrar en modo gráfico |
+| ESC G     | Salir del modo gráfico |
+| ESC H     | Home             |
+| ESC J     | Borrar hasta el final de la pantalla |
+| ESC K     | Borrar hasta el final de la línea |
+| ESC Y #line #col | Posicionar el cursor en (#line, #col) |
+| ESC Z     | Identificar el terminal |
+| ESC [     | Modo pausa |
+| ESC \     | Salir del modo pausa |
+| ESC =     | Entrar en el modo alternativo |
+| ESC >     | Salir del modo alternativo | 
+
+Para **borrar** la pantalla hay que hacer 2 operaciones: primero enviar un **HOME** y luego Borrar hasta el final de la pantalla **ESC J**  
+
+El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símbolos gráficos (no ASCII) definidos en su **CGROM**. Los códigos asignados son desde el 0x5E al 0x7E. Permite dibujar símbolos como un rectángulo sólido, subíndices, el símbolo de grados, el símbolo de más y menos...
 
 ## VT100
 
