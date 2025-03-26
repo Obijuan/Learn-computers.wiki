@@ -869,16 +869,16 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 
 ## OTROS
 
-
-# Terminales virtuales
-
 (DEBUG)  
 🚧 TODO 🚧
 
-# Terminales por software
-
-(DEBUG)  
-🚧 TODO 🚧
+* Terminales emulados (Software)
+  * 1 PC = Terminal (Ej. VT100). Ordenador es máquina universal... Puede emular un terminal
+  * PC/DOS: Programas terminales: Telix, procomm.. Acceso a BBS
+  * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
+  * PC/Linux. Grafico: Xterm... acceso a shell..
+  * PC/Linux: Software para emulacion terminales...
+  * Apartado especial sobre Linux y los terminales? Termcap, putty, stty, terminfo
 
 # Créditos
 
