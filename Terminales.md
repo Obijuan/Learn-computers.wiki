@@ -896,6 +896,21 @@ Estos son los **caracteres de control** implementados
 | 0x18   | CAN | Cancelar una secuencia de control |
 | 0x1B   | ESC | Comenzar una secuencia de control |
 
+Modo ANSI:
+
+* Cursor posicion report: ESC[Pn;PnR
+* Cursor atrás (izquierda): ESC[PnD: Moder curosr Pn posiciones hacia atrás
+* Cursor abajo: ESC[PnB
+* Cursor adelante: ESC[PnC
+* Cursor Arriba: ESC[PnA
+* Posicionar cursor: ESC[Pn;PnH
+* Borrar pantalla: ESC[PsJ
+* Borrar linea: ESC[PsK
+* Establecer atributos: ESC[Ps;...;Psm
+* Todas las secuencias de control comienzan por ESC[
+* Parametro 1: 0 ó más caracteres decimales ('0'-'9')
+* Parametro numerico
+
 (DEBUG)  
 🚧 TODO 🚧
 
