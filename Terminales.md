@@ -895,6 +895,8 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 (DEBUG)  
 🚧 TODO 🚧
 
+* Ordenadores como terminales
+  * Los VT100 son en realidad un ordenador.... la evolución es un ordenador personal + software de comunicaciones....
 * Terminales emulados (Software)
   * 1 PC = Terminal (Ej. VT100). Ordenador es máquina universal... Puede emular un terminal
   * PC/DOS: Programas terminales: Telix, procomm.. Acceso a BBS
