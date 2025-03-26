@@ -896,21 +896,42 @@ Estos son los **caracteres de control** implementados
 
 ### Secuencias de escape: ANSI
 
+El VT100 tiene **2 modos** de procesamiento de secuencias de escape, para amplicar los caracteres de control. Un modo es el **compatible con el VT52**. Las **secuencias de escape** son las mismas
+
+| Secuencia | Descripción      |
+|-----------|------------------|
+| ESC A     | Cursor arriba    |
+| ESC B     | Cursor abajo     |
+| ESC C     | Cursor derecha   |
+| ESC D     | Cursor izquierda | 
+| ESC F     | Entrar en modo gráfico |
+| ESC G     | Salir del modo gráfico |
+| ESC H     | Home             |
+| ESC J     | Borrar hasta el final de la pantalla |
+| ESC K     | Borrar hasta el final de la línea |
+| ESC Y #line #col | Posicionar el cursor en (#line, #col) |
+| ESC Z     | Identificar el terminal |
+| ESC [     | Modo pausa |
+| ESC \     | Salir del modo pausa |
+| ESC =     | Entrar en el modo alternativo |
+| ESC >     | Salir del modo alternativo | 
+
+El problema es que estas secuencias son **privadas** de DEC, y sólo usadas por DEC. Por ello, el VT100 implementa las nuevas **secuencias de escape ANSI**, que están definidas en los estándares [x3.41-1974](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1974.pdf) y [x3.64-1977](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf)  
+
+En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el símbolo ❎ para denotar un **parámetro numérico**
+
+
+| Secuencia ANSI | Descripción |
+|----------------|-------------|
+|  ESC[❎;❎R    | Reportar la posición del cursor |
+|  ESC[❎D       | Mover el cursor ❎ posiciones a la izquierda |
+|  ESC
+ 
 (DEBUG)  
 🚧 TODO 🚧
 
-* (ANSI standards x3.41-1974, x3.64-1977)  
-* https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf  
-* https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1974.pdf
-
-
-
-
-
 Modo ANSI:
 
-* Cursor posicion report: ESC[Pn;PnR
-* Cursor atrás (izquierda): ESC[PnD: Moder curosr Pn posiciones hacia atrás
 * Cursor abajo: ESC[PnB
 * Cursor adelante: ESC[PnC
 * Cursor Arriba: ESC[PnA
