@@ -920,38 +920,27 @@ El problema es que estas secuencias son **privadas** de DEC, y sólo usadas por 
 
 En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el símbolo ❎ para denotar un **parámetro numérico**
 
-| Secuencia ANSI | Descripción |
-|----------------|-------------|
-|  ESC[❎;❎R    | Reportar la posición del cursor |
-|  ESC[❎D       | Mover el cursor ❎ posiciones a la izquierda |
-|  ESC[❎C       | Mover el cursor ❎ posiciones a la derecha  |
-|  ESC[❎B       | Mover el cursor ❎ posiciones hacia abajo |
-|  ESC[❎A       | Mover el cursor ❎ posiciones hacia arriba |
- 
-(DEBUG)  
-🚧 TODO 🚧
-
-Modo ANSI:
-
-* Posicionar cursor: ESC[Pn;PnH
-* Borrar pantalla: ESC[PsJ
-* Borrar linea: ESC[PsK
-* Establecer atributos: ESC[Ps;...;Psm
-* Todas las secuencias de control comienzan por ESC[
-* Parametro 1: 0 ó más caracteres decimales ('0'-'9')
-* Parametro numerico
-
-(DEBUG)  
-🚧 TODO 🚧
-
-* Mirar manual.. en principio ya incluye secuencias ANSI!!  
-* Mirar qué atributos tiene
+| Secuencia ANSI  | Descripción |
+|-----------------|-------------|
+|  ESC[❎;❎R     | Reportar la posición del cursor |
+|  ESC[❎D        | Mover el cursor ❎ posiciones a la izquierda |
+|  ESC[❎C        | Mover el cursor ❎ posiciones a la derecha  |
+|  ESC[❎B        | Mover el cursor ❎ posiciones hacia abajo |
+|  ESC[❎A        | Mover el cursor ❎ posiciones hacia arriba |
+|  ESC[❎;🔴H     | Mover el cursor a la posición ❎ y 🔴 |
+|  ESC[❎J        | Borrar la pantalla  |
+|  ESC[❎K        | Borrar la línea     |
+|  ESC[❎;...;🔴m | Establecer los atributos |
 
 ## Conceptos nuevos
 
-* VT
+* VT (Video terminal)
 * Pantalla de vídeo
 * Pantalla CRT
+* Refresco de pantalla
+* Posicionamiento y movimiento del cursor
+* Secuencia de ESCAPE
+*
 
 (DEBUG)  
 🚧 TODO 🚧
