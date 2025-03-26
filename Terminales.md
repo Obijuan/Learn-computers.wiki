@@ -860,6 +860,8 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 * Caracteres de 7x9
 * Procesador: 8080
 * Modo setup...
+  * Configuracion de las posiciones de los TABs
+  * 
 
 (DEBUG)  
 🚧 TODO 🚧
