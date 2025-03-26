@@ -920,21 +920,19 @@ El problema es que estas secuencias son **privadas** de DEC, y sólo usadas por 
 
 En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el símbolo ❎ para denotar un **parámetro numérico**
 
-
 | Secuencia ANSI | Descripción |
 |----------------|-------------|
 |  ESC[❎;❎R    | Reportar la posición del cursor |
 |  ESC[❎D       | Mover el cursor ❎ posiciones a la izquierda |
-|  ESC
+|  ESC[❎C       | Mover el cursor ❎ posiciones a la derecha  |
+|  ESC[❎B       | Mover el cursor ❎ posiciones hacia abajo |
+|  ESC[❎A       | Mover el cursor ❎ posiciones hacia arriba |
  
 (DEBUG)  
 🚧 TODO 🚧
 
 Modo ANSI:
 
-* Cursor abajo: ESC[PnB
-* Cursor adelante: ESC[PnC
-* Cursor Arriba: ESC[PnA
 * Posicionar cursor: ESC[Pn;PnH
 * Borrar pantalla: ESC[PsJ
 * Borrar linea: ESC[PsK
