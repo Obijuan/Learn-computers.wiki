@@ -899,7 +899,8 @@ Estos son los **caracteres de control** implementados
 (DEBUG)  
 🚧 TODO 🚧
 
-* (ANSI standards x3.41-1974, x3.64-1977)
+* (ANSI standards x3.41-1974, x3.64-1977)  
+* https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf  
 
 
 
