@@ -865,7 +865,7 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
   * Fondo oscuro/claro
   * XON/XOFF Activo o no
   * Modo: ANSI / VT52 (ANSI standards x3.41-1974, x3.64-1977)
-  * Keyclick: Sonido "software" teclas (on/off)
+  * Keyclick: Sonido "software" teclas (on/off) 400Hz, 5ms
   * Campana de margen derecho: on/off
   * Bits por caracter
   * Paridad on/off
