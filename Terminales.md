@@ -857,27 +857,28 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 * **Mayor velocidad de comunicación**:  19200 baudios
 * **Mayor resolución de pantalla**: Modos de 80x24 y 132x14
 * **Mayor resolución de los caracteres**: 7x9 píxeles  
-* **Atributos en los caracteres**: Parpadeante (Blink), Negrita (Bold), Vídeo inverso (Inverse) y subrayado (Underline)
+* **Atributos en los caracteres**: Parpadeante (Blink), Negrita (Bold), Vídeo inverso (Inverse) y subrayado (Underline)  
+* Teclado y pantalla desacoplados. El teclado está conectado mediante un cable y es independiente de la pantalla. En los modelos anteriores era todo un mismo bloque. Eso hace que el VT100 tengo un aspecto más parecedio a los **ordenadores personales**
+
+El VT100 ya no está implementando en hardware puro, sino que incorpora el **procesador 8080**. Esto hace que sea mucho más parecido a un ordenador personal, aunque el software está prefijado para su funcionamiento como terminal (y NO como una máquina universal)
+
+Aunque la función principal es como terminal, incorpora un **modo de configuración** en el que la pantalla y el teclado se usan para establecer la configuración, y NO para enviar caracteres al ordenador e imprimir sus mensajes en la pantalla. Al salir de este modo ya sí se comporta como un terminal como tal
+
+El usuario puede confurar varios aspecto del terminal. Estos son los más interesantes:
+* Configuración de las posiciones de los tabuladores
+* Establecer el tipo de curosr: Bloque o raya horizontal
+* Fondo oscuro/claro
+* Auto XON/XOFF activo o no
+* Configurar las secuencias de escape: **modo ANSI** / **modo VT52**
+* Sonido por software para la pulsación de las teclas (on/off). Cuando está activo cada pulsación de un carácter emite un tono de **400 Hz** y 5ms de duración
+* Campana al alcanzar el margen derecho (on/off)
+* Configuración de la comunicación serie: bits por carácter, paridad, velocidad...
+* MOdo Autorepeat para las teclas (on/off). Este es el modo que existe actualmente en todos los ordenadores. Si se mantiene pulsada una tecla más de medio segundo, se emite repetidamente el carácter a una velocidad de 30 caracteres por segundo
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Procesador: 8080
-* Modo setup...
-  * Configuracion de las posiciones de los TABs
-  * Forma del cursor (bloque, linea inferior)
-  * Fondo oscuro/claro
-  * XON/XOFF Activo o no
-  * Modo: ANSI / VT52 (ANSI standards x3.41-1974, x3.64-1977)
-  * Keyclick: Sonido "software" teclas (on/off) 400Hz, 5ms
-  * Campana de margen derecho: on/off
-  * Bits por caracter
-  * Paridad on/off
-  * Tipo paridad: par/impar
-  * Modo autorepeat. Al apretar una tecla durante más de medio segundo se envía continuamente a la velocidad de 30 caracteres por segundo
-* Las teclas se comportan diferente según el modo. Por ejemplo, en modo setup se comportan como si estuviesemos trabajando con un software específico. Fuera de este modo, se comportan como lo hacen normalmente en un terminal: se envían sus códigos por la línea serie...
-* El teclado y el monitor ya son dos piezas separadas
-* Pag. 21
+* (ANSI standards x3.41-1974, x3.64-1977)
 
 Estos son los **caracteres de control** implementados
 
