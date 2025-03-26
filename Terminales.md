@@ -861,7 +861,15 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 * Procesador: 8080
 * Modo setup...
   * Configuracion de las posiciones de los TABs
-  * 
+  * Forma del cursor (bloque, linea inferior)
+  * Fondo oscuro/claro
+  * XON/XOFF Activo o no
+  * Modo: ANSI / VT52
+  * Keyclick: Sonido "software" teclas (on/off)
+  * Campana de margen derecho: on/off
+  * Bits por caracter
+  * Paridad on/off
+  * Tipo paridad: par/impar
 
 (DEBUG)  
 🚧 TODO 🚧
