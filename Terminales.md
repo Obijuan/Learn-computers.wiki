@@ -893,6 +893,8 @@ Estos son los **caracteres de control** implementados
 | 0x18   | CAN | Cancelar una secuencia de control |
 | 0x1B   | ESC | Comenzar una secuencia de control |
 
+### Secuencias de escape: ANSI
+
 (DEBUG)  
 🚧 TODO 🚧
 
