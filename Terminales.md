@@ -941,12 +941,7 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 * Refresco de pantalla
 * Posicionamiento y movimiento del cursor
 * Secuencia de ESCAPE
-*
-
-(DEBUG)  
-🚧 TODO 🚧
-
-* Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
+* Códigos ANSI
 
 ## OTROS
 
@@ -989,6 +984,7 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 * Historia de los Video terminales: * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
 * Terminal wiki: https://terminals-wiki.org/wiki/index.php/Main_Page  
 * [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
+* Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history  
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
