@@ -859,7 +859,7 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 * Atributos: Blink, Bold, Reverse, Underline
 * Caracteres de 7x9
 * Procesador: 8080
-* 
+* Modo setup...
 
 (DEBUG)  
 🚧 TODO 🚧
