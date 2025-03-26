@@ -854,6 +854,9 @@ Foto: [Terminal VT100][16]. Fuente: Terminals-wiki
 
 En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https://bitsavers.org/pdf/dec/terminal/vt100/EK-VT100-UG-002_VT100_User_Guide_Jan79.pdf)) se encuentran todos los detalles. Resumimos los aspectos más relevantes:
 
+(DEBUG)  
+🚧 TODO 🚧
+
 * Baudios: 19200
 * Resolución: 80x24, 132x14
 * Atributos: Blink, Bold, Reverse, Underline
@@ -874,6 +877,24 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
 * Las teclas se comportan diferente según el modo. Por ejemplo, en modo setup se comportan como si estuviesemos trabajando con un software específico. Fuera de este modo, se comportan como lo hacen normalmente en un terminal: se envían sus códigos por la línea serie...
 * El teclado y el monitor ya son dos piezas separadas
 * Pag. 21
+
+Estos son los **caracteres de control** implementados
+
+| Código | ID | Descripción |
+|--------|----|-------------|
+| 0x00   | NULL | Carácter para relleno |
+| 0x05   | ENQ  | Transmitir mensaje de respuesta |
+| 0x07   | BEL | Sonar la campana |
+| 0x08   | BS | Cursor a la izquierda |
+| 0x09   | TAB | Tabulación horizontal |
+| 0x0A   | LF | Salto de línea |
+| 0x0D   | CR | Retorno de carro |
+| 0x0E   | SO | Invocar el conjunto de caracteres G1 |
+| 0x0F   | SI | Seleccionar el conjunto de caracteres G0 |
+| 0x11   | XON | Continuar con la transmisión |
+| 0x13   | XOFF | Parar la transmisión |
+| 0x18   | CAN | Cancelar una secuencia de control |
+| 0x1B   | ESC | Comenzar una secuencia de control |
 
 (DEBUG)  
 🚧 TODO 🚧
