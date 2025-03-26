@@ -901,6 +901,9 @@ Estos son los **caracteres de control** implementados
 
 * (ANSI standards x3.41-1974, x3.64-1977)  
 * https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf  
+* https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1974.pdf
+
+
 
 
 
