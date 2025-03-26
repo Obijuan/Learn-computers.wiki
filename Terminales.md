@@ -854,7 +854,7 @@ Foto: [Terminal VT100][16]. Fuente: Terminals-wiki
 
 En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https://bitsavers.org/pdf/dec/terminal/vt100/EK-VT100-UG-002_VT100_User_Guide_Jan79.pdf)) se encuentran todos los detalles. Resumimos los aspectos más relevantes:
 
-* TODO
+* 
 
 (DEBUG)  
 🚧 TODO 🚧
