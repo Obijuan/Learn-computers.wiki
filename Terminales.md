@@ -847,6 +847,11 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 
 ## VT100
 
+El [VT100](https://terminals-wiki.org/wiki/index.php/DEC_VT100) lo creó DEC en  1978 y marcó un hito. Se convirtió en un estándard de facto. Los emuladores de terminal actuales son **compatibles** todavía con el VT100
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-20-vt100.png)  
+Foto: [Terminal VT100][16]. Fuente: Terminals-wiki   
+
 (DEBUG)  
 🚧 TODO 🚧
 
@@ -878,7 +883,7 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
   * PC/Linux. Grafico: Xterm... acceso a shell..
   * PC/Linux: Software para emulacion terminales...
-  * Apartado especial sobre Linux y los terminales? Termcap, putty, stty, terminfo
+  * Apartado especial sobre Linux y los terminales? Termcap, putty, stty, terminfo. Variable TERM
 
 # Créditos
 
@@ -896,7 +901,7 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 * [11]: Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0. https://commons.wikimedia.org/w/index.php?curid=48928866 
 * [14]: Foto de un monitor LCD. By Karya sendiri, CC BY 3.0, https://id.wikipedia.org/w/index.php?curid=469034
 * [15]: Foto del Video Terminal DEC VT52. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg
-
+* [16]: Foto del Video Terminal DEC VT100. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg
 
 # Enlaces:
 
@@ -923,4 +928,4 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 [13]: https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs "Cuaderno técnico 21 de FPGAs Libres: Pantallas de video. Fundamentos. Matriz de 4x4 LEDs"
 [14]: https://id.wikipedia.org/w/index.php?curid=469034 "Foto de un monitor LCD. By Karya sendiri, CC BY 3.0"
 [15]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg "Foto del Video Terminal DEC VT52. By Terminal-wiki - "  
-
+[16]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg "Foto del Video Terminal DEC VT100. By Terminal-wiki"  
