@@ -864,21 +864,18 @@ El VT100 ya no está implementando en hardware puro, sino que incorpora el **pro
 
 Aunque la función principal es como terminal, incorpora un **modo de configuración** en el que la pantalla y el teclado se usan para establecer la configuración, y NO para enviar caracteres al ordenador e imprimir sus mensajes en la pantalla. Al salir de este modo ya sí se comporta como un terminal como tal
 
-El usuario puede confurar varios aspecto del terminal. Estos son los más interesantes:
-* Configuración de las posiciones de los tabuladores
-* Establecer el tipo de curosr: Bloque o raya horizontal
-* Fondo oscuro/claro
-* Auto XON/XOFF activo o no
-* Configurar las secuencias de escape: **modo ANSI** / **modo VT52**
-* Sonido por software para la pulsación de las teclas (on/off). Cuando está activo cada pulsación de un carácter emite un tono de **400 Hz** y 5ms de duración
-* Campana al alcanzar el margen derecho (on/off)
-* Configuración de la comunicación serie: bits por carácter, paridad, velocidad...
-* MOdo Autorepeat para las teclas (on/off). Este es el modo que existe actualmente en todos los ordenadores. Si se mantiene pulsada una tecla más de medio segundo, se emite repetidamente el carácter a una velocidad de 30 caracteres por segundo
+El usuario puede **configurar** varios aspecto del terminal. Estos son los más interesantes:
+* Configuración de las **posiciones de los tabuladores**
+* Establecer el **tipo de cursor**: Bloque o raya horizontal
+* **Fondo** oscuro/claro
+* **Auto XON/XOFF** activo o no
+* Configurar las **secuencias de escape**: **modo ANSI** / **modo VT52**
+* **Sonido** por software para la **pulsación de las teclas** (on/off). Cuando está activo cada pulsación de un carácter emite un tono de **400 Hz** y **5ms** de duración
+* **Campana** al alcanzar el **margen derecho** (on/off)
+* **Configuración de la comunicación serie**: bits por carácter, paridad, velocidad...
+* **Modo Autorepeat** para las **teclas** (on/off). Este es el modo que existe actualmente en todos los ordenadores. Si se mantiene pulsada una tecla más de medio segundo, se emite repetidamente el carácter a una velocidad de **30 caracteres por segundo**
 
-(DEBUG)  
-🚧 TODO 🚧
-
-* (ANSI standards x3.41-1974, x3.64-1977)
+### Caracteres de control
 
 Estos son los **caracteres de control** implementados
 
@@ -897,6 +894,13 @@ Estos son los **caracteres de control** implementados
 | 0x13   | XOFF | Parar la transmisión |
 | 0x18   | CAN | Cancelar una secuencia de control |
 | 0x1B   | ESC | Comenzar una secuencia de control |
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* (ANSI standards x3.41-1974, x3.64-1977)
+
+
 
 Modo ANSI:
 
