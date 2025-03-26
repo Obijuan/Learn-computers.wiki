@@ -871,6 +871,7 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,2935) ([PDF](https
   * Paridad on/off
   * Tipo paridad: par/impar
 * Las teclas se comportan diferente según el modo. Por ejemplo, en modo setup se comportan como si estuviesemos trabajando con un software específico. Fuera de este modo, se comportan como lo hacen normalmente en un terminal: se envían sus códigos por la línea serie...
+* Página 13... continuar leyendo
 
 (DEBUG)  
 🚧 TODO 🚧
