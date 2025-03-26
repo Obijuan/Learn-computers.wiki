@@ -54,6 +54,7 @@
     * [Caracteres de control](#caracteres-de-control)  
     * [Secuencias de escape: ANSI](#secuencias-de-escape-ansi)  
   * [Conceptos nuevos](#conceptos-nuevos-4)  
+* [Ordenadores personales como terminales](#ordenadores-personales-como-terminales)  
   
 
 🚧 TODO 🚧
