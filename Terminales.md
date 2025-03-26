@@ -943,13 +943,19 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 * Secuencia de ESCAPE
 * Códigos ANSI
 
-## OTROS
+# Ordenadores personales como terminales
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * Ordenadores como terminales
   * Los VT100 son en realidad un ordenador.... la evolución es un ordenador personal + software de comunicaciones....
+
+## OTROS
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * Terminales emulados (Software)
   * 1 PC = Terminal (Ej. VT100). Ordenador es máquina universal... Puede emular un terminal
   * PC/DOS: Programas terminales: Telix, procomm.. Acceso a BBS
