@@ -948,19 +948,20 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 
 A partir de la familia de **terminales VT100**, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de **monitores** especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los **teclados**. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico grabado de fábrica, que no se puede cambiar
 
-En estas fotos se muestran los terminales [VT220]() y [VT320](https://es.wikipedia.org/wiki/VT320)  
+En estas fotos se muestran los terminales [VT220](https://es.wikipedia.org/wiki/VT220) y [VT320](https://es.wikipedia.org/wiki/VT320). Se puede apreciar el gran parecido que tienen a ordenadores personales  
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-01-VT200-VT300.svg)  
-Foto: [Terminales VT220][17] y [VT320][18]. Fuente: Wikipedia  
+Foto: Terminales [VT220][17] y [VT320][18]. Fuente: Wikipedia  
 
-
+Por otro lado, los ordenadores personales cada vez se fueron haciendo más populares, y más baratos. Y cada vez aparecieron más programas disponibles. Se trata de **máquinas universales** que no tienen un propósito único, sino que su funcionamiento depende del **software** que ejecutan. Por tanto, con el software adecuado estos ordenadores personales se **convierten en terminales**, y se pueden usar para acceder a cualquier otro ordenador. En este caso decimos que se trata de **un terminal emulado**. Esto es, es un *terminal* lógico creado a partir de software (sin existencia física real)  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* 
-* Ordenadores como terminales
-  * Los VT100 son en realidad un ordenador.... la evolución es un ordenador personal + software de comunicaciones....
+* BBS
+* Software: Procomm
+* Software: Telix
+
 
 ## OTROS
 
