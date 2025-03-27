@@ -946,15 +946,18 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 
 # Ordenadores personales como terminales
 
-A partir de la familia de terminales VT100, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de monitores especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los teclados. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico, privativo, que no se podía cambiar.
+A partir de la familia de **terminales VT100**, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de **monitores** especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los **teclados**. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico grabado de fábrica, que no se puede cambiar
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-01-VT200-VT300.svg)  
+Foto: Terminales VT220[17] y VT320[18]. Fuente: Wikipedia  
 
 
-
-y de la popularización de los 
 
 (DEBUG)  
 🚧 TODO 🚧
 
+* De I, Adamantios, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=2432499  
+* https://es.wikipedia.org/wiki/VT320
 * Ordenadores como terminales
   * Los VT100 son en realidad un ordenador.... la evolución es un ordenador personal + software de comunicaciones....
 
@@ -987,7 +990,8 @@ y de la popularización de los
 * [11]: Foto del Tubo de Rayos catódicos de un monitor. By Catalogo collezioni (in it). Museoscienza.org. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano., CC BY-SA 4.0. https://commons.wikimedia.org/w/index.php?curid=48928866 
 * [14]: Foto de un monitor LCD. By Karya sendiri, CC BY 3.0, https://id.wikipedia.org/w/index.php?curid=469034
 * [15]: Foto del Video Terminal DEC VT52. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg
-* [16]: Foto del Video Terminal DEC VT100. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg
+* [16]: Foto del Video Terminal DEC VT100. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg  
+* [17]: Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0, https://commons.wikimedia.org/w/index.php?curid=76456515  
 
 # Enlaces:
 
@@ -1016,3 +1020,4 @@ y de la popularización de los
 [14]: https://id.wikipedia.org/w/index.php?curid=469034 "Foto de un monitor LCD. By Karya sendiri, CC BY 3.0"
 [15]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg "Foto del Video Terminal DEC VT52. By Terminal-wiki - "  
 [16]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg "Foto del Video Terminal DEC VT100. By Terminal-wiki"  
+[17]: https://commons.wikimedia.org/w/index.php?curid=76456515  "Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0"  
