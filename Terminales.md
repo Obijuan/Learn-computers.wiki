@@ -953,20 +953,25 @@ En estas fotos se muestran los terminales [VT220](https://es.wikipedia.org/wiki/
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-01-VT200-VT300.svg)  
 Foto: Terminales [VT220][17] y [VT320][18]. Fuente: Wikipedia  
 
-Por otro lado, los ordenadores personales cada vez se fueron haciendo más populares, y más baratos. Y cada vez aparecieron más programas disponibles. Se trata de **máquinas universales** que no tienen un propósito único, sino que su funcionamiento depende del **software** que ejecutan. Por tanto, con el software adecuado estos ordenadores personales se **convierten en terminales**, y se pueden usar para acceder a cualquier otro ordenador. En este caso decimos que se trata de **un terminal emulado**. Esto es, es un **terminal lógico** creado a partir de software (sin existencia física real)  
+Por otro lado, los ordenadores personales se fueron haciendo más populares, y más baratos. Y cada vez aparecieron más programas disponibles. Se trata de **máquinas universales** que no tienen un propósito único, sino que su funcionamiento depende del **software** que ejecutan. Por tanto, con el software adecuado estos ordenadores personales se **convierten en terminales**, y se pueden usar para acceder a cualquier otro ordenador. En este caso decimos que se trata de **un terminal emulado**. Esto es, es un **terminal lógico** creado a partir de software (sin existencia física real)  
 
 En esta foto se muestran dos ordenadores personales de los años 80: Un [IBM PC/XT](https://es.wikipedia.org/wiki/IBM_Personal_Computer_XT)  y un [Amstrad PC1512](https://es.wikipedia.org/wiki/Amstrad_PC1512). Yo tuve estos dos ordenadores, y los utilicé ambos como terminales, para conectarme a otros ordenadores remotos (BBS)  
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-02-IBM-Amstrad.svg)  
 Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia  
 
+## Emuladores de terminal en PC/DOS  
+
 (DEBUG)  
 🚧 TODO 🚧
 
 * BBS
+* Conexión con sistemas empotrados: Arduino...
 * https://es.wikipedia.org/wiki/Bulletin_Board_System  
-* Software: Procomm
-* Software: Telix
+* Software: Procomm: https://museodelainformatica.com/programas/procomm.html  
+* Software: Telix: 
+  * https://museodelainformatica.com/programas/telix.html
+  * https://en.wikipedia.org/wiki/Telix  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## OTROS
@@ -975,8 +980,6 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 🚧 TODO 🚧
 
 * Terminales emulados (Software)
-  * 1 PC = Terminal (Ej. VT100). Ordenador es máquina universal... Puede emular un terminal
-  * PC/DOS: Programas terminales: Telix, procomm.. Acceso a BBS
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
   * PC/Linux. Grafico: Xterm... acceso a shell..
   * PC/Linux: Software para emulacion terminales...
