@@ -967,7 +967,7 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 * https://es.wikipedia.org/wiki/Bulletin_Board_System  
 * Software: Procomm
 * Software: Telix
-
+* Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## OTROS
 
