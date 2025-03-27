@@ -964,6 +964,7 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 🚧 TODO 🚧
 
 * BBS
+* https://es.wikipedia.org/wiki/Bulletin_Board_System  
 * Software: Procomm
 * Software: Telix
 
