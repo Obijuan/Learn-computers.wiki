@@ -958,6 +958,8 @@ Por otro lado, los ordenadores personales cada vez se fueron haciendo más popul
 (DEBUG)  
 🚧 TODO 🚧
 
+* De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=3610862  
+* De Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16670481  
 * BBS
 * Software: Procomm
 * Software: Telix
