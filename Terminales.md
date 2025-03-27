@@ -953,13 +953,16 @@ En estas fotos se muestran los terminales [VT220](https://es.wikipedia.org/wiki/
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-01-VT200-VT300.svg)  
 Foto: Terminales [VT220][17] y [VT320][18]. Fuente: Wikipedia  
 
-Por otro lado, los ordenadores personales cada vez se fueron haciendo más populares, y más baratos. Y cada vez aparecieron más programas disponibles. Se trata de **máquinas universales** que no tienen un propósito único, sino que su funcionamiento depende del **software** que ejecutan. Por tanto, con el software adecuado estos ordenadores personales se **convierten en terminales**, y se pueden usar para acceder a cualquier otro ordenador. En este caso decimos que se trata de **un terminal emulado**. Esto es, es un *terminal* lógico creado a partir de software (sin existencia física real)  
+Por otro lado, los ordenadores personales cada vez se fueron haciendo más populares, y más baratos. Y cada vez aparecieron más programas disponibles. Se trata de **máquinas universales** que no tienen un propósito único, sino que su funcionamiento depende del **software** que ejecutan. Por tanto, con el software adecuado estos ordenadores personales se **convierten en terminales**, y se pueden usar para acceder a cualquier otro ordenador. En este caso decimos que se trata de **un terminal emulado**. Esto es, es un **terminal lógico** creado a partir de software (sin existencia física real)  
+
+En esta foto se muestran dos ordenadores personales de los años 80: Un [IBM PC/XT](https://es.wikipedia.org/wiki/IBM_Personal_Computer_XT)  y un [Amstrad PC1512](https://es.wikipedia.org/wiki/Amstrad_PC1512). Yo tuve estos dos ordenadores, y los utilicé ambos como terminales, para conectarme a otros ordenadores remotos (BBS)  
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-02-IBM-Amstrad.svg)  
+Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=3610862  
-* De Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16670481  
 * BBS
 * Software: Procomm
 * Software: Telix
@@ -997,6 +1000,8 @@ Por otro lado, los ordenadores personales cada vez se fueron haciendo más popul
 * [16]: Foto del Video Terminal DEC VT100. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg  
 * [17]: Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0, https://commons.wikimedia.org/w/index.php?curid=76456515  
 * [18]: Foto del VT320, De I, Adamantios, CC BY-SA 3.0 -  https://commons.wikimedia.org/w/index.php?curid=2432499  
+* [19]: Foto del IBM PC/XT. De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=3610862 
+* [20]: Foto del Amstrad PC1512. De Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16670481  
 
 # Enlaces:
 
@@ -1026,4 +1031,7 @@ Por otro lado, los ordenadores personales cada vez se fueron haciendo más popul
 [15]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg "Foto del Video Terminal DEC VT52. By Terminal-wiki - "  
 [16]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg "Foto del Video Terminal DEC VT100. By Terminal-wiki"  
 [17]: https://commons.wikimedia.org/w/index.php?curid=76456515  "Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0"  
-[18]: https://commons.wikimedia.org/w/index.php?curid=2432499  "Foto del VT320, De I, Adamantios, CC BY-SA 3.0" 
+[18]: https://commons.wikimedia.org/w/index.php?curid=2432499  "Foto del VT320, De I, Adamantios, CC BY-SA 3.0"  
+[19]: https://commons.wikimedia.org/w/index.php?curid=3610862  "Foto del IBM PC/XT. De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0"  
+[20]: https://commons.wikimedia.org/w/index.php?curid=16670481  "Foto del Amstrad PC1512. Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público"  
+
