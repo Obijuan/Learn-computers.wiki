@@ -956,7 +956,6 @@ Foto: Terminales VT220[17] y VT320[18]. Fuente: Wikipedia
 (DEBUG)  
 🚧 TODO 🚧
 
-* De I, Adamantios, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=2432499  
 * https://es.wikipedia.org/wiki/VT320
 * Ordenadores como terminales
   * Los VT100 son en realidad un ordenador.... la evolución es un ordenador personal + software de comunicaciones....
@@ -992,6 +991,7 @@ Foto: Terminales VT220[17] y VT320[18]. Fuente: Wikipedia
 * [15]: Foto del Video Terminal DEC VT52. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg
 * [16]: Foto del Video Terminal DEC VT100. By Terminal-wiki - https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg  
 * [17]: Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0, https://commons.wikimedia.org/w/index.php?curid=76456515  
+* [18]: Foto del VT320, De I, Adamantios, CC BY-SA 3.0 -  https://commons.wikimedia.org/w/index.php?curid=2432499  
 
 # Enlaces:
 
@@ -1021,3 +1021,4 @@ Foto: Terminales VT220[17] y VT320[18]. Fuente: Wikipedia
 [15]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT52_321524414402-1.jpg "Foto del Video Terminal DEC VT52. By Terminal-wiki - "  
 [16]: https://terminals-wiki.org/wiki/index.php/File:DEC_VT100_terminal.jpg "Foto del Video Terminal DEC VT100. By Terminal-wiki"  
 [17]: https://commons.wikimedia.org/w/index.php?curid=76456515  "Foto del VT220. By Tycho talk - http://shansov.net - Trabajo propio, CC0"  
+[18]: https://commons.wikimedia.org/w/index.php?curid=2432499  "Foto del VT320, De I, Adamantios, CC BY-SA 3.0" 
