@@ -946,6 +946,12 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 
 # Ordenadores personales como terminales
 
+A partir de la familia de terminales VT100, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de monitores especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los teclados. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico, privativo, que no se podía cambiar.
+
+
+
+y de la popularización de los 
+
 (DEBUG)  
 🚧 TODO 🚧
 
