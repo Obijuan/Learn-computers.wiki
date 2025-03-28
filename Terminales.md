@@ -960,7 +960,7 @@ En esta foto se muestran dos ordenadores personales de los años 80: Un [IBM PC/
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-02-IBM-Amstrad.svg)  
 Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia  
 
-## Emuladores de terminal en PC/DOS  
+## Conexión con BBS
 
 (DEBUG)  
 🚧 TODO 🚧
