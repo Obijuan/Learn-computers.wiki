@@ -55,6 +55,7 @@
     * [Secuencias de escape: ANSI](#secuencias-de-escape-ansi)  
   * [Conceptos nuevos](#conceptos-nuevos-4)  
 * [Ordenadores personales como terminales](#ordenadores-personales-como-terminales)  
+  * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
   
 
 🚧 TODO 🚧
