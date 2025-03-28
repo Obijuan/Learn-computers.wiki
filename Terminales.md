@@ -966,13 +966,12 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 (DEBUG)  
 🚧 TODO 🚧
 
-* BBS
-* Conexión con sistemas empotrados: Arduino...
 * https://es.wikipedia.org/wiki/Bulletin_Board_System  
 * Software: Procomm: https://museodelainformatica.com/programas/procomm.html  
 * Software: Telix: 
   * https://museodelainformatica.com/programas/telix.html
   * https://en.wikipedia.org/wiki/Telix  
+* Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## OTROS
