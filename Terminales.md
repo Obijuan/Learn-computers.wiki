@@ -1059,4 +1059,5 @@ El sistema era muy parecido al de los antiguos **teletipos**, pero usando ordena
 [18]: https://commons.wikimedia.org/w/index.php?curid=2432499  "Foto del VT320, De I, Adamantios, CC BY-SA 3.0"  
 [19]: https://commons.wikimedia.org/w/index.php?curid=3610862  "Foto del IBM PC/XT. De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0"  
 [20]: https://commons.wikimedia.org/w/index.php?curid=16670481  "Foto del Amstrad PC1512. Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público"  
+[21]: https://commons.wikimedia.org/w/index.php?curid=7072975 "Dibujo de un ordenador PC. De daj (AJ Ashton) [1]; OCAL, code optimized by Fleshgrinder. - Trabajo propio utilizando: http://www.clker.com/clipart-23850.html, Dominio público"  
 
