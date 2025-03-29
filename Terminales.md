@@ -969,6 +969,10 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 
 Una de las aplicaciones de los primeros ordenadores personales como **terminales** era la de **conectarse a otros ordenadores remotos**, a través de la **línea telefónica**. Esto ocurría en los 80 años, antes de que **internet** estuviese en los hogares. Supuso un gran avance, ya que permitía a la gente **intercambiar mensajes** y **programas** sin salir de sus casas
 
+El sistema era muy parecido al de los antiguos **teletipos**, pero usando ordenadores PC. Cada ordenador se conecta a un **módem**, y ambos módems establecen la conexión a través de la línea telefónica. El **esquema** se muestra en esta figura:
+
+(Dibujo)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
