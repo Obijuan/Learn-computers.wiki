@@ -998,6 +998,7 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-06-conexion-bbs.svg)  
 
+(Dibujo conexion PC BBS, mostrando el software...)
 
 (DEBUG)  
 🚧 TODO 🚧
