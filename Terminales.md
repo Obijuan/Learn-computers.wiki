@@ -1002,9 +1002,7 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://es.wikipedia.org/wiki/Bulletin_Board_System  
-* Software: Telix: 
-  * https://museodelainformatica.com/programas/telix.html
+* Conexión pc - MODEM
 * Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
@@ -1052,6 +1050,8 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 * Terminal wiki: https://terminals-wiki.org/wiki/index.php/Main_Page  
 * [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history  
+* Software Telix (Museo de la informática): https://museodelainformatica.com/programas/telix.html   
+* Software Telix (wikipedia): https://en.wikipedia.org/wiki/Telix
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
