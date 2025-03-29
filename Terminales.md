@@ -1003,6 +1003,7 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 (DEBUG)  
 🚧 TODO 🚧
 
+* Velocidades típicas conexión: 1200 y 2400
 * Software de BBS: Fidonet, wwivnet
 * BBS de la wwivnet: Exolom (Jose maría), Atharva (Manuel RS), Pegasus (Aquiles), Atomic, 
 * Yo fui sysop de atomic bbs!
