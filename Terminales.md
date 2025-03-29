@@ -944,6 +944,9 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 * Posicionamiento y movimiento del cursor
 * Secuencia de ESCAPE
 * Códigos ANSI
+* Tecla shift
+* Tecla caps Lock
+
 
 # Ordenadores personales como terminales
 
