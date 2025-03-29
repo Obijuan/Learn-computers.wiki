@@ -1003,6 +1003,9 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 (DEBUG)  
 🚧 TODO 🚧
 
+* Software de BBS: Fidonet, wwivnet
+* BBS de la wwivnet: Exolom (Jose maría), Atharva (Manuel RS), Pegasus (Aquiles), Atomic, 
+* Yo fui sysop de atomic bbs!
 * Conexión pc - MODEM
 * Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
