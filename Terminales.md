@@ -964,7 +964,13 @@ En esta foto se muestran dos ordenadores personales de los años 80: Un [IBM PC/
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-02-IBM-Amstrad.svg)  
 Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia  
 
+## Conexión punto punto entre dos ordenadores PC remotos
+
+Una de las aplicaciones de los primeros ordenadores personales como **terminales** era la de **conectarse a otros ordenadores remotos**, a través de la **línea telefónica**. Esto ocurría en los 80 años, antes de que **internet** estuviese en los hogares. Supuso un gran avance, ya que permitía a la gente **intercambiar mensajes** y **programas** sin salir de sus casas
+
 ## Conexión con BBS
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
