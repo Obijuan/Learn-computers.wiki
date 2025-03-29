@@ -992,9 +992,6 @@ Dos de los **programas de comunicaciones** que solíamos utilizar eran [Télix](
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-05-soft-teminales-telix-procomm.svg)  
 Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática   
 
-(DEBUG)  
-🚧 TODO 🚧
-
 ## Conexión con BBS
 
 (DEBUG)  
