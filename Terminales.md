@@ -1040,6 +1040,7 @@ Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática
 * [19]: Foto del IBM PC/XT. De Ruben de Rijcke - http://dendmedia.com/vintage/ - Trabajo propio, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=3610862 
 * [20]: Foto del Amstrad PC1512. De Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16670481  
 * [22]: Pantallazo del programa de comunicaciones Telix. Museo de la informática - https://museodelainformatica.com/programas/telix.html  
+* [23]: Pantallazo del programa de comunicaciones Procomm. Museo de la informática - https://museodelainformatica.com/programas/procomm.html 
 
 # Enlaces:
 
@@ -1074,4 +1075,4 @@ Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática
 [20]: https://commons.wikimedia.org/w/index.php?curid=16670481  "Foto del Amstrad PC1512. Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público"  
 [21]: https://commons.wikimedia.org/w/index.php?curid=7072975 "Dibujo de un ordenador PC. De daj (AJ Ashton) [1]; OCAL, code optimized by Fleshgrinder. - Trabajo propio utilizando: http://www.clker.com/clipart-23850.html, Dominio público"  
 [22]: https://museodelainformatica.com/programas/telix.html "Pantallazo del programa de comunicaciones Telix. Museo de la informática"  
-
+[23]: https://museodelainformatica.com/programas/procomm.html "Pantallazo del programa de comunicaciones Procomm. Museo de la informática"  
