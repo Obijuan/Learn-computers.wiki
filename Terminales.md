@@ -987,13 +987,15 @@ Todavía recuerdo con gran emoción y excitación la primeva vez que recibí un 
 
 Anteriormente si querías obtener nuevos programas y ficheros, sólo lo podías intercambiar físicamente con tus amigos. Quedábamos en casa de alguien y nos **intercambiábamos físicamente** los disquetes con los programas. Eso mismo lo podríamos hacer ahora directamente desde nuestras casas... era simplemente ¡fantástico!
 
-Dos de los programas de comunicaciones que solíamos utilizar eran [Télix](https://en.wikipedia.org/wiki/Telix) y [Procomm](https://museodelainformatica.com/programas/procomm.html )
+Dos de los **programas de comunicaciones** que solíamos utilizar eran [Télix](https://en.wikipedia.org/wiki/Telix) y [Procomm](https://museodelainformatica.com/programas/procomm.html )
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-05-soft-teminales-telix-procomm.svg)  
 
-(Pantallazos)  
 
 (DEBUG)  
 🚧 TODO 🚧
+
+* By User:Ozzmosis, Fair use, https://en.wikipedia.org/w/index.php?curid=5693583  
 
 ## Conexión con BBS
 
