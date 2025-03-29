@@ -994,6 +994,11 @@ Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática
 
 ## Conexión con BBS
 
+Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos otra forma de **comunicarnos** y de **intercambiar mensajes** y **programas** entre usuarios: [Las BBS](https://es.wikipedia.org/wiki/Bulletin_Board_System). Una **BBS** es un ordenador que está **conectado permanentemente** a una **línea de teléfono**. Es decir, que es un ordenador que atiende a todas las llamadas recibidas de otros ordenadores. Mientras está atendiendo a una, la línea está ocupada y NO se pueden conectar otros ordenadores
+
+(Dibujo)  
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
