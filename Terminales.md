@@ -979,27 +979,30 @@ A partir de ese momento, se establecía un canal de datos **full-duplex** (en am
 
 Este comportamiento de conexión punto-punto se logra mediante la utilización de un **programa terminal de comunicaciones**: Es un software que se ejecuta en los PCs para convertirlos en **terminales**, y poder así comunicarse
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-04-conexion-programa-terminal.svg)  
+
+Nada más establecerse la comunicación, el sistema se convierta en **un chat**, y ambos usuarios pueden "chatear", cada uno desde su casa. Esto lo vemos actualmente como algo normal, pero por aquél entonces era algo extraordinario, y muy emocionante. Los programas terminales incorporan, además, la posiblidad de **transferir ficheros** entre los ordenadores
+
+Todavía recuerdo con gran emoción y excitación la primeva vez que recibí un fichero remoto, transmitido por un amigo mío, desde su casa, y yo en la mía. Se trataba de un juego muy simple. Una vez concluida la comunicación, ejecuté el fichero, y funcionó perfectamente. Era la primera vez en mi vida que veía con mis propios ojos cómo se transportaban digitalmente los archivos, y ví cómo se abrí un mundo totalmente nuevo. Por aquel entonces, con 15 años, decidí estudiar **ingeniería de Telecomunicaciones**
+
+Anteriormente si querías obtener nuevos programas y ficheros, sólo lo podías intercambiar físicamente con tus amigos. Quedábamos en casa de alguien y nos **intercambiábamos físicamente** los disquetes con los programas. Eso mismo lo podríamos hacer ahora directamente desde nuestras casas... era simplemente ¡fantástico!
+
+Dos de los programas de comunicaciones que solíamos utilizar eran [Télix](https://en.wikipedia.org/wiki/Telix) y [Procomm](https://museodelainformatica.com/programas/procomm.html )
+
+
+(Pantallazos)  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Pc, modem, linea, modem, PC
-* Muy parecido al funcionamiento de los teletipos
-* Software de comunicaciones
-
 ## Conexión con BBS
-
-
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * https://es.wikipedia.org/wiki/Bulletin_Board_System  
-* Software: Procomm: https://museodelainformatica.com/programas/procomm.html  
 * Software: Telix: 
   * https://museodelainformatica.com/programas/telix.html
-  * https://en.wikipedia.org/wiki/Telix  
 * Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
