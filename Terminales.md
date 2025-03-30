@@ -61,6 +61,7 @@
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
     * [Minicom](#minicom)  
+    * [Tio](#tio)  
   
 
 🚧 TODO 🚧
