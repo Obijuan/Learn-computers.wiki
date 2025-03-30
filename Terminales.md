@@ -1055,13 +1055,16 @@ El Minicom es similar al TELIX, pero para sistemas Linux
 * **Notas**:
   * Para ejecutarlo en color y que se muestren caracteres gráficos ejecutar: `minicom -l -m -L -c on`    
 
+### Tio
+
+* * tio: https://github.com/tio/tio
+
 (DEBUG)  
 🚧 TODO 🚧
 
 * putty
 * screen
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
-* tio: https://github.com/tio/tio
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * GTKTerm: https://github.com/wvdakker/gtkterm
 * Arudino terminal
