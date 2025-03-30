@@ -57,6 +57,7 @@
 * [Ordenadores personales como terminales](#ordenadores-personales-como-terminales)  
   * [Conexión punto punto entre dos ordenadores PC remotos](#conexi%C3%B3n-punto-punto-entre-dos-ordenadores-pc-remotos)  
   * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
+  * [Conexión del PC con el módem](#conexi%C3%B3n-del-pc-con-el-m%C3%B3dem)  
   
 
 🚧 TODO 🚧
