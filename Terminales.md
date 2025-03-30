@@ -1056,6 +1056,7 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 * Arudino terminal
 * Icestudio Terminal
 * Webserial
+* https://github.com/gui2maraes/tuicom  
 
 ## Conexiones serie a dispositivos
 
