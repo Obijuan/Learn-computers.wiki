@@ -1035,6 +1035,8 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 
 ### Script communicator
 
+Terminal serie con **interfaz gráfica** (QT). Multiplataforma
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-08-soft-script-communicator.svg)  
 
 * [Página en Github](https://github.com/szieke/ScriptCommunicator_serial-terminal)  
@@ -1058,9 +1060,16 @@ El Minicom es similar al TELIX, pero para sistemas Linux
 
 ### Tio
 
+Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicación con **sistemas empotrados**
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-10-soft-tio.svg)  
 
-* * tio: https://github.com/tio/tio
+* [Página en Github](https://github.com/tio/tio)  
+* **Plataforma**: Linux, Mac
+* **Última versión**: v3.7-16
+* **Notas**:
+  * Ejemplo de ejecución, con mapeo de CR a CRLF: `tio /dev/ttyUSB1 --map ICRNL,INLCRNL`
+  * Soporta la conexion y desconexión en caliente
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -1081,7 +1090,9 @@ El Minicom es similar al TELIX, pero para sistemas Linux
 (DEBUG)  
 🚧 TODO 🚧
 
-* Conexión con sistemas empotrados: Arduino...
+* Conexión con sistemas empotrados: Arduino, FPGA...
+* Conexiones serie con modems (Comandos AT)  
+* Conexiones serie con máquinas CNC (G-CODES)  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## OTROS
