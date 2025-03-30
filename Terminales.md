@@ -1065,6 +1065,7 @@ El Minicom es similar al TELIX, pero para sistemas Linux
 
 * putty
 * screen
+* Miniterm
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * GTKTerm: https://github.com/wvdakker/gtkterm
