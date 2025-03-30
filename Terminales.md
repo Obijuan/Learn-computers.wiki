@@ -998,6 +998,8 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-06-conexion-bbs.svg)  
 
+Cuando un usuario se conecta a una BBS puede realizar diferentes actividades como leer sus correos personales, dejados en la misma BBS por otros usuarios que se han conectado anteriormente, leer los foro, escribir mensajes en los foros, descargar programas, subir programas o chatear con el **sysop**
+
 (Dibujo conexion PC BBS, mostrando el software...)
 
 (DEBUG)  
