@@ -1033,6 +1033,8 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 
 ### Script communicator
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-08-soft-script-communicator.svg)  
+
 * [Página en Github](https://github.com/szieke/ScriptCommunicator_serial-terminal)  
 * **Plataformas**: Linux, Windows, Mac
 * **Última versión**: 06.11  
