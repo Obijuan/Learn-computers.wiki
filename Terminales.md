@@ -1011,13 +1011,19 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-07-conexion-pc-bbs.svg)  
 
-## Programas de comunicaciones
+## Programas de comunicaciones serie
 
 * putty
 * Minicom
 * Script communicator
+* screen
+* picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
+* tio: https://github.com/tio/tio
+* SerialTerm: https://github.com/AdamKeher/SerialTerm
+* GTKTerm: https://github.com/wvdakker/gtkterm
+* 
 
-## Conexión del PC con el módem
+## Conexiones serie a dispositivos
 
 (DEBUG)  
 🚧 TODO 🚧
