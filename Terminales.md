@@ -1043,12 +1043,6 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
   * Sólo funciona en linux (Ubuntu) con *Xorg**. NO FUNCION con Wayland
 
 
-
-(DEBUG)  
-🚧 TODO 🚧
-
-
-
 (DEBUG)  
 🚧 TODO 🚧
 
