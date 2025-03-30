@@ -1040,7 +1040,7 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 * **Última versión**: 06.11  
 * **Notas**:
   * Para que funcione en Linux (ubuntu) hay que instalar el paquete **libxcb-cursor-dev**
-  * No funciona en linux (Ubuntu) si hemos arrancado con Wayland (hay que hacerlo con Xorg)
+  * Sólo funciona en linux (Ubuntu) con *Xorg**. NO FUNCION con Wayland
 
 
 
