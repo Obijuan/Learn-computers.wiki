@@ -1004,19 +1004,16 @@ Cuando un usuario se conecta a una BBS puede realizar diferentes **actividades**
 
 Las **velocidades** típicas de conexión son de **1200** ó **2400 baudios**
 
-En el **ordenador remoto** se ejecuta un [software de BBS](https://en.wikipedia.org/wiki/List_of_BBS_software). Existen muchos. Uno de los que yo utilicé cuando monté mi propia BBS (Atomic BBS) fue el [WWIV](https://en.wikipedia.org/wiki/WWIV)
+En el **ordenador remoto** se ejecuta un [software de BBS](https://en.wikipedia.org/wiki/List_of_BBS_software). Existen muchos. Uno de los que yo utilicé cuando monté mi propia BBS (Atomic BBS) fue el [WWIV](https://en.wikipedia.org/wiki/WWIV). Todavía recuerdo algunas BBS que utilizaban este sofware como Exolom, Atharva, Pegasus... Yo era el Sysop de **Atomic BBS**
 
-El usurio se conecta a la BBS utilizando un **software de comunicaciones**, como los vistos en la sección anterior
+El usuario se conecta a la BBS utilizando un **software de comunicaciones**, como los vistos en la sección anterior. En la terminología actual diríamos que el usuario es **el cliente** y la BBS el **servidor**. Aunque este servidor sólo puede atender a un usuario cada vez
 
-(Dibujo conexion PC BBS, mostrando el software...)
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-07-conexion-pc-bbs.svg)  
+
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Velocidades típicas conexión: 1200 y 2400
-* Software de BBS: Fidonet, wwivnet
-* BBS de la wwivnet: Exolom (Jose maría), Atharva (Manuel RS), Pegasus (Aquiles), Atomic, 
-* Yo fui sysop de atomic bbs!
 * Conexión pc - MODEM
 * Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
