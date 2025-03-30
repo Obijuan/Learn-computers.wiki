@@ -1011,6 +1011,12 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-07-conexion-pc-bbs.svg)  
 
+## Programas de comunicaciones
+
+* putty
+* Minicom
+* Script communicator
+
 ## Conexión del PC con el módem
 
 (DEBUG)  
