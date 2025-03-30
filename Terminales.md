@@ -60,6 +60,7 @@
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
+    * [Minicom](#minicom)  
   
 
 🚧 TODO 🚧
