@@ -1058,6 +1058,8 @@ El Minicom es similar al TELIX, pero para sistemas Linux
 
 ### Tio
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-10-soft-tio.svg)  
+
 * * tio: https://github.com/tio/tio
 
 (DEBUG)  
