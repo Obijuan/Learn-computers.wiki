@@ -1046,6 +1046,7 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 
 * https://salsa.debian.org/minicom-team/minicom/
 * https://es.wikipedia.org/wiki/Minicom  
+* minicom -l -m -L -c on  
 
 (DEBUG)  
 🚧 TODO 🚧
