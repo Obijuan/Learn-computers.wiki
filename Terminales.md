@@ -1016,7 +1016,6 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 (DEBUG)  
 🚧 TODO 🚧
 
-* Conexión pc - MODEM
 * Conexión con sistemas empotrados: Arduino...
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
