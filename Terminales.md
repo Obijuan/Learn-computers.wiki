@@ -1014,6 +1014,14 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 
 ## Programas de comunicaciones serie
 
+En este sección listamos algunos de los **programas de comunicaciones serie** que se pueden utilizar para comunicarse actualmente con dispositivos conectados a través del **puerto serie**. Estos programas también reciben el nombre de **terminales serie**, y se pueden usar para acceder a otros ordenadores a través del puerto serie. Convierten el ordenador en un **terminal emulado**
+
+### Nombre de los dispositivos serie
+
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * putty
 * Minicom
 * Script communicator
@@ -1022,7 +1030,9 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 * tio: https://github.com/tio/tio
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * GTKTerm: https://github.com/wvdakker/gtkterm
-* 
+* Arudino terminal
+* Icestudio Terminal
+* Webserial
 
 ## Conexiones serie a dispositivos
 
