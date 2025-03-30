@@ -1045,11 +1045,15 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 
 ### Minicom
 
+El Minicom es similar al TELIX, pero para sistemas Linux
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-09-soft-minicom.svg)  
 
 * [Página en Debian](https://salsa.debian.org/minicom-team/minicom/), [Minicom en Wikipedia](https://es.wikipedia.org/wiki/Minicom)  
 * **Plataforma**: Linux
-* minicom -l -m -L -c on  
+* **Última versión**: 2.9  
+* **Notas**:
+  * Para ejecutarlo en color y que se muestren caracteres gráficos ejecutar: `minicom -l -m -L -c on`    
 
 (DEBUG)  
 🚧 TODO 🚧
