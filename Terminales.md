@@ -1036,13 +1036,16 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 * [Página en Github](https://github.com/szieke/ScriptCommunicator_serial-terminal)  
 * **Plataformas**: Linux, Windows, Mac
 * **Última versión**: 06.11  
+* **Notas**:
+  * Para que funcione en Linux (ubuntu) hay que instalar el paquete **libxcb-cursor-dev**
+  * No funciona en linux (Ubuntu) si hemos arrancado con Wayland (hay que hacerlo con Xorg)
 
 
 
 (DEBUG)  
 🚧 TODO 🚧
 
-libxcb-cursor-dev
+
 
 (DEBUG)  
 🚧 TODO 🚧
