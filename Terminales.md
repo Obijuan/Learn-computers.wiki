@@ -998,7 +998,15 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-06-conexion-bbs.svg)  
 
-Cuando un usuario se conecta a una BBS puede realizar diferentes actividades como leer sus correos personales, dejados en la misma BBS por otros usuarios que se han conectado anteriormente, leer los foro, escribir mensajes en los foros, descargar programas, subir programas o chatear con el **sysop**
+La persona encargada de la **gestión de la BBS** se denomina [Sysop](https://es.wikipedia.org/wiki/Sysop) (SYStem OPerator)
+
+Cuando un usuario se conecta a una BBS puede realizar diferentes **actividades** como leer sus **correos** personales, dejados en la misma BBS por otros usuarios que se han conectado anteriormente, acceder a los **foros** o entrar en la **zona de descargas** para bajarse programas. También se tiene la posiblidad de **chatear con el Sysop**
+
+Las **velocidades** típicas de conexión son de **1200** ó **2400 baudios**
+
+En el **ordenador remoto** se ejecuta un [software de BBS](https://en.wikipedia.org/wiki/List_of_BBS_software). Existen muchos. Uno de los que yo utilicé cuando monté mi propia BBS (Atomic BBS) fue el [WWIV](https://en.wikipedia.org/wiki/WWIV)
+
+El usurio se conecta a la BBS utilizando un **software de comunicaciones**, como los vistos en la sección anterior
 
 (Dibujo conexion PC BBS, mostrando el software...)
 
