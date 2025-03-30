@@ -1031,13 +1031,13 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
   * Dispositivos serie: /dev/cu. *  
   * Ejemplos: /dev/cu.usbserial-XXXXX donde XXXX es un identificador único
 
+### Script communicator
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * putty
 * Minicom
-* Script communicator
 * screen
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * tio: https://github.com/tio/tio
