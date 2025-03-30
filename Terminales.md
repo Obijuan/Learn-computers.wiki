@@ -1076,7 +1076,7 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci√
 
 * putty
 * screen
-* Miniterm
+* Pyserial-Miniterm
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * GTKTerm: https://github.com/wvdakker/gtkterm
