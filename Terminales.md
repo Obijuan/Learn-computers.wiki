@@ -59,7 +59,7 @@
   * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
-  * [Conexión del PC con el módem](#conexi%C3%B3n-del-pc-con-el-m%C3%B3dem)  
+    * [Script Communicator](#script-communicator)  
   
 
 🚧 TODO 🚧
