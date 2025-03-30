@@ -1042,6 +1042,11 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
 (DEBUG)  
 🚧 TODO 🚧
 
+libxcb-cursor-dev
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * putty
 * Minicom
 * screen
