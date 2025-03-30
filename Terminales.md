@@ -1042,12 +1042,15 @@ Los **puertos serie** disponibles en los ordenares reciben un nombre, que depend
   * Para que funcione en Linux (ubuntu) hay que instalar el paquete **libxcb-cursor-dev**
   * Sólo funciona en linux (Ubuntu) con **Xorg**. NO FUNCION con Wayland
 
+### Minicom
+
+* https://salsa.debian.org/minicom-team/minicom/
+* https://es.wikipedia.org/wiki/Minicom  
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * putty
-* Minicom
 * screen
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * tio: https://github.com/tio/tio
