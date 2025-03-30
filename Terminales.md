@@ -1019,6 +1019,18 @@ En este sección listamos algunos de los **programas de comunicaciones serie** q
 
 ### Nombre de los dispositivos serie
 
+Los **puertos serie** disponibles en los ordenares reciben un nombre, que depende del **sistema operativo**. Este nombre se usa en los programas de comunicaciones para indicar qué puerto usar, y poder así **configurarlo**
+
+* **Windows**: COM1, COM2, COM3,...COMx, donde x es un número entero
+* **Linux**: Existen diferentes nombres, según la naturaleza del dispositivo serie conectado
+  * Dispositivos serie nativos: /dev/ttyS0, /dev/ttyS1, ... /dev/ttySn
+  * Dispositivos serie por usb: /dev/ttyUSB0, /dev/ttyUSB1, ..., /dev/ttyUSBn
+  * Otros dispositivos serie por usb: /dev/ttyACM0, /dev/ttyACM1, ..., /dev/ttyACMn
+* **Mac**: 
+  * Dispositivos serie: /dev/tty.*
+  * Dispositivos serie: /dev/cu. *  
+  * Ejemplos: /dev/cu.usbserial-XXXXX donde XXXX es un identificador único
+
 
 (DEBUG)  
 🚧 TODO 🚧
