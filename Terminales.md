@@ -1030,7 +1030,9 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 (DEBUG)  
 🚧 TODO 🚧
 
-
+* Dibujo: Modem hayes, por delante y por detrás
+* Dibujo: PC - Modem: Señales RS-232
+* Dibujo: Pc - modem - linea - modem -pc. Señales (bits) y señales analógicas moduladas  
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 * RS-232
 * https://es.wikipedia.org/wiki/M%C3%B3dem  
@@ -1040,7 +1042,6 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 🚧 TODO 🚧
 
 * Conexión con sistemas empotrados: Arduino, FPGA...
-
 * Conexiones serie con máquinas CNC (G-CODES)  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
