@@ -57,6 +57,7 @@
 * [Ordenadores personales como terminales](#ordenadores-personales-como-terminales)  
   * [Conexión punto punto entre dos ordenadores PC remotos](#conexi%C3%B3n-punto-punto-entre-dos-ordenadores-pc-remotos)  
   * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
+  * [Conexiones serie a Dispositivos](#conexiones-serie-a-dispositivos)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
