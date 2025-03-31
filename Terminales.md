@@ -1031,6 +1031,7 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 🚧 TODO 🚧
 
 
+* Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 * RS-232
 * https://es.wikipedia.org/wiki/M%C3%B3dem  
 * Conexiones serie con modems (Comandos AT, HAYES)  
