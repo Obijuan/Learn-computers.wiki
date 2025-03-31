@@ -1024,7 +1024,7 @@ Actualmente una de las aplicaciones de los ordenadores personales es la de **com
 🚧 TODO 🚧
 (Dibujo del esqsuema genérico)  
 
-La comunicación serie es conocida coloquialmente como **puerto serie**. Es la manera **más sencilla**, y la primera en usarse, para intercambiar mensajes con otros dispositivos hardware. Requiere de **muy pocos recursos hardware** y **se programa muy fácilmente**. Todos los **microcontroladores** de las placas más conocidas incluyen un hardware especializado para establecer comunicaciones serie: Arduinos, Raspberry pi, móviles, tablets, ESp32, Micro:bit, NacnoCH32V20, Placas con FPGAs libres (como la Alhambra-II),...
+La comunicación serie es conocida coloquialmente como **puerto serie**. Es la manera **más sencilla**, y la primera en usarse, para intercambiar mensajes con otros dispositivos hardware. Requiere de **muy pocos recursos hardware** y **se programa muy fácilmente**. Todos los **microcontroladores** de las placas más conocidas incluyen un hardware especializado para establecer comunicaciones serie: Arduinos, Raspberry pi, móviles, tablets, ESp32, Micro:bit, NacnoCH32V20, Placas con FPGAs libres (como la Alhambra-II),... Este hardware recibe el nombre de **UART** (Universal Asynchronous Receiver Transmitter)
 
 
 
