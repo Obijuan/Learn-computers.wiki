@@ -1026,6 +1026,15 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 * Conexiones serie con máquinas CNC (G-CODES)  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
+## Conexiones serie: Nivel físico
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* Conexiones serie: Nivel físico
+  * Conectores (DBx, DB9, USB-serie)
+  * Norma RS-232
+
 ## Programas de comunicaciones serie
 
 En este sección listamos algunos de los **programas de comunicaciones serie** que se pueden utilizar para comunicarse actualmente con dispositivos conectados a través del **puerto serie**. Estos programas también reciben el nombre de **terminales serie**, y se pueden usar para acceder a otros ordenadores a través del puerto serie. Convierten el ordenador en un **terminal emulado**
@@ -1100,9 +1109,6 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 
 ## OTROS
 
-* Conexiones serie: Nivel físico
-  * Conectores (DBx, DB9, USB-serie)
-  * Norma RS-232
 
 (DEBUG)  
 🚧 TODO 🚧
