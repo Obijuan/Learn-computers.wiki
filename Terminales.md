@@ -1015,6 +1015,16 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-07-conexion-pc-bbs.svg)  
 
+## Conexiones serie a dispositivos
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* Conexión con sistemas empotrados: Arduino, FPGA...
+* Conexiones serie con modems (Comandos AT)  
+* Conexiones serie con máquinas CNC (G-CODES)  
+* Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
+
 ## Programas de comunicaciones serie
 
 En este sección listamos algunos de los **programas de comunicaciones serie** que se pueden utilizar para comunicarse actualmente con dispositivos conectados a través del **puerto serie**. Estos programas también reciben el nombre de **terminales serie**, y se pueden usar para acceder a otros ordenadores a través del puerto serie. Convierten el ordenador en un **terminal emulado**
@@ -1085,17 +1095,13 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 * Webserial
 * https://github.com/gui2maraes/tuicom  
 
-## Conexiones serie a dispositivos
 
-(DEBUG)  
-🚧 TODO 🚧
-
-* Conexión con sistemas empotrados: Arduino, FPGA...
-* Conexiones serie con modems (Comandos AT)  
-* Conexiones serie con máquinas CNC (G-CODES)  
-* Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## OTROS
+
+* Conexiones serie: Nivel físico
+  * Conectores (DBx, DB9, USB-serie)
+  * Norma RS-232
 
 (DEBUG)  
 🚧 TODO 🚧
