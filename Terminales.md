@@ -1018,6 +1018,16 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 
 ## Conexiones serie a dispositivos
 
+Actualmente una de las aplicaciones de los ordenadores personales es la de **comunicarse** con **dispositivos externos**, que típicamente están implementados con **procesadores**. Es decir, que son también **ordenadores**. Mediante la **comunicación serie** podemos enviar **comandos** a los dispositivos conectados, y leer información en ellos. Mediante los **terminales serie** convertimos el ordenador en un **terminal lógico** para comunicarse con ellos
+
+(DEBUG)  
+🚧 TODO 🚧
+(Dibujo del esqsuema genérico)  
+
+La comunicación serie es conocida coloquialmente como **puerto serie**. Es la manera **más sencilla**, y la primera en usarse, para intercambiar mensajes con otros dispositivos hardware. Requiere de **muy pocos recursos hardware** y **se programa muy fácilmente**. Todos los **microcontroladores** de las placas más conocidas incluyen un hardware especializado para establecer comunicaciones serie: Arduinos, Raspberry pi, móviles, tablets, ESp32, Micro:bit, NacnoCH32V20, Placas con FPGAs libres (como la Alhambra-II),...
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
