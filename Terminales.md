@@ -1030,7 +1030,10 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 (DEBUG)  
 🚧 TODO 🚧
 
-* Conexiones serie con modems (Comandos AT)  
+
+* RS-232
+* https://es.wikipedia.org/wiki/M%C3%B3dem  
+* Conexiones serie con modems (Comandos AT, HAYES)  
 
 (DEBUG)  
 🚧 TODO 🚧
