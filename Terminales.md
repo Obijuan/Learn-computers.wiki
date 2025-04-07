@@ -1035,6 +1035,9 @@ Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los 
 
 El **puerto serie** nació para conectar ordenadores y terminales con **módems**, y lograr con esto acceder a **ordenadores remotos**. Todos los detalles de los **pines**, **conectores**, **tensiones**, etc, están definidos en la [Norma RS-232](https://es.wikipedia.org/wiki/RS-232). 
 
+La **Norma RS-232** define **9 señales**, accesibles a través de **pines** del conector serie de Terminal. De estas 9 señales, una es la **referencia de tensión** (GND), 2 son para la transmisión/recepción de **datos** (TX,RX) y las 6 restantes son **señales de control**
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
