@@ -1028,13 +1028,14 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 
 ### Nivel físico
 
-Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los tipos de conectores
+Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los tipos de conectores. No entraremos en todos los detalles, sino más bien presentaremos las ideas generales, a modo introductorio. Puedes encontrar más información sobre el puerto serie en el [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
+
+#### Norma RS-232
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * Conectores (DBx, DB9, USB-serie)
-* Norma RS-232
 
 ### Conexión a Modems
 
@@ -1178,6 +1179,7 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history  
 * Software Telix (Museo de la informática): https://museodelainformatica.com/programas/telix.html   
 * Software Telix (wikipedia): https://en.wikipedia.org/wiki/Telix
+* [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
