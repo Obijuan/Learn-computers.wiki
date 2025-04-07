@@ -1028,7 +1028,7 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 
 ### Nivel físico
 
-Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los tipos de conectores. No entraremos en todos los detalles, sino más bien presentaremos las ideas generales, a modo introductorio. Puedes encontrar más información sobre el puerto serie en el [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
+Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los tipos de conectores. No entraremos en todos los detalles, sino más bien presentaremos las **ideas generales**, a modo introductorio. Puedes encontrar **más información** sobre el puerto serie en el [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
 
 #### Norma RS-232
 
