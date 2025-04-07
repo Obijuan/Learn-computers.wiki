@@ -58,7 +58,7 @@
   * [Conexión punto punto entre dos ordenadores PC remotos](#conexi%C3%B3n-punto-punto-entre-dos-ordenadores-pc-remotos)  
   * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
   * [Conexiones serie a Dispositivos](#conexiones-serie-a-dispositivos)  
-    * [Conexiones serie: Nivel físico](#conexiones-serie-nivel-f%C3%ADsico)  
+    * [Nivel físico](#nivel-f%C3%ADsico)  
     * [Conexión a Modems](#conexi%C3%B3n-a-modems)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
@@ -1026,7 +1026,7 @@ Actualmente una de las aplicaciones de los ordenadores personales es la de **com
 
 La comunicación serie es conocida coloquialmente como **puerto serie**. Es la manera **más sencilla**, y la primera en usarse, para intercambiar mensajes con otros dispositivos hardware. Requiere de **muy pocos recursos hardware** y **se programa muy fácilmente**. Todos los **microcontroladores** de las placas más conocidas incluyen un hardware especializado para establecer comunicaciones serie: Arduinos, Raspberry pi, móviles, tablets, ESp32, Micro:bit, NacnoCH32V20, Placas con FPGAs libres (como la Alhambra-II),... Este hardware recibe el nombre de **UART** (Universal Asynchronous Receiver Transmitter)
 
-### Conexiones serie: Nivel físico
+### Nivel físico
 
 (DEBUG)  
 🚧 TODO 🚧
