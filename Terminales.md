@@ -1028,8 +1028,13 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 
 ### Nivel físico
 
+Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los tipos de conectores
+
 (DEBUG)  
 🚧 TODO 🚧
+
+* Conectores (DBx, DB9, USB-serie)
+* Norma RS-232
 
 ### Conexión a Modems
 
@@ -1053,10 +1058,6 @@ La comunicación serie es conocida coloquialmente como **puerto serie**. Es la m
 
 (DEBUG)  
 🚧 TODO 🚧
-
-* Conexiones serie: Nivel físico
-  * Conectores (DBx, DB9, USB-serie)
-  * Norma RS-232
 
 ## Programas de comunicaciones serie
 
