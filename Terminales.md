@@ -1033,6 +1033,9 @@ Vamos a ver algunos detalles del **puerto serie**: las señales empleadas y los 
 
 #### Norma RS-232
 
+El **puerto serie** nació para conectar ordenadores y terminales con **módems**, y lograr con esto acceder a **ordenadores remotos**. Todos los detalles de los **pines**, **conectores**, **tensiones**, etc, están definidos en la [Norma RS-232](https://es.wikipedia.org/wiki/RS-232). 
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
