@@ -59,6 +59,7 @@
   * [Conexión con BBS](#conexi%C3%B3n-con-bbs)  
   * [Conexiones serie a Dispositivos](#conexiones-serie-a-dispositivos)  
     * [Nivel físico](#nivel-f%C3%ADsico)  
+      * [Norma RS-232](#norma-rs-232)  
     * [Conexión a Modems](#conexi%C3%B3n-a-modems)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
