@@ -1043,6 +1043,7 @@ La **Norma RS-232** define **9 señales**, accesibles a través de **pines** del
 (DEBUG)  
 🚧 TODO 🚧
 
+* Tabla con las señales y su descripción (RS-232)  
 * Conectores (DBx, DB9, USB-serie)
 
 ### Conexión a Modems
