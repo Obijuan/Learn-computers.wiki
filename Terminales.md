@@ -1078,20 +1078,14 @@ También existen **cables USB-serie** que por un lado llevan el conector USB mac
 
 Puedes encontrar más información sobre este cable en el cuaderno técnico: [Skycube 1.0: Cable de descarga FTDI](http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI)  
 
-
-(DEBUG)  
-🚧 TODO 🚧
-
 ### Conexión a Modems
 
 (DEBUG)  
 🚧 TODO 🚧
 
 * Dibujo: Modem hayes, por delante y por detrás
-* Dibujo: PC - Modem: Señales RS-232
 * Dibujo: Pc - modem - linea - modem -pc. Señales (bits) y señales analógicas moduladas  
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
-* RS-232
 * https://es.wikipedia.org/wiki/M%C3%B3dem  
 * Conexiones serie con modems (Comandos AT, HAYES)  
 
