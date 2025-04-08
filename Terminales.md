@@ -1090,6 +1090,10 @@ La comunicación entre el PC y el módem se realiza a través del **puerto serie
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-16-conexion-pc-modem.svg)  
 
+El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en el que se encuentra nada más encenderlo. En este modo **no hay conexión** con el modem remotor todavía. Todos los caracteres que se envían desde el PC **los procesa el módem**, y devuelve respuestas en caso necesario. La comunicación es sólo entre en PC y el Módem
+
+(Dibujo del modo normal)  
+
 
 (DEBUG)  
 🚧 TODO 🚧
