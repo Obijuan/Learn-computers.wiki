@@ -1041,17 +1041,25 @@ La **Norma RS-232** define **9 señales**, accesibles a través de **pines** del
 
 En total hay 6 **señales de control** de las cuales **2** van desde el PC/terminal al módem (señales de salida) y **4** van desde el módem al PC (sesñales de entrada). Las señales de salida son **DTR** y **RTS**. Con la primera se le indica al módem que el Terminal está listo. El módem responde activando la señal **DSR**. La segunda se activa para indicar al módem que se quiere comenzar la conexión con el sistema remoto. Los módems se enlazan entre ellos. Al recibir la portadora se activa la señal **DCD** y cuando finaliza el enlace se activa la señal **CTS**. La señal de entrada **RI** se activa cuando el modem remoto recibe un tono de llamara (RING)
 
-En esta **tabla** se resumen todas las señales
+En esta **tabla** se resumen todas las **señales RS-232**
 
-| Señal | Nombre | Descripción |
-|-------|--------|-------------|
-|  
+| Señal | Nombre              | Sentido     | Descripción             |
+|-------|---------------------|-------------|-------------------------|
+|  TX   | Transmisión         | PC -> Modem | Envío de datos en serie |
+|  RX   | Recepción           | Modem -> PC | REcepción de datos en serie |
+|  DTR  | Data Terminal Ready | PC -> Modem | El PC está listo            |
+|  DSR  | Ddata Set Ready     | Modem -> PC | El módem está listo         |
+|  RTS  | Request to send     | PC -> Modem | El PC quiere establecer conexión con el Ordenador remoto |
+|  DCD  | Data carrier detect | Modem -> PC | El modem ha detectado una señal portadora en la línea    |
+|  CTS  | Clear to Send       | Modem -> PC | Conexión establecida. La comunicación puede comenzar     |
+|  RI   | Ring Indicator      | Modem -> PC | Detectado un tono de llamada en la línea (¡Alguién llama al teléfono!)  |
+
+#### Conectores
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Tabla con las señales y su descripción (RS-232)  
-* Conectores (DBx, DB9, USB-serie)
+* DB25, DB9 (DE-9), USB-serie)
 
 ### Conexión a Modems
 
