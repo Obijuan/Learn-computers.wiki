@@ -1105,8 +1105,16 @@ En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque ha
 |  ATDx      |  Llamar al número telefónico indicado |
 |  ATA       |  Responder a una llamada entrante     |
 |  ATZ       |  Resetear la configuración a sus valores por defecto  |  
+|  ATH       |  Colgar una llamada en curso  |
+|  +++       |  Si hay ya una llamada en curso y estamos en **modo online** con este comando se vuelve al **modo normal** para así poder dialogar con el modem (por ejemplo para colgar)  |
 
 Los **comandos AT** están **estandarizados**. Se puede encontrar más información en este documento: [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
+
+El otro modo de funcionamiento es el **modo online**. El modem entra en este modo **automáticamente** una vez que se establece la conexión entre ambos módems. En este modo **todos los caracteres** que recibe el modem provenientes del PC (TX) los envía al modem remoto a través de la línea telefónica, y viceversa, todos los caracteres recibidos por la línea telefónica se envían al PC a través de su **pin RX**
+
+Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
+
+(Dibujo del modo online)  
 
 (DEBUG)  
 🚧 TODO 🚧
