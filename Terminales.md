@@ -1083,8 +1083,8 @@ Puedes encontrar más información sobre este cable en el cuaderno técnico: [Sk
 (DEBUG)  
 🚧 TODO 🚧
 
-* Dibujo: Modem hayes, por delante y por detrás
 * Dibujo: Pc - modem - linea - modem -pc. Señales (bits) y señales analógicas moduladas  
+* Dibujo: Modem hayes, por delante y por detrás
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 * https://es.wikipedia.org/wiki/M%C3%B3dem  
 * Conexiones serie con modems (Comandos AT, HAYES)  
