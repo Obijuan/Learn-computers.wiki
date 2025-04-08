@@ -1096,7 +1096,17 @@ El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en
 
 En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hace que el modem devuelva como respuesta **OK**
 
-En esta tabla se muestran algunos de los **comandos AT más comunes**:
+En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque hay muchísimos más
+
+| Comando AT | Descripción |
+|------------|-------------|
+|  AT        |  Comprobar que el modem atiende comandos. Si está operativo responde con OK |
+|  ATBx      |  Configurar los baudios (velocidad de funcionamiento del modem) |
+|  ATDx      |  Llamar al número telefónico indicado |
+|  ATA       |  Responder a una llamada entrante     |
+|  ATZ       |  Resetear la configuración a sus valores por defecto  |  
+
+Los **comandos AT** están **estandarizados**. Se puede encontrar más información en este documento: [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
 
 (DEBUG)  
 🚧 TODO 🚧
