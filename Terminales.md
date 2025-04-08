@@ -1114,7 +1114,7 @@ El otro modo de funcionamiento es el **modo online**. El modem entra en este mod
 
 Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
 
-(Dibujo del modo online)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
