@@ -1080,6 +1080,12 @@ Puedes encontrar más información sobre este cable en el cuaderno técnico: [Sk
 
 ### Conexión a Modems
 
+Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierte una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital
+
+El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos el PC transmisor, que quiere enviar un dato (un carácter). El software de comunicaciones lo escribe en el puerto serie, y sale por el **pin TX** en serie, hasta el módem. Aquí se convierte a una señal analógica que puede ser enviada por la línea telefónica. En el otro extremo el modem recibe esta señal analógica y devuelve la señal digital original, que transmite en serie al PC por el **Pin RX**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-15-modem-psk.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
