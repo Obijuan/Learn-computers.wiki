@@ -1066,10 +1066,19 @@ El **primer conector** que apareció fue el **DB25**. Se trata de un **conector 
 
 En la norma RS232 **sólo hay 9 señales definidas**. Por ello, de los 25 pines del DB25, sólo se usan 9. Debido a esto, se pasó a utilizar un conector con exactamente 9 pines, el **DB9**, que es más pequeño. Tiene también 2 filas, una superior de 5 pines y otra inferior de 4 pines
 
-En los ordenadores actuales sólo hay conectores USB, por lo que hay que conectar **conversores USB-Serie**. Se trata de un **chip** que recibe por un lado los pines físicos del USB (4) y por el otro lado tiene las 9 señales de la normal RS-232
+En los **ordenadores actuales** sólo hay **conectores USB**, por lo que hay que conectar **conversores USB-Serie**. Se trata de un **chip** que recibe por un lado los pines físicos del USB (4) y por el otro lado tiene las 9 señales de la normal RS-232
 
-(Dibjo)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-14-USB-Serie.svg)  
 
+La mayoría de sistemas empotrados que conectamos al ordenador (arduinos, fpgas, raspberries...) se conectan por USB, pero en su interior lleva este chip que realiza la conversión. Uno de los chips USB-serie más extendidos es el **FT232R**
+
+También existen **cables USB-serie** que por un lado llevan el conector USB macho y por el otro un conector de pines hembra. Uno muy utilizado es el **FTDI TTL-232R-5V**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-15-USB-Serie-cable.png)  
+
+Puedes encontrar más información sobre este cable 
+
+* http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI
 
 (DEBUG)  
 🚧 TODO 🚧
