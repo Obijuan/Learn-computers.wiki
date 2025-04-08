@@ -1112,18 +1112,21 @@ Los **comandos AT** están **estandarizados**. Se puede encontrar más informaci
 
 El otro modo de funcionamiento es el **modo online**. El modem entra en este modo **automáticamente** una vez que se establece la conexión entre ambos módems. En este modo **todos los caracteres** que recibe el modem provenientes del PC (TX) los envía al modem remoto a través de la línea telefónica, y viceversa, todos los caracteres recibidos por la línea telefónica se envían al PC a través de su **pin RX**
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
+
 Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
+(Dibujo: PC conectado a PC)  
+
+La comunicación con el modem la hacemos usando un **programa de terminal serie** (ver apartado siguiente) que envía al modem todo lo que tecleamos y nos muestra en pantalla las respuestas del módem. Al arrancarlo estamos en **modo normal**. Escribimos comandos AT para configuarlo y para realizar la llamada al ordenador remoto. En cuanto se establece la conexión el modem envía la respuesta **CONNECT** y pasa automáticamente al **modo online**. ¡¡Ya podemos interactuar con el ordenador remoto!!
+
+La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese momento el modem pasa al modo normal de nuevo
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Modos de funcionamiento del módem: normal y conectado
 * Dibujo: Modem hayes, por delante y por detrás
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
-* https://es.wikipedia.org/wiki/M%C3%B3dem  
-* Conexiones serie con modems (Comandos AT, HAYES)  
 
 (DEBUG)  
 🚧 TODO 🚧
