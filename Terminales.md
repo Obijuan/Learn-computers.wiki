@@ -1086,9 +1086,10 @@ El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-15-modem-psk.svg)  
 
-La comunicación entre el PC y el módem se realiza a través del **puerto serie**. Las señales de conexión son las especificadas por la **Norma RS-232**
+La comunicación entre el PC y el módem se realiza a través del **puerto serie**. Las señales de conexión son las especificadas por la **Norma RS-232**. En esta figura se muestra la conexión entre las señales del modem y del PC. Observa que todas las señales van **en paralelo** excepto las de Datos, que se **cruzan**. El **pin TX** del PC está conectado al **Pin RX** del módem, y viceversa, el Pin RX del PC está conectado al pin TX del módem
 
-(Dibujo conexión pc-modem)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-16-conexion-pc-modem.svg)  
+
 
 (DEBUG)  
 🚧 TODO 🚧
