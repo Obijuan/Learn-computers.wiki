@@ -1083,6 +1083,7 @@ Puedes encontrar más información sobre este cable en el cuaderno técnico: [Sk
 (DEBUG)  
 🚧 TODO 🚧
 
+* Dibujo de señal PSK: Dominio público, https://commons.wikimedia.org/w/index.php?curid=3661370
 * Dibujo: Pc - modem - linea - modem -pc. Señales (bits) y señales analógicas moduladas  
 * Dibujo: Modem hayes, por delante y por detrás
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
