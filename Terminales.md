@@ -1086,11 +1086,16 @@ El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-15-modem-psk.svg)  
 
+La comunicación entre el PC y el módem se realiza a través del **puerto serie**. Las señales de conexión son las especificadas por la **Norma RS-232**
+
+(Dibujo conexión pc-modem)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Dibujo de señal PSK: Dominio público, https://commons.wikimedia.org/w/index.php?curid=3661370
-* Dibujo: Pc - modem - linea - modem -pc. Señales (bits) y señales analógicas moduladas  
+* Modos de funcionamiento del módem: normal y conectado
+* En modo normal todos los caracteres enviados desde el PC los procesa el modem, y devuelve respuestas
+* En modo conexión todo lo enviado desde el pc se modula y se manda por la línea telefónica, y viceversa
 * Dibujo: Modem hayes, por delante y por detrás
 * Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 * https://es.wikipedia.org/wiki/M%C3%B3dem  
@@ -1213,6 +1218,7 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 * [20]: Foto del Amstrad PC1512. De Amstrad_1512_DD.jpg: KoSderivative work: Ubcule (talk) - Amstrad_1512_DD.jpg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=16670481  
 * [22]: Pantallazo del programa de comunicaciones Telix. Museo de la informática - https://museodelainformatica.com/programas/telix.html  
 * [23]: Pantallazo del programa de comunicaciones Procomm. Museo de la informática - https://museodelainformatica.com/programas/procomm.html 
+* [24]: Dibujo de señal PSK: Dominio público, https://commons.wikimedia.org/w/index.php?curid=3661370
 
 # Enlaces:
 
@@ -1252,3 +1258,4 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 [21]: https://commons.wikimedia.org/w/index.php?curid=7072975 "Dibujo de un ordenador PC. De daj (AJ Ashton) [1]; OCAL, code optimized by Fleshgrinder. - Trabajo propio utilizando: http://www.clker.com/clipart-23850.html, Dominio público"  
 [22]: https://museodelainformatica.com/programas/telix.html "Pantallazo del programa de comunicaciones Telix. Museo de la informática"  
 [23]: https://museodelainformatica.com/programas/procomm.html "Pantallazo del programa de comunicaciones Procomm. Museo de la informática"  
+[24]: https://commons.wikimedia.org/w/index.php?curid=3661370, "Dibujo de señal PSK: Dominio público"
