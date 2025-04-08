@@ -1064,15 +1064,15 @@ Actualmente los ordenadores ya no vienen con **puerto serie** sino que se usa el
 
 El **primer conector** que apareció fue el **DB25**. Se trata de un **conector macho de 25 pines**. Los terminales y los PCs tenían uno o dos de estos en la parte posterior, para conectar el módem. Este conector tiene 25 pines organizados en **2 filas**. En la superior hay 13 pines y en la inferior 12, lo que lo dota de una **forma trapezoidal**. Esta forma garantiza que nunca se podrá conectar el cable al revés (sólo tiene una única posición)
 
-En la norma RS232 **sólo hay 9 señales definidas**. Por ello, de los 25 pines del DB25, sólo se usan 9. Debido a esto, se pasó a utilizar un conector con exactamente 9 pines, el **DB9**, que es más pequeño. 
+En la norma RS232 **sólo hay 9 señales definidas**. Por ello, de los 25 pines del DB25, sólo se usan 9. Debido a esto, se pasó a utilizar un conector con exactamente 9 pines, el **DB9**, que es más pequeño. Tiene también 2 filas, una superior de 5 pines y otra inferior de 4 pines
 
+En los ordenadores actuales sólo hay conectores USB, por lo que hay que conectar **conversores USB-Serie**. Se trata de un **chip** que recibe por un lado los pines físicos del USB (4) y por el otro lado tiene las 9 señales de la normal RS-232
 
+(Dibjo)  
 
 
 (DEBUG)  
 🚧 TODO 🚧
-* DB25: Descripción y foto
-* DB25, DB9 (DE-9), USB-serie)
 
 ### Conexión a Modems
 
