@@ -1059,7 +1059,7 @@ En esta **tabla** se resumen todas las **señales RS-232**
 
 (DEBUG)  
 🚧 TODO 🚧
-
+* DB25: Descripción y foto
 * DB25, DB9 (DE-9), USB-serie)
 
 ### Conexión a Modems
