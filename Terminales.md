@@ -1039,6 +1039,7 @@ La **Norma RS-232** define **9 señales**, accesibles a través de **pines** del
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-12-RS232-senales.svg)  
 
+Las **señales de control**
 
 (DEBUG)  
 🚧 TODO 🚧
