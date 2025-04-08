@@ -1039,7 +1039,7 @@ La **Norma RS-232** define **9 señales**, accesibles a través de **pines** del
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-12-RS232-senales.svg)  
 
-Las **señales de control**
+En total hay 6 **señales de control** de las cuales **2** van desde el PC/terminal al módem (señales de salida) y **4** van desde el módem al PC (sesñales de entrada). Las señales de salida son **DTR** y **RTS**. Con la primera se le indica al módem que el Terminal está listo. El módem responde activando la señal **DSR**. La segunda se activa para indicar al módem que se quiere comenzar la conexión con el sistema remoto. Los módems se enlazan entre ellos y al terminar activa la señal **DCD**
 
 (DEBUG)  
 🚧 TODO 🚧
