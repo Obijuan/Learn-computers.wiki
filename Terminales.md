@@ -1087,16 +1087,15 @@ Una de las compañías más mítica en la construcción de módem fue [HAYES](ht
 
 En esta figura se muestra el **startmodem original** de Hayes, que funcionaba a **300 baudios**
 
-(Foto de wikipedia)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-19-modem-hayes.svg)  
+Smartmodem de hayes. Foto del frontal[25] y parte trasera[26]. Fuente: Wikipedia  
+
+En este este enlace se encuentra el [PDF del manual original del smartmodel Hayes](https://sysovl.info/pages/blobs/hayes/sm300.pdf)  
+
+#### Funcionamiento del módem
 
 (DEBUG)  
 🚧 TODO 🚧
-
-* Foto frontal modem Hayes: By Aeroid - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=105059610
-* Foto de la trasera del modem Hayes: By Aeroid - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=105059617  
-* Dibujo: Modem hayes, por delante y por detrás
-* Hayes: 
-#### Funcionamiento del módem
 
 El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos el PC transmisor, que quiere enviar un dato (un carácter). El software de comunicaciones lo escribe en el puerto serie, y sale por el **pin TX** en serie, hasta el módem. Aquí se convierte a una señal analógica que puede ser enviada por la línea telefónica. En el otro extremo el modem recibe esta señal analógica y devuelve la señal digital original, que transmite en serie al PC por el **Pin RX**
 
@@ -1268,6 +1267,9 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 * [22]: Pantallazo del programa de comunicaciones Telix. Museo de la informática - https://museodelainformatica.com/programas/telix.html  
 * [23]: Pantallazo del programa de comunicaciones Procomm. Museo de la informática - https://museodelainformatica.com/programas/procomm.html 
 * [24]: Dibujo de señal PSK: Dominio público, https://commons.wikimedia.org/w/index.php?curid=3661370
+* [25]: Foto frontal modem Hayes: By Aeroid - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=105059610
+* [26]: Foto de la trasera del modem Hayes: By Aeroid - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=105059617  
+
 
 # Enlaces:
 
@@ -1308,3 +1310,5 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 [22]: https://museodelainformatica.com/programas/telix.html "Pantallazo del programa de comunicaciones Telix. Museo de la informática"  
 [23]: https://museodelainformatica.com/programas/procomm.html "Pantallazo del programa de comunicaciones Procomm. Museo de la informática"  
 [24]: https://commons.wikimedia.org/w/index.php?curid=3661370, "Dibujo de señal PSK: Dominio público"
+[25]: https://commons.wikimedia.org/w/index.php?curid=105059610, "Foto frontal modem Hayes: By Aeroid - Own work, CC BY-SA 4.0," 
+[26]: https://commons.wikimedia.org/w/index.php?curid=105059617, "Foto de la trasera del modem Hayes: By Aeroid - Own work, CC BY-SA 4.0,"   
