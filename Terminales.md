@@ -1092,6 +1092,7 @@ En esta figura se muestra el **startmodem original** de Hayes, que funcionaba a 
 (DEBUG)  
 🚧 TODO 🚧
 
+* Foto frontal modem Hayes: By Aeroid - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=105059610
 * Dibujo: Modem hayes, por delante y por detrás
 * Hayes: 
 #### Funcionamiento del módem
