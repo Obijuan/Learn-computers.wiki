@@ -66,6 +66,7 @@
       * [Modos de funcionamiento](#modos-de-funcionamiento)  
       * [Comandos AT](#comandos-at)   
       * [Comunicaciones con el módem](#comunicaciones-con-el-modem)  
+    * [Conexión con sistemas empotrados](#conexi%C3%B3n-con-sistemas-empotrados)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
