@@ -1080,7 +1080,15 @@ Puedes encontrar más información sobre este cable en el cuaderno técnico: [Sk
 
 ### Conexión a Modems
 
-Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierte una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital
+Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierte una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital. Lo que logramos con esto es acceder desde un **ordenador local** (que hace de terminal) a un **ordenador remoto**
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* Dibujo: Modem hayes, por delante y por detrás
+* Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
+
+#### Funcionamiento del módem
 
 El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos el PC transmisor, que quiere enviar un dato (un carácter). El software de comunicaciones lo escribe en el puerto serie, y sale por el **pin TX** en serie, hasta el módem. Aquí se convierte a una señal analógica que puede ser enviada por la línea telefónica. En el otro extremo el modem recibe esta señal analógica y devuelve la señal digital original, que transmite en serie al PC por el **Pin RX**
 
@@ -1090,9 +1098,21 @@ La comunicación entre el PC y el módem se realiza a través del **puerto serie
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-16-conexion-pc-modem.svg)  
 
+#### Modos de funcionamiento
+
 El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en el que se encuentra nada más encenderlo. En este modo **no hay conexión** con el modem remotor todavía. Todos los caracteres que se envían desde el PC **los procesa el módem**, y devuelve respuestas en caso necesario. La comunicación es sólo entre en PC y el Módem
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-17-modem-modo-normal.svg)  
+
+El otro modo de funcionamiento es el **modo online**. El modem entra en este modo **automáticamente** una vez que se establece la conexión entre ambos módems. En este modo **todos los caracteres** que recibe el modem provenientes del PC (TX) los envía al modem remoto a través de la línea telefónica, y viceversa, todos los caracteres recibidos por la línea telefónica se envían al PC a través de su **pin RX**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
+
+Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
+
+(Dibujo: PC conectado a PC)  
+
+#### Comandos AT
 
 En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hace que el modem devuelva como respuesta **OK**
 
@@ -1110,23 +1130,17 @@ En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque ha
 
 Los **comandos AT** están **estandarizados**. Se puede encontrar más información en este documento: [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
 
-El otro modo de funcionamiento es el **modo online**. El modem entra en este modo **automáticamente** una vez que se establece la conexión entre ambos módems. En este modo **todos los caracteres** que recibe el modem provenientes del PC (TX) los envía al modem remoto a través de la línea telefónica, y viceversa, todos los caracteres recibidos por la línea telefónica se envían al PC a través de su **pin RX**
+#### Comunicaciones con el Modem
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
-
-Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
-
-(Dibujo: PC conectado a PC)  
+(DEBUG)  
+🚧 TODO 🚧
+* Titulo: Sesion de trabajo: Describir como sería una sesión típica trabajando con el modem
+* Pensar un título adecuado....
 
 La comunicación con el modem la hacemos usando un **programa de terminal serie** (ver apartado siguiente) que envía al modem todo lo que tecleamos y nos muestra en pantalla las respuestas del módem. Al arrancarlo estamos en **modo normal**. Escribimos comandos AT para configuarlo y para realizar la llamada al ordenador remoto. En cuanto se establece la conexión el modem envía la respuesta **CONNECT** y pasa automáticamente al **modo online**. ¡¡Ya podemos interactuar con el ordenador remoto!!
 
 La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese momento el modem pasa al modo normal de nuevo
 
-(DEBUG)  
-🚧 TODO 🚧
-
-* Dibujo: Modem hayes, por delante y por detrás
-* Hayes: https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 
 (DEBUG)  
 🚧 TODO 🚧
