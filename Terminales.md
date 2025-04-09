@@ -1151,6 +1151,9 @@ La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese
 🚧 TODO 🚧
 
 * Arduino, FPGA...
+
+(DEBUG)  
+🚧 TODO 🚧
 * Conexiones serie con máquinas CNC (G-CODES)  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
