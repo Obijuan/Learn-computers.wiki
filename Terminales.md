@@ -1116,12 +1116,13 @@ El otro modo de funcionamiento es el **modo online**. El modem entra en este mod
 
 Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-20-PC-PC-connection.svg)  
+
+#### Comandos AT
+
 (DEBUG)  
 🚧 TODO 🚧
 
-(Dibujo: PC conectado a PC)  
-
-#### Comandos AT
 
 En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hace que el modem devuelva como respuesta **OK**
 
