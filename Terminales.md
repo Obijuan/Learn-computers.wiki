@@ -1139,11 +1139,6 @@ Los **comandos AT** están **estandarizados**. Se puede encontrar más informaci
 
 #### Comunicaciones con el Modem
 
-(DEBUG)  
-🚧 TODO 🚧
-* Titulo: Sesion de trabajo: Describir como sería una sesión típica trabajando con el modem
-* Pensar un título adecuado....
-
 La comunicación con el modem la hacemos usando un **programa de terminal serie** (ver apartado siguiente) que envía al modem todo lo que tecleamos y nos muestra en pantalla las respuestas del módem. Al arrancarlo estamos en **modo normal**. Escribimos comandos AT para configuarlo y para realizar la llamada al ordenador remoto. En cuanto se establece la conexión el modem envía la respuesta **CONNECT** y pasa automáticamente al **modo online**. ¡¡Ya podemos interactuar con el ordenador remoto!!
 
 La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese momento el modem pasa al modo normal de nuevo
