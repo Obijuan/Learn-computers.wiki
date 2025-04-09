@@ -1155,7 +1155,6 @@ La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese
 (DEBUG)  
 🚧 TODO 🚧
 * Conexiones serie con máquinas CNC (G-CODES)  
-* Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
 
 ## Programas de comunicaciones serie
 
@@ -1236,6 +1235,7 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
 🚧 TODO 🚧
 
 * Terminales emulados (Software)
+  * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
   * PC/Linux. Grafico: Xterm... acceso a shell..
   * PC/Linux: Software para emulacion terminales...
