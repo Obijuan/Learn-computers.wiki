@@ -65,6 +65,7 @@
       * [Funcionamiento del módem](#funcionamiento-del-m%C3%B3dem)  
       * [Modos de funcionamiento](#modos-de-funcionamiento)  
       * [Comandos AT](#comandos-at)   
+      * [Comunicaciones con el módem](#comunicaciones-con-el-modem)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
