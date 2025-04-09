@@ -1106,9 +1106,6 @@ La comunicación entre el PC y el módem se realiza a través del **puerto serie
 
 #### Modos de funcionamiento
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en el que se encuentra nada más encenderlo. En este modo **no hay conexión** con el modem remotor todavía. Todos los caracteres que se envían desde el PC **los procesa el módem**, y devuelve respuestas en caso necesario. La comunicación es sólo entre en PC y el Módem
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-17-modem-modo-normal.svg)  
@@ -1118,6 +1115,9 @@ El otro modo de funcionamiento es el **modo online**. El modem entra en este mod
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-18-modem-modo-online.svg)  
 
 Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ordenadores. Y es como si estuviesen conectados directamente por un cable. A efectos de comunicación sería como si el ordenador remoto lo tuviésemos al lado del nuestro, conectados físicamente por los cables TX y RX
+
+(DEBUG)  
+🚧 TODO 🚧
 
 (Dibujo: PC conectado a PC)  
 
