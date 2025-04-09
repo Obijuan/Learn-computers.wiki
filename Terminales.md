@@ -1150,6 +1150,7 @@ La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese
 (DEBUG)  
 🚧 TODO 🚧
 
+* Prácticamente todos los microcontroladores que encontramos en los sistemas empotrados disponen de puerto serie. Es una manera muy sencilla y robusta de comunicar datos... además de consumir pocos recursos hardware
 * Arduino, FPGA...
 
 (DEBUG)  
