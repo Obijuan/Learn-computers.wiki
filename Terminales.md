@@ -1144,16 +1144,14 @@ La comunicación con el modem la hacemos usando un **programa de terminal serie*
 
 La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese momento el modem pasa al modo normal de nuevo
 
+### Conexión con sistemas empotrados
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Conexión con sistemas empotrados: Arduino, FPGA...
+* Arduino, FPGA...
 * Conexiones serie con máquinas CNC (G-CODES)  
 * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
-
-(DEBUG)  
-🚧 TODO 🚧
 
 ## Programas de comunicaciones serie
 
