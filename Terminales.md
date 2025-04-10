@@ -1187,6 +1187,9 @@ Un ejemplo son las **impresoras 3D**. Típicamente se conectar por el cable USB 
 
 (DEBUG)  
 🚧 TODO 🚧
+* https://reprap.org/wiki/G-code
+* https://en.wikipedia.org/wiki/G-code
+* http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Los_comandos_G-code
 
 
 ## Programas de comunicaciones serie
