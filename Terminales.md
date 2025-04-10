@@ -1159,9 +1159,11 @@ En esta figura se muestran dos ejemplos de **sistemas empotrados**: la placa **A
 
 La conexión con los sistema empotrados actuales se realiza utilizando un **cable USB**, pero en la mayoría de estas placas hay un chip de **conversión USB-serie**, como el FTDI
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-21-empotrado-diagrama.svg)  
+
 Un ejemplo es la placa **Arduino uno**. Aunque se conecta por **USB**, en realidad disponibles de un **puerto serie virtual** con el que nos podemos comunicar. La aplicación típica es la **depuración**. El arduino puede **imprimir mensajes** en **la consola** gracias a esta comunicación serie
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-21-empotrado-diagrama.svg)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-22-Arduino.svg)  
 
 En la placa **Alhambra-II** se incorpora el **chip FTDI**, que además de las señales **TX** y **RX** incluye el resto de señales de la **norma RS-232**
 
