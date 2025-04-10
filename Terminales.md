@@ -1174,6 +1174,8 @@ En la placa **Alhambra-II** se incorpora el **chip FTDI**, que además de las se
 
 Las [Máquinas de control numérico](https://es.wikipedia.org/wiki/Control_num%C3%A9rico) se usan en la industria para la fabricación de piezas. Ejemplos de estas máquinas son **tornos**, **fresadoras**, **cortadoras láser** e **impresoras 3D**. Se trata de máquinas **automatizadas**. Cada operación que realizan no se la indica un operario sino **una instrucción**
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-26-maquinas-cnc.svg)  
+
 Dentro de cada máquina hay un **sistema empotrado** que recibe **comandos** por el **puerto serie**. Podemos utilizar el PC como un **terminal** de acceso a estas máquinas, para enviar comandos y depurar su funcionamiento
 
 (DEBUG)  
