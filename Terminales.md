@@ -1165,13 +1165,15 @@ Un ejemplo es la placa **Arduino uno**. Aunque se conecta por **USB**, en realid
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-22-Arduino.svg)  
 
-En la placa **Alhambra-II** se incorpora el **chip FTDI**, que además de las señales **TX** y **RX** incluye el resto de señales de la **norma RS-232**
+En la placa **Alhambra-II** se incorpora el **chip FTDI**, que además de las señales **TX** y **RX** incluye el resto de señales de la **norma RS-232** (Salvo DCD y RI)
 
-(Dibujo PC-Alhambra-II con el FTDI)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-24-Alhambra-II.svg)  
+
+### Conexión con máquinas CNC
 
 (DEBUG)  
 🚧 TODO 🚧
-* Conexiones serie con máquinas CNC (G-CODES)  
+* (G-CODES)  
 
 ## Programas de comunicaciones serie
 
