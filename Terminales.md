@@ -67,6 +67,7 @@
       * [Comandos AT](#comandos-at)   
       * [Comunicaciones con el módem](#comunicaciones-con-el-modem)  
     * [Conexión con sistemas empotrados](#conexi%C3%B3n-con-sistemas-empotrados)  
+    * [Conexión con máquinas CNC](#conexi%C3%B3n-con-m%C3%A1quinas-cnc)  
   * [Programas de comunicaciones serie](#programas-de-comunicaciones-serie)  
     * [Nombre de los dispositivos serie](#nombre-de-los-dispositivos-serie)  
     * [Script Communicator](#script-communicator)  
