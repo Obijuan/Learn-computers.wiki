@@ -1147,10 +1147,11 @@ La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese
 
 ### Conexión con sistemas empotrados
 
+Otra de las aplicaciones de los PCs como terminales es la de comunicarse con [Sistemas empotrados](https://es.wikipedia.org/wiki/Sistema_embebido). Se trata de placas que incorporan típicamente un [Microcontrolador](https://es.wikipedia.org/wiki/Microcontrolador). Los microcontroladores son **procesadores** que incorporan además **periféricos**. Son pequeños ordenadores. Todos ellos siempre incluyen una unidad para **comunicaciones serie asíncronas**. Esta es la forma más básica de comunicación, además de ser fiable y consumir pocos recursos hardware  
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Prácticamente todos los microcontroladores que encontramos en los sistemas empotrados disponen de puerto serie. Es una manera muy sencilla y robusta de comunicar datos... además de consumir pocos recursos hardware
 * Arduino, FPGA...
 
 (DEBUG)  
