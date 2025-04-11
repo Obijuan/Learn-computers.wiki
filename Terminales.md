@@ -1311,10 +1311,19 @@ Screen no es un programa específico para terminales serie, sino para abrir term
 
 ### GTKTerm
 
+Terminal serie gráfico, que usa la biblioteca gráfica GTK
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-29-soft-gtkterm.svg)  
+
+* [Página en github](https://github.com/wvdakker/gtkterm)  
+* **Plataforma**: Linux
+* **Última versión**: 1.2.1
+* **Notas**:
+  * Instalación en Ubuntu 24.04: `sudo apt install gtkterm`
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* GTKTerm: https://github.com/wvdakker/gtkterm
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * Pyserial-Miniterm
