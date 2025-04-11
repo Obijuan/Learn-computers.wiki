@@ -77,6 +77,7 @@
     * [Putty](#putty)  
     * [GNU Screen](#gnu-screen)  
     * [GTKTerm](#gtkterm)  
+    * [Picocom](#picocom)  
   
 
 🚧 TODO 🚧
