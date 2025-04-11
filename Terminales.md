@@ -1280,10 +1280,21 @@ Terminal serie minimalista y **moderno**, pensado sobre todo para la comunicaci�
   * Ejemplo de ejecución, con mapeo de CR a CRLF: `tio /dev/ttyUSB1 --map ICRNL,INLCRNL`
   * Soporta la conexion y desconexión en caliente
 
+### Putty
+
+Terminal **multiplataforma** que no sólo permite conexión por **puerto serie**, sino también **SSH** y **Telnet**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-27-soft-putty.svg)  
+
+* [Página](https://www.putty.org/)  
+* **Plataforma**: Linux, Mac
+* **Última versión**: 0.81
+* **Notas**:
+  * Instalación en Ubuntu 24.04: `sudo apt install putty`
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* putty
 * screen
 * Pyserial-Miniterm
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
