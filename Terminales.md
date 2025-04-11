@@ -1293,6 +1293,19 @@ Terminal **multiplataforma** que no sólo permite conexión por **puerto serie**
 * **Notas**:
   * Instalación en Ubuntu 24.04: `sudo apt install putty`
 
+### GNU Screen
+
+(DEBUG)  
+🚧 TODO 🚧
+
+* [Página](https://www.gnu.org/software/screen/)  
+* **Plataforma**: Linux
+* **Última versión**: 4.09.01
+* **Notas**:
+  * Instalación en Ubuntu 24.04: `sudo apt install screen`
+  * Ejemplo de ejecución en Linux: `screen /dev/ttyUSB1 115200`  
+  * Salir con Ctrl-a + \
+
 (DEBUG)  
 🚧 TODO 🚧
 
