@@ -1191,10 +1191,38 @@ Los G-Codes comienzan por una letra mayúscula, que puede ser **G** para comando
 
 Si bien los GCODEs están **estandarizados**, cada máquina añade los suyos propios. Para el caso de las **Impresoras 3D Libres**, los GCODEs están publicados en la wiki de reprap: [GCODES de las impresoras 3D del proyecto RepRap](https://reprap.org/wiki/G-code)  
 
-(DEBUG)  
-🚧 TODO 🚧
-* http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Los_comandos_G-code
+Hay muchísimos GCODEs. En esta **tabla** se resumen algunos, que se han utilizando este capítulo del [Tutorial de montaje de la Prusa 2](http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Los_comandos_G-code). En la wiki y los vídeos se pueden ver ejemplos de movimiento de una impresora 3D real  
 
+| GCODE | Descripción |
+|-------|-------------|
+| M114  | Leeer la posición actual |
+| M115  | Obtener información sobre el firmware |
+| G28   | Hacer un 'homing'             |
+| G91   | Pasar a coordenadas relativas |
+| G90   | Pasar a coordenadas absolutas |
+| G1    | Movimiento del cabezal        |
+
+Estos son algunos ejemplos de **comandos reales**
+
+| GCODE            | Descripción |
+|------------------|-------------|
+| G1 X50           | Ir a la posición (50,0,0)  |
+| G1 X0            | Volver al origen (0,0,0)   |
+| G1 X50.5         | Ir a la posición (50.5,0,0)|
+| G1 X50 F6000     | Ir a la posición (50,0,0) a la velocidad de 6000mm/min (100mm/sec) |
+| G1 F3000         | Fijar la velocidad a 3000 mm/min. A partir de ahora todos los comandos de movimiento usarán esta velocidad |
+| G1 X50 Y50       | Movimiento de dos ejes. Ir a la posicion (50,50,0)  |
+| G1 X100 Y100 Z30 | Ir al punto (100, 100, 30). Todos los ejes se mueven a la vez. Se paran también a la vez (Movimiento coordinado) |
+
+Este es un ejemplo real de un **fichero con GCODEs**. Es el usado en el tutorial de la Prusa como Ejemplo. El cabezal realiza una trayectora en cuadrado:
+
+```
+  G91
+  G1 X50 F3000
+  G1 Y50
+  G1 X-50
+  G1 Y-50
+```
 
 ## Programas de comunicaciones serie
 
