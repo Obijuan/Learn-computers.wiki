@@ -1336,12 +1336,19 @@ Terminal **minimalista**, para Linux
   * Ejemplo de ejecución, con mapeo de CR a CRLF: `picocom -b 115200  --imap crcrlf /dev/ttyUSB1`  
   * Se sale con Ctrl-a + Ctrl-x
 
+### Tuicom
+
 (DEBUG)  
 🚧 TODO 🚧
 
 * https://github.com/gui2maraes/tuicom  
-* Arudino terminal
+
+### Arduino Terminal
+
+### Icestudio Terminal
 * Icestudio Terminal
+
+### Otros
 * Pyserial-Miniterm
 * Webserial
 
