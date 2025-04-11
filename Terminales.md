@@ -1252,8 +1252,8 @@ Terminal serie con **interfaz gráfica** (QT). Multiplataforma
 * **Plataformas**: Linux, Windows, Mac
 * **Última versión**: 06.11  
 * **Notas**:
-  * Para que funcione en Linux (ubuntu) hay que instalar el paquete **libxcb-cursor-dev**
-  * Sólo funciona en linux (Ubuntu) con **Xorg**. NO FUNCION con Wayland
+  * Para que funcione en Linux (ubuntu 24.04) hay que instalar el paquete **libxcb-cursor-dev**
+  * Sólo funciona en linux (Ubuntu 24.04) con **Xorg**. NO FUNCIONA con Wayland
 
 ### Minicom
 
