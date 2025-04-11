@@ -1339,12 +1339,12 @@ Terminal **minimalista**, para Linux
 (DEBUG)  
 🚧 TODO 🚧
 
-* SerialTerm: https://github.com/AdamKeher/SerialTerm
-* Pyserial-Miniterm
+* https://github.com/gui2maraes/tuicom  
 * Arudino terminal
 * Icestudio Terminal
+* Pyserial-Miniterm
 * Webserial
-* https://github.com/gui2maraes/tuicom  
+
 
 
 
