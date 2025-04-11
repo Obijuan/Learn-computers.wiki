@@ -74,6 +74,7 @@
     * [Script Communicator](#script-communicator)  
     * [Minicom](#minicom)  
     * [Tio](#tio)  
+    * [Putty](#putty)  
   
 
 🚧 TODO 🚧
