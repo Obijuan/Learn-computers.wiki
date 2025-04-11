@@ -1321,10 +1321,23 @@ Terminal serie gráfico, que usa la biblioteca gráfica GTK
 * **Notas**:
   * Instalación en Ubuntu 24.04: `sudo apt install gtkterm`
 
+### Picocom
+
+Terminal **minimalista**, para Linux
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-30-soft-picocom.svg)  
+
+* [Página](https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu)  
+* **Plataforma**: Linux
+* **Última versión**: v3.1
+* **Notas**:
+  * Instalación en Ubuntu 24.04: `sudo apt install picocom`
+  * Ejemplo de ejecución, con mapeo de CR a CRLF: `picocom -b 115200  --imap crcrlf /dev/ttyUSB1`  
+  * Se sale con Ctrl-a + Ctrl-x
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
 * Pyserial-Miniterm
 * Arudino terminal
