@@ -1308,6 +1308,8 @@ Screen no es un programa específico para terminales serie, sino para abrir term
   * Ejemplo de ejecución en Linux: `screen /dev/ttyUSB1 115200`  
   * Salir con Ctrl-a + \
 
+### GTKTerm
+
 (DEBUG)  
 🚧 TODO 🚧
 
