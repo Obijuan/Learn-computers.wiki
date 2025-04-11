@@ -1295,8 +1295,9 @@ Terminal **multiplataforma** que no sólo permite conexión por **puerto serie**
 
 ### GNU Screen
 
-(DEBUG)  
-🚧 TODO 🚧
+Screen no es un programa específico para terminales serie, sino para abrir terminales genéricos, entre ellos el puerto serie
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-28-soft-screen.svg)  
 
 * [Página](https://www.gnu.org/software/screen/)  
 * **Plataforma**: Linux
