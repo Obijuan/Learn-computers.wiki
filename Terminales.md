@@ -1214,7 +1214,7 @@ Estos son algunos ejemplos de **comandos reales**
 | G1 X50 Y50       | Movimiento de dos ejes. Ir a la posicion (50,50,0)  |
 | G1 X100 Y100 Z30 | Ir al punto (100, 100, 30). Todos los ejes se mueven a la vez. Se paran también a la vez (Movimiento coordinado) |
 
-Este es un ejemplo real de un **fichero con GCODEs**. Es el usado en el tutorial de la Prusa como Ejemplo. El cabezal realiza una trayectora en cuadrado:
+Este es un ejemplo real de un **fichero con GCODEs**. Es el usado en el tutorial de la Prusa como Ejemplo. El cabezal realiza **una trayectora en cuadrado**:
 
 ```
   G91
