@@ -1311,11 +1311,10 @@ Screen no es un programa específico para terminales serie, sino para abrir term
 (DEBUG)  
 🚧 TODO 🚧
 
-* screen
-* Pyserial-Miniterm
+* GTKTerm: https://github.com/wvdakker/gtkterm
 * picocom: https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu
 * SerialTerm: https://github.com/AdamKeher/SerialTerm
-* GTKTerm: https://github.com/wvdakker/gtkterm
+* Pyserial-Miniterm
 * Arudino terminal
 * Icestudio Terminal
 * Webserial
