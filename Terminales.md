@@ -1185,10 +1185,14 @@ Un ejemplo son las **impresoras 3D**. Típicamente se conectar por el cable USB 
 
 #### Códigos G (G-CODE)
 
+Las máquinas de control numérico se manejan mediante unos **comandos ASCII** conocimos como [G-CODES](https://es.wikipedia.org/wiki/G-code).  Estos comandos los podemos enviar directamente desde un **terminal serie**. Esto permite depurar las máquinas y probarlas fácilmente, sin necesidad de utilizar ningún software especializado. Basta con conocer la sintáxis de estos códigos y enviarlos por el **puerto serie** 
+
+Los G-Codes comienzan por una letra mayúscula, que puede ser **G** para comandos relacionados con el movimiento y **M** para cualquier otro tipo de comandos (como encender/apagar elementos de la máquina)
+
+Si bien los GCODEs están **estandarizados**, cada máquina añade los suyos propios. Para el caso de las **Impresoras 3D Libres**, los GCODEs están publicados en la wiki de reprap: [GCODES de las impresoras 3D del proyecto RepRap](https://reprap.org/wiki/G-code)  
+
 (DEBUG)  
 🚧 TODO 🚧
-* https://reprap.org/wiki/G-code
-* https://en.wikipedia.org/wiki/G-code
 * http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Los_comandos_G-code
 
 
