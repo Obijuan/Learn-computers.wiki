@@ -1393,6 +1393,7 @@ Terminal serie que viene integrado en el paquete python **pyserial**
 (DEBUG)  
 🚧 TODO 🚧
  
+* Terminales están integrados en el kernel del sistema operativo
 * Terminales: Apartado 4.7. Página: 261 (Libro Gorka-Enrique)  
 * https://honecomp.github.io/librossoo.html
 * Libro S.o: https://raw.githubusercontent.com/honecomp/honecomp.github.io/main/books/librossoo.pdf
