@@ -1338,10 +1338,22 @@ Terminal **minimalista**, para Linux
 
 ### Tuicom
 
+Terminal de comunicaciones escrito en Rust (y por tanto es multiplataforma). El transmisor y el receptor están separados en dos ventanas de texto independientes. Tiene también un modo hexadecimal  
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-31-soft-tuicom.svg)  
+
+* [Página en github](https://github.com/gui2maraes/tuicom)  
+* **Plataforma**: Linux, Mac, Windows
+* **Última versión**: 0.1.0
+* **Notas**:
+  * Instalación en Ubuntu 24.04: Clonar repositorio y ejecutar `cargo install --path .`
+  * Ejemplo de ejecución en Linux: `tuicom --baud 115200 /dev/ttyUSB1` 
+  * Se sale con ESC
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* https://github.com/gui2maraes/tuicom  
 
 ### Arduino Terminal
 
