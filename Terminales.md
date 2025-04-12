@@ -1354,7 +1354,15 @@ Terminal de comunicaciones escrito en Rust (y por tanto es multiplataforma). El 
 
 ### Arduino Terminal
 
+El entorno de Arduino incluye un terminal serie que se puede usar de manera genérica, con cualquier placa
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-32-soft-arduino.svg)  
+
+* [Página](https://www.arduino.cc/en/software/)  
+* **Plataforma**: Linux, Mac, Windows
+* **Última versión**: 2.3.6
+* **Notas**:
+  * Ejemplo de ejecución en Ubuntu Linux 24.04: `./arduino-ide_2.3.6_Linux_64bit.AppImage --no-sandbox` 
 
 (DEBUG)  
 🚧 TODO 🚧
