@@ -1388,6 +1388,7 @@ Terminal serie que viene integrado en el paquete python **pyserial**
 * **Notas**:
   * Hay que instalar el paquete **pyserial**: `pip install pyserial`
   * Ejemplo de ejecución en Ubuntu Linux 24.04: `python -m serial.tools.miniterm /dev/ttyUSB1 115200` 
+  * Se sale con Ctrl-]
 
 (DEBUG)  
 🚧 TODO 🚧
