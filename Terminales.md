@@ -80,6 +80,7 @@
     * [Picocom](#picocom)  
     * [Tuicom](#tuicom)  
     * [Arduino terminal](#arduino-terminal)  
+    * [Icestudio terminal](#icestudio-terminal)  
   
 
 🚧 TODO 🚧
