@@ -1378,10 +1378,19 @@ Terminal de comunicaciones integrado en **Icestudio**, el entorno de diseño de 
 
 ### Pyserial: Miniterm
 
+Terminal serie que viene integrado en el paquete python **pyserial**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-34-soft-miniterm.svg)  
+
+* [Página en Github](https://github.com/pyserial/pyserial/blob/master/serial/tools/miniterm.py)  
+* **Plataforma**: Linux, Mac, Windows
+* **Última versión**: Pyserial 3.5
+* **Notas**:
+  * Hay que instalar el paquete **pyserial**: `pip install pyserial`
+  * Ejemplo de ejecución en Ubuntu Linux 24.04: `python -m serial.tools.miniterm /dev/ttyUSB1 115200` 
+
 (DEBUG)  
 🚧 TODO 🚧
-
-* python -m serial.tools.miniterm -
 
 ### Otros
 * Webserial
