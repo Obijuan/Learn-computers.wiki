@@ -1393,18 +1393,6 @@ Terminal serie que viene integrado en el paquete python **pyserial**
 (DEBUG)  
 🚧 TODO 🚧
 
-### Otros
-* Webserial
-
-
-
-
-## OTROS
-
-
-(DEBUG)  
-🚧 TODO 🚧
-
 * Terminales emulados (Software)
   * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
