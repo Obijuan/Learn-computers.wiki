@@ -1364,11 +1364,18 @@ El entorno de Arduino incluye un terminal serie que se puede usar de manera gen�
 * **Notas**:
   * Ejemplo de ejecución en Ubuntu Linux 24.04: `./arduino-ide_2.3.6_Linux_64bit.AppImage --no-sandbox` 
 
+### Icestudio Terminal
+
+Terminal de comunicaciones integrado en **Icestudio**, el entorno de diseño de circuitos para **FPGAs Libres**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-33-soft-icestudio.svg)  
+
+* [Página en github](https://github.com/FPGAwars/icestudio)  
+* **Plataforma**: Linux, Mac, Windows
+* **Última versión**: 0.12
+
 (DEBUG)  
 🚧 TODO 🚧
-
-### Icestudio Terminal
-* Icestudio Terminal
 
 ### Otros
 * Pyserial-Miniterm
