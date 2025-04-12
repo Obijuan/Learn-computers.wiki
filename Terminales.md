@@ -1392,7 +1392,10 @@ Terminal serie que viene integrado en el paquete python **pyserial**
 
 (DEBUG)  
 🚧 TODO 🚧
-
+ 
+* Terminales: Apartado 4.7. Página: 261 (Libro Gorka-Enrique)  
+* https://honecomp.github.io/librossoo.html
+* Libro S.o: https://raw.githubusercontent.com/honecomp/honecomp.github.io/main/books/librossoo.pdf
 * Software de terminal que se comunica con los procesos que corren en el sistema operativo. Todo se hace en software
 * Terminales emulados (Software)
   * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
