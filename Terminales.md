@@ -78,6 +78,7 @@
     * [GNU Screen](#gnu-screen)  
     * [GTKTerm](#gtkterm)  
     * [Picocom](#picocom)  
+    * [Tuicom](#tuicom)  
   
 
 🚧 TODO 🚧
