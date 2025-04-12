@@ -81,6 +81,7 @@
     * [Tuicom](#tuicom)  
     * [Arduino terminal](#arduino-terminal)  
     * [Icestudio terminal](#icestudio-terminal)  
+    * [Pyserial: Miniterm](#pyserial-miniterm)  
   
 
 🚧 TODO 🚧
