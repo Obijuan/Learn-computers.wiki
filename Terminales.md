@@ -79,6 +79,7 @@
     * [GTKTerm](#gtkterm)  
     * [Picocom](#picocom)  
     * [Tuicom](#tuicom)  
+    * [Arduino terminal](#arduino-terminal)  
   
 
 🚧 TODO 🚧
