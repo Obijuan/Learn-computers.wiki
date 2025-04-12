@@ -1375,11 +1375,14 @@ Terminal de comunicaciones integrado en **Icestudio**, el entorno de diseño de 
 * **Plataforma**: Linux, Mac, Windows
 * **Última versión**: 0.12
 
+### Pyserial: Miniterm
+
 (DEBUG)  
 🚧 TODO 🚧
 
+* python -m serial.tools.miniterm -
+
 ### Otros
-* Pyserial-Miniterm
 * Webserial
 
 
