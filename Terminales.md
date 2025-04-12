@@ -1351,12 +1351,12 @@ Terminal de comunicaciones escrito en Rust (y por tanto es multiplataforma). El 
   * Ejemplo de ejecución en Linux: `tuicom --baud 115200 /dev/ttyUSB1` 
   * Se sale con ESC
 
+### Arduino Terminal
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-32-soft-arduino.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
-
-
-### Arduino Terminal
 
 ### Icestudio Terminal
 * Icestudio Terminal
