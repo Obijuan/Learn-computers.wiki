@@ -1390,6 +1390,8 @@ Terminal serie que viene integrado en el paquete python **pyserial**
   * Ejemplo de ejecución en Ubuntu Linux 24.04: `python -m serial.tools.miniterm /dev/ttyUSB1 115200` 
   * Se sale con Ctrl-]
 
+# Terminales emulados
+
 (DEBUG)  
 🚧 TODO 🚧
 
