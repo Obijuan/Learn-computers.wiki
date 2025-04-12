@@ -82,9 +82,7 @@
     * [Arduino terminal](#arduino-terminal)  
     * [Icestudio terminal](#icestudio-terminal)  
     * [Pyserial: Miniterm](#pyserial-miniterm)  
-  
-
-🚧 TODO 🚧
+* [Terminales emulados](#terminales-emulados)  
 
 # Introducción
 
