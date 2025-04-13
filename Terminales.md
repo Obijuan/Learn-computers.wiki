@@ -1410,10 +1410,11 @@ En los siguientes apartamos seguimos nuestro viaje histórico examinando la evol
 (DEBUG)  
 🚧 TODO 🚧
 
-* MS-DOS: 
-  * Primer sistema operativo para PCs
-  * Dibujo: Linea de comandos en monitor retro CRT
-  * Un unico terminal (monotarea)
+* https://es.wikipedia.org/wiki/MS-DOS
+
+* Primer sistema operativo para PCs
+* Dibujo: Linea de comandos en monitor retro CRT
+* Un unico terminal (monotarea)
 * Linux/Unix
   * Terminales virtuales
   * Referencia al libro de Quique/Gorka
