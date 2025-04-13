@@ -1397,6 +1397,17 @@ El **teclado** y la **pantalla** pasan a llamarse **la consola**. Tenemos la con
 Ya no hay puerto serie ni comunicación remota, sino que la **shell** está conectada directametne a la **consola**. Esta pantalla donde nos comunicamos con el sistema operativo es **la nueva terminal**, que solemos llamar **la línea de comandos**. Se trata de **un terminal emulado**, en el que la comunicación entre el usuario y el programa se hacen por software: lo que teclea el usuario se envía a la shell, y los mensajes de salida de la shell se muestran en la pantalla
 
 (Dibujo)  
+* Diagrama de bloques
+* Al ejecutar un programa la terminal la hereda este programa
+* MS-DOS: 
+  * Primer sistema operativo para PCs
+  * Dibujo: Linea de comandos en monitor retro CRT
+  * Un unico terminal (monotarea)
+* Linux/Unix
+  * Terminales virtuales
+  * Referencia al libro de Quique/Gorka
+* Terminales gráficos
+  * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -1411,7 +1422,11 @@ Ya no hay puerto serie ni comunicación remota, sino que la **shell** está cone
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
   * PC/Linux. Grafico: Xterm... acceso a shell..
   * PC/Linux: Software para emulacion terminales...
-  * Apartado especial sobre Linux y los terminales? Termcap, putty, stty, terminfo. Variable TERM
+* Linux y terminales
+  * Apartado especial sobre Linux y los terminales? Termcap, stty, terminfo. Variable TERM
+
+* Conclusiones
+  * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
 
 # Créditos
 
