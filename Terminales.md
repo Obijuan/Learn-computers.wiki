@@ -1400,8 +1400,15 @@ Ya no hay puerto serie ni comunicación remota, sino que la **shell** está cone
 
 Desde la shell se **ejecutan programas**. Al hacerlo la shell **pasa el control al programa** y la **consola** se conecta ahora a este nuevo programa, para que el usuario puedo **interaccionar** con él. Al salir del programa la shell **retoma el control** de la consola
 
-(Dibujo)  
-* Seguimos nuestro viaje histórico para ver cómo evolucionan estos terminales en los sistemas operativos de los ordenadores personales
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-02-programa.svg)  
+
+En los siguientes apartamos seguimos nuestro viaje histórico examinando la evolución de los **terminales emulados** en los ordenadores personales
+
+## Ordenadores personales con MS-DOS
+
+(DEBUG)  
+🚧 TODO 🚧
+
 * MS-DOS: 
   * Primer sistema operativo para PCs
   * Dibujo: Linea de comandos en monitor retro CRT
