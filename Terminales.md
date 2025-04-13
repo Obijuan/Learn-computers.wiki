@@ -1429,7 +1429,6 @@ En los siguientes apartamos seguimos nuestro viaje histórico examinando la evol
 * Libro S.o: https://raw.githubusercontent.com/honecomp/honecomp.github.io/main/books/librossoo.pdf
 * Software de terminal que se comunica con los procesos que corren en el sistema operativo. Todo se hace en software
 * Terminales emulados (Software)
-  * Emulador de terminal: https://es.wikipedia.org/wiki/Emulador_de_terminal  
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
   * PC/Linux. Grafico: Xterm... acceso a shell..
   * PC/Linux: Software para emulacion terminales...
