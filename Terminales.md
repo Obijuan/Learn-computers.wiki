@@ -83,6 +83,7 @@
     * [Icestudio terminal](#icestudio-terminal)  
     * [Pyserial: Miniterm](#pyserial-miniterm)  
 * [Terminales emulados](#terminales-emulados)  
+  * [Ordenadores personales con MS-DOS](#ordenadores-personales-con-ms-dos)  
 
 # Introducción
 
