@@ -1407,13 +1407,14 @@ En los siguientes apartamos seguimos nuestro viaje histórico examinando la evol
 
 ## Ordenadores personales con MS-DOS
 
-El [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS) era el sistema operativo con el que venían los primeros PCs. Se trataba de un sistema operativo mono-usuario. Es decir, que sólo atiende a un único usuario, que es el que tiene el control de la consola
+El [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS) era el sistema operativo con el que venían los primeros PCs. Se trataba de un sistema operativo mono-usuario. Es decir, que sólo atiende a **un único usuario**, que es el que tiene el control de la consola
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-03-ms-dos.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Dibujo: Linea de comandos en monitor retro CRT
-* Un unico terminal (monotarea)
+* Emulador ms-dos!!
 * Linux/Unix
   * Terminales virtuales
   * Referencia al libro de Quique/Gorka
