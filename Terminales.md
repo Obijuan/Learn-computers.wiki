@@ -1396,9 +1396,11 @@ El **teclado** y la **pantalla** pasan a llamarse **la consola**. Tenemos la con
 
 Ya no hay puerto serie ni comunicación remota, sino que la **shell** está conectada directametne a la **consola**. Esta pantalla donde nos comunicamos con el sistema operativo es **la nueva terminal**, que solemos llamar **la línea de comandos**. Se trata de [un terminal emulado](https://es.wikipedia.org/wiki/Emulador_de_terminal), en el que la comunicación entre el usuario y el programa se hacen por software: lo que teclea el usuario se envía a la shell, y los mensajes de salida de la shell se muestran en la pantalla
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-01-diagrama.svg)  
+
+Desde la shell se **ejecutan programas**. Al hacerlo la shell **pasa el control al programa** y la **consola** se conecta ahora a este nuevo programa, para que el usuario puedo **interaccionar** con él. Al salir del programa la shell **retoma el control** de la consola
+
 (Dibujo)  
-* Diagrama de bloques
-* Al ejecutar un programa la terminal la hereda este programa
 * Seguimos nuestro viaje histórico para ver cómo evolucionan estos terminales en los sistemas operativos de los ordenadores personales
 * MS-DOS: 
   * Primer sistema operativo para PCs
