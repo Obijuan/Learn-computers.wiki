@@ -1409,11 +1409,14 @@ En los siguientes apartamos seguimos nuestro viaje histórico examinando la evol
 
 El [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS) era el sistema operativo con el que venían los primeros PCs. Se trataba de un sistema operativo mono-usuario. Es decir, que sólo atiende a **un único usuario**, que es el que tiene el control de la consola
 
+Al encenderlo entraba directamente en la **línea de comandos** del MS-DOS, donde el usuario escribe comandos y ejecuta programas
+
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-03-ms-dos.svg)  
 
 (DEBUG)  
 🚧 TODO 🚧
 
+* Algunos comandos de MS-DOS
 * Emulador ms-dos!!
 * Linux/Unix
   * Terminales virtuales
