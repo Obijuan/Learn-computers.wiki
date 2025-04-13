@@ -1399,6 +1399,7 @@ Ya no hay puerto serie ni comunicación remota, sino que la **shell** está cone
 (Dibujo)  
 * Diagrama de bloques
 * Al ejecutar un programa la terminal la hereda este programa
+* Seguimos nuestro viaje histórico para ver cómo evolucionan estos terminales en los sistemas operativos de los ordenadores personales
 * MS-DOS: 
   * Primer sistema operativo para PCs
   * Dibujo: Linea de comandos en monitor retro CRT
