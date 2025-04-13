@@ -1396,6 +1396,8 @@ El **teclado** y la **pantalla** pasan a llamarse **la consola**. Tenemos la con
 
 Ya no hay puerto serie ni comunicación remota, sino que la **shell** está conectada directametne a la **consola**. Esta pantalla donde nos comunicamos con el sistema operativo es **la nueva terminal**, que solemos llamar **la línea de comandos**. Se trata de **un terminal emulado**, en el que la comunicación entre el usuario y el programa se hacen por software: lo que teclea el usuario se envía a la shell, y los mensajes de salida de la shell se muestran en la pantalla
 
+(Dibujo)  
+
 (DEBUG)  
 🚧 TODO 🚧
  
