@@ -1500,6 +1500,10 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-12-Linux-terminal-grafico.png)  
 
+### Parámetros del terminal en Linux
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
