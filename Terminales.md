@@ -1505,7 +1505,13 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibe todos los mensajes de la shell y los muestra en la ventana gráfica
 
-Cada terminal tiene sus propias propiedades, que denominamos **capacidades**. Así por ejemplo, el terminal VT52
+Cada **terminal** tiene sus propias propiedades, que denominamos **capacidades**, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores...  
+
+Para conocer el nombre del terminal que se está emulando miramos la variable de entorno **TERM**, con el comando `echo $TERM`. En Ubuntu el nombre del terminal es **xterm-256color**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-13-TERM.png)  
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
