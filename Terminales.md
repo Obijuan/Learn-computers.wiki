@@ -87,6 +87,7 @@
   * [Ordenadores personales con LINUX](#ordenadores-personales-con-linux)  
     * [Terminal tty1](#terminal-tty1)  
     * [Terminales vituales](#terminales-virtuales)  
+    * [Terminales gráficos](#terminales-gr%C3%A1ficos)  
 
 # Introducción
 
