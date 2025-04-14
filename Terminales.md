@@ -1600,15 +1600,26 @@ $ tput colors
   * el1: Borrar hasta el inicio de la línea (ESC[1K)
   * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
   * home: Llevar el cursor a home (ESC[H)
+  * hpa: Llevar el cursor a la columna indicada (ESC[<col>G)  
+  * ht: Tabulador horizontal (^I)
+  * hts: Set tab (ESC H)  
+  * ich: Insertar <x> caracteres (ESC[<x>@)
+  * il: Insertar <x> lineas (ESC[<x>L)
+  * il1: Insertar 1 línea (ESC[L)
+  * ind: Scroll del texto arriba ('\n')
+  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)
+  * initc: Modificar un color. Asigna a un índice de color (parámetro 1) un valor RBG (parámetros 2, 3 y 4) (ESC]4;<p1>;rgb:<p2>/<p3>/<p4>ESC\) 
+  * invis: Activar modo black: Caracteres invisibles (ESC[8m)   
+  * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
+  * kDC: Tecla Delete presionada (ESC[3;2~)
+  * kEND: Tecla END pulsada (ESC[1;2F)  
+  * kHOM: Tecla HOME pulsada (ESC[1;2H) 
+  * kIC: Tecla INSERT pulsada (ESC[2;2~)
+  * kLFT: Tecla flecha izquierda pulsada (ESC[1;2D)  
 
 
 (DEBUG)  
-🚧 TODO 🚧
-	hpa=\E[%i%p1%dG, ht=^I, hts=\EH, ich=\E[%p1%d@,
-	il=\E[%p1%dL, il1=\E[L, ind=\n, indn=\E[%p1%dS,
-	initc=\E]4;%p1%d;rgb:%p2%{255}%*%{1000}%/%2.2X/%p3%{255}%*%{1000}%/%2.2X/%p4%{255}%*%{1000}%/%2.2X\E\\,
-	invis=\E[8m, is2=\E[!p\E[?3;4l\E[4l\E>, kDC=\E[3;2~,
-	kEND=\E[1;2F, kHOM=\E[1;2H, kIC=\E[2;2~, kLFT=\E[1;2D,
+🚧 TODO 🚧 
 	kNXT=\E[6;2~, kPRV=\E[5;2~, kRIT=\E[1;2C, ka1=\EOw,
 	ka3=\EOy, kb2=\EOu, kbeg=\EOE, kbs=^?, kc1=\EOq, kc3=\EOs,
 	kcbt=\E[Z, kcub1=\EOD, kcud1=\EOB, kcuf1=\EOC, kcuu1=\EOA,
