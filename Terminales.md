@@ -1503,11 +1503,21 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 ### Parámetros del terminal en Linux
 
-Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibo todos los mensajes de la shell y los muestra en la ventana gráfica
+Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibe todos los mensajes de la shell y los muestra en la ventana gráfica
+
+Cada terminal tiene sus propias propiedades, que denominamos **capacidades**. Así por ejemplo, el terminal VT52
 
 (DEBUG)  
 🚧 TODO 🚧
 
+* Nombres de terminales según terminfo:
+  * ansi
+  * cons25, cygwin
+  * dumb, Eterm, hurd, linux, mach,  mach-bold,  mach-color,  mach-gnu,  mach-gnu-color
+  * pcansi, rxvt  rxvt-basic  rxvt-m  rxvt-unicode  rxvt-unicode-256color
+  * screen  screen-256color  screen-256color-bce  screen-bce  screen-s  screen-w  screen.xterm-256color  sun
+  * tmux  tmux-256color vt100  vt102  vt220  vt52 wsvt25  wsvt25m
+  * xterm  xterm-256color  xterm-color  xterm-debian  xterm-mono  xterm-r5  xterm-r6  xterm-vt220  xterm-xfree86
 * infocmp
 * tput
 * Variable TERM
