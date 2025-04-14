@@ -1508,7 +1508,11 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 (DEBUG)  
 🚧 TODO 🚧
 
-* Apartado especial sobre Linux y los terminales? Termcap, stty, terminfo. Variable TERM
+* infocmp
+* tput
+* Variable TERM
+* terminfo
+* stty
 
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
