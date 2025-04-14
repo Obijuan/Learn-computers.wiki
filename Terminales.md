@@ -1503,7 +1503,7 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 ### Parámetros del terminal en Linux
 
-
+Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibo todos los mensajes de la shell y los muestra en la ventana gráfica
 
 (DEBUG)  
 🚧 TODO 🚧
