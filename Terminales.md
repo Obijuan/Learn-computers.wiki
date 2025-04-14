@@ -1490,19 +1490,14 @@ En esta foto vemos el sistema que tengo actualmente en mi portátil, un **Linux 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-10-Linux-login-grafico.svg)  
 
+Una vez que nos hemos logeado, tenemos un escritorio gráfico sobre el que trabajar. Aunque el sistema es gráfico, podemos abrir un **terminal gráfico** para escribir comandos para el sistema operativo. Existen diferentes programas en Linux: Xterm, Gnome-terminal...
+
+(Pantalla con dos terminales gráficos)  
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Terminales gráficos
-  * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
-(DEBUG)  
-🚧 TODO 🚧
- 
-* PC/Linux. Grafico: Xterm... acceso a shell..
-* PC/Linux: Software para emulacion terminales...
-* Linux y terminales
-  * Apartado especial sobre Linux y los terminales? Termcap, stty, terminfo. Variable TERM
+* Apartado especial sobre Linux y los terminales? Termcap, stty, terminfo. Variable TERM
 
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
