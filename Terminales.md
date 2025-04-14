@@ -1611,44 +1611,32 @@ $ tput colors
   * initc: Modificar un color. Asigna a un índice de color (parámetro 1) un valor RBG (parámetros 2, 3 y 4) (ESC]4;<p1>;rgb:<p2>/<p3>/<p4>ESC\) 
   * invis: Activar modo black: Caracteres invisibles (ESC[8m)   
   * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
-  * kDC: Tecla Delete presionada (ESC[3;2~)
-  * kEND: Tecla END pulsada (ESC[1;2F)  
-  * kHOM: Tecla HOME pulsada (ESC[1;2H) 
-  * kIC: Tecla INSERT pulsada (ESC[2;2~)
-  * kLFT: Tecla flecha izquierda pulsada (ESC[1;2D)  
-
+  * kbs: Tecla de DELETE (backspace) (^?)
+  * kcub1: Tecla flecha izquierda (ESC 0D)
+  * kcud1: Tecla flecha abajo (ESC 0B)
+  * kcuf1: Tecla fecha derecha (ESC 0C)
+  * kcuu1: Tecla fecha arriba (ESC 0A)
+  * kdch1: Tecla de Borrar un caracter (ESC[3<~)
+  * kent: Tecla Enter (ESC 0M)
+  * nel: New line (ESC E)
+  * oc: Inicializar los pares de colores (ESC]104\7)
+  * op: Inicialiar el par por defecto (ESC[39;49m)  
+  * sc: Almacenar la posicion actual del cursor (ESC 7)
+  * rc: Restore Cursor. Llevar el cursor a la posición anteriormente salvada (ESC 8)
+  * rep: Repetir el caracter <car> <n> veces (<car>ESC[<n>b)  
+  * rev: Activar el modo reverso (ESC[7m] 
+  * ri: Scroll hacia atrás una línea (ESC M)  
+  * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
+  * ritm: Terminar el modo italica (ESC[23m])
+  * rmacs: Salir del modo de caracteres alternativo (ESC(B)
+  * rmam: Activar márgenes automáticos (ESC[?7l)
+  * rmul: Desactivar el modo subrayado (ESC[24m)
+  * rs1: Cadena de reinicio (ESC c ESC]104\7)
+  * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
+  
 
 (DEBUG)  
 🚧 TODO 🚧 
-	kNXT=\E[6;2~, kPRV=\E[5;2~, kRIT=\E[1;2C, ka1=\EOw,
-	ka3=\EOy, kb2=\EOu, kbeg=\EOE, kbs=^?, kc1=\EOq, kc3=\EOs,
-	kcbt=\E[Z, kcub1=\EOD, kcud1=\EOB, kcuf1=\EOC, kcuu1=\EOA,
-	kdch1=\E[3~, kend=\EOF, kent=\EOM, kf1=\EOP, kf10=\E[21~,
-	kf11=\E[23~, kf12=\E[24~, kf13=\E[1;2P, kf14=\E[1;2Q,
-	kf15=\E[1;2R, kf16=\E[1;2S, kf17=\E[15;2~, kf18=\E[17;2~,
-	kf19=\E[18;2~, kf2=\EOQ, kf20=\E[19;2~, kf21=\E[20;2~,
-	kf22=\E[21;2~, kf23=\E[23;2~, kf24=\E[24;2~,
-	kf25=\E[1;5P, kf26=\E[1;5Q, kf27=\E[1;5R, kf28=\E[1;5S,
-	kf29=\E[15;5~, kf3=\EOR, kf30=\E[17;5~, kf31=\E[18;5~,
-	kf32=\E[19;5~, kf33=\E[20;5~, kf34=\E[21;5~,
-	kf35=\E[23;5~, kf36=\E[24;5~, kf37=\E[1;6P, kf38=\E[1;6Q,
-	kf39=\E[1;6R, kf4=\EOS, kf40=\E[1;6S, kf41=\E[15;6~,
-	kf42=\E[17;6~, kf43=\E[18;6~, kf44=\E[19;6~,
-	kf45=\E[20;6~, kf46=\E[21;6~, kf47=\E[23;6~,
-	kf48=\E[24;6~, kf49=\E[1;3P, kf5=\E[15~, kf50=\E[1;3Q,
-	kf51=\E[1;3R, kf52=\E[1;3S, kf53=\E[15;3~, kf54=\E[17;3~,
-	kf55=\E[18;3~, kf56=\E[19;3~, kf57=\E[20;3~,
-	kf58=\E[21;3~, kf59=\E[23;3~, kf6=\E[17~, kf60=\E[24;3~,
-	kf61=\E[1;4P, kf62=\E[1;4Q, kf63=\E[1;4R, kf7=\E[18~,
-	kf8=\E[19~, kf9=\E[20~, khome=\EOH, kich1=\E[2~,
-	kind=\E[1;2B, kmous=\E[<, knp=\E[6~, kpp=\E[5~,
-	kri=\E[1;2A, mc0=\E[i, mc4=\E[4i, mc5=\E[5i, meml=\El,
-	memu=\Em, mgc=\E[?69l, nel=\EE, oc=\E]104\007,
-	op=\E[39;49m, rc=\E8, rep=%p1%c\E[%p2%{1}%-%db,
-	rev=\E[7m, ri=\EM, rin=\E[%p1%dT, ritm=\E[23m, rmacs=\E(B,
-	rmam=\E[?7l, rmcup=\E[?1049l\E[23;0;0t, rmir=\E[4l,
-	rmkx=\E[?1l\E>, rmm=\E[?1034l, rmso=\E[27m, rmul=\E[24m,
-	rs1=\Ec\E]104\007, rs2=\E[!p\E[?3;4l\E[4l\E>, sc=\E7,
 	setab=\E[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m,
 	setaf=\E[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m,
 	sgr=%?%p9%t\E(0%e\E(B%;\E[0%?%p6%t;1%;%?%p5%t;2%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p7%t;8%;m,
