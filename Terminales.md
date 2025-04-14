@@ -1492,7 +1492,13 @@ En esta foto vemos el sistema que tengo actualmente en mi portátil, un **Linux 
 
 Una vez que nos hemos logeado, tenemos un escritorio gráfico sobre el que trabajar. Aunque el sistema es gráfico, podemos abrir un **terminal gráfico** para escribir comandos para el sistema operativo. Existen diferentes programas en Linux: Xterm, Gnome-terminal...
 
-(Pantalla con dos terminales gráficos)  
+En esta imagen se muestra un escritorio de **Ubuntu 24.04** en el que se han abierto **dos terminales gráficos**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-11-Linux-dos-terminales.png)  
+
+Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y por tanto todo lo que escribamos en el teclado se enviará a este terminal. Estos son los **terminales modernos**. En esta imagen se muestra un terminal en el que se ha ejecutado el comando `ls` que muestra todos los ficheros del directorio actual
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-12-Linux-terminal-grafico.png)  
 
 (DEBUG)  
 🚧 TODO 🚧
