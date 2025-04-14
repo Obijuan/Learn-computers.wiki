@@ -86,6 +86,7 @@
   * [Ordenadores personales con MS-DOS](#ordenadores-personales-con-ms-dos)  
   * [Ordenadores personales con LINUX](#ordenadores-personales-con-linux)  
     * [Terminal tty1](#terminal-tty1)  
+    * [Terminales vituales](#terminales-virtuales)  
 
 # Introducción
 
