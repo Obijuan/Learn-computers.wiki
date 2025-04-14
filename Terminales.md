@@ -1479,25 +1479,20 @@ El usuario lo primero que hace es escribir el **nombre** y el **password** en es
 
 Linux es también un sistema **Multitarea**, en las que se ejecutan procesos de forma concurrente. Esto permite que un mismo usuario tenga varias **sesiones** abiertas. Cada sesión usa un terminal diferente: tty2, tty3... Inicialmente se arranca en el terminal tty1. Si se pulsan las teclas Ctrl-Alt+2 se accede a un terminal nuevo: el tty2. Ahora la pantalla y el teclado están conectados a este terminal, y el usuario puede abrir una sesión nueva
 
-El usuario puede en cualquier momento pasar un terminal virtual a otro. Es como si tuviese dos terminales funcionando en paralelo, con dos teclas y dos pantallas, y el usuario se mueve de uno a otro
+El usuario puede en cualquier momento **pasar un terminal virtual a otro**. Es como si tuviese dos terminales funcionando en paralelo, con dos teclas y dos pantallas, y el usuario se mueve de uno a otro
 
+### Terminales gráficos
 
 (DEBUG)  
 🚧 TODO 🚧
 
-* Linux/Unix
-  * Terminales virtuales
 * Terminales gráficos
   * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
 (DEBUG)  
 🚧 TODO 🚧
  
-* Terminales están integrados en el kernel del sistema operativo
-* Software de terminal que se comunica con los procesos que corren en el sistema operativo. Todo se hace en software
-* Terminales emulados (Software)
-  * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
-  * PC/Linux. Grafico: Xterm... acceso a shell..
-  * PC/Linux: Software para emulacion terminales...
+* PC/Linux. Grafico: Xterm... acceso a shell..
+* PC/Linux: Software para emulacion terminales...
 * Linux y terminales
   * Apartado especial sobre Linux y los terminales? Termcap, stty, terminfo. Variable TERM
 
