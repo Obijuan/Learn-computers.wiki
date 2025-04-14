@@ -1642,15 +1642,14 @@ $ tput colors
   * sgr: Definir los atributos del vídeo, con los parámetros de <p1> al <p9>
   * sgr0: Apagar todos los atributos (ESC(B ESC[m)
   
+Para conocer todas las capacidades de nuestro terminal, usamos el comando `infocmp`, aunque la notación que utilizan para la codificación es complicada y enrevesada
 
+(Pantallazo?)
 
+Ejemplos de tput...
 
 (DEBUG)  
 🚧 TODO 🚧 
-	tbc=\E[3g,
-	u6=\E[%i%d;%dR, u7=\E[6n, u8=\E[?%[;0123456789]c,
-	u9=\E[c, vpa=\E[%i%p1%dd,
-  
 * infocmp
 * tput
 * stty
