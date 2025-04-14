@@ -1511,7 +1511,38 @@ Para conocer el nombre del terminal que se está emulando miramos la variable de
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-13-TERM.png)  
 
+Sin embargo, si ejecutamos ese mismo comando en el terminal de texto **tty3** (Accesible con las teclas Ctrl-Alt+3), lo que obtenemos es que el terminal es de tipo **linux**
 
+```bash
+Ubuntu 24.04.2 LTS JANEL tty3
+
+JANEL login: obijuan
+Password:
+Welcome to Ubuntu 24.04.2 LTS (GNU/Linux 6.11.0-21-generic x86_64)
+
+ * Documentation: https://help.ubuntu.com
+ * Management:    https://landscape.canonical.com
+ * Support:       https://ubuntu.com/pro
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied inmediately.
+
+20 additional security updates can be applied with ESM Apps.
+Learn more about enabling ESM Apps service at https://ubuntu.com/esm
+
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+obijuan@JANEL:~$ echo $TERM
+linux
+obijuan@JANEL:~$
+```
 
 (DEBUG)  
 🚧 TODO 🚧
