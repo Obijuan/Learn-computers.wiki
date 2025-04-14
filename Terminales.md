@@ -1472,7 +1472,6 @@ Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima inform
   * Terminales virtuales
 * Terminales gráficos
   * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
-* Manual Basic IBM PC: http://www.retroarchive.org/dos/docs/basic_ref_1.pdfd
 (DEBUG)  
 🚧 TODO 🚧
  
@@ -1529,6 +1528,7 @@ Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima inform
 * Software Telix (wikipedia): https://en.wikipedia.org/wiki/Telix
 * [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
 * [Skycube 1.0: Cable de descarga FTDI](http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI)  
+* [Manual Basic IBM PC (PDF)](http://www.retroarchive.org/dos/docs/basic_ref_1.pdf)
 
 <!-- Referencias -->
 [1]: https://commons.wikimedia.org/w/index.php?curid=493141   "Foto del terminal Televideo 925. Dominio público"  
