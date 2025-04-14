@@ -88,6 +88,7 @@
     * [Terminal tty1](#terminal-tty1)  
     * [Terminales vituales](#terminales-virtuales)  
     * [Terminales gráficos](#terminales-gr%C3%A1ficos)  
+    * [Parámetros del terminal en Linux](#par%C3%A1metros-del-terminal-en-linux)  
 
 # Introducción
 
