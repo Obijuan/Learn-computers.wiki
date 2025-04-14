@@ -1633,14 +1633,16 @@ $ tput colors
   * rmul: Desactivar el modo subrayado (ESC[24m)
   * rs1: Cadena de reinicio (ESC c ESC]104\7)
   * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
+  * setab: Establecer el color del fondo <bg> (ESC[4<bg>m)  
+  * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
+  * sgr: Definir los atributos del vídeo, con los parámetros de <p1> al <p9>
+  * sgr0: Apagar todos los atributos (ESC(B ESC[m)
+
   
 
 (DEBUG)  
 🚧 TODO 🚧 
-	setab=\E[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m,
-	setaf=\E[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m,
-	sgr=%?%p9%t\E(0%e\E(B%;\E[0%?%p6%t;1%;%?%p5%t;2%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p7%t;8%;m,
-	sgr0=\E(B\E[m, sitm=\E[3m, smacs=\E(0, smam=\E[?7h,
+	sitm=\E[3m, smacs=\E(0, smam=\E[?7h,
 	smcup=\E[?1049h\E[22;0;0t, smglp=\E[?69h\E[%i%p1%ds,
 	smglr=\E[?69h\E[%i%p1%d;%p2%ds,
 	smgrp=\E[?69h\E[%i;%p1%ds, smir=\E[4h, smkx=\E[?1h\E=,
