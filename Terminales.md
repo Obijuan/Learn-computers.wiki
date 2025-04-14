@@ -1629,8 +1629,11 @@ $ tput colors
   * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
   * sitm: Activar el modo itálica (ESC[3m)
   * ritm: Terminar el modo italica (ESC[23m])
+  * smacs: Activar el modo alternativo de caracteres (ESC(0 )
   * rmacs: Salir del modo de caracteres alternativo (ESC(B)
+  * smam: Activar modo márgenes automáticos (ESC[?7h)
   * rmam: Activar márgenes automáticos (ESC[?7l)
+  * smul: Activar el modo de subrayado (ESC[4m)
   * rmul: Desactivar el modo subrayado (ESC[24m)
   * rs1: Cadena de reinicio (ESC c ESC]104\7)
   * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
@@ -1638,16 +1641,13 @@ $ tput colors
   * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
   * sgr: Definir los atributos del vídeo, con los parámetros de <p1> al <p9>
   * sgr0: Apagar todos los atributos (ESC(B ESC[m)
- 
   
+
+
 
 (DEBUG)  
 🚧 TODO 🚧 
-	sitm=\E[3m, smacs=\E(0, smam=\E[?7h,
-	smcup=\E[?1049h\E[22;0;0t, smglp=\E[?69h\E[%i%p1%ds,
-	smglr=\E[?69h\E[%i%p1%d;%p2%ds,
-	smgrp=\E[?69h\E[%i;%p1%ds, smir=\E[4h, smkx=\E[?1h\E=,
-	smm=\E[?1034h, smso=\E[7m, smul=\E[4m, tbc=\E[3g,
+	tbc=\E[3g,
 	u6=\E[%i%d;%dR, u7=\E[6n, u8=\E[?%[;0123456789]c,
 	u9=\E[c, vpa=\E[%i%p1%dd,
   
