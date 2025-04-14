@@ -1413,17 +1413,56 @@ Al encenderlo entraba directamente en la **línea de comandos** del MS-DOS, dond
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-03-ms-dos.svg)  
 
+Estos son algunos de los comandos usados en MS-DOS
+
+| Comando | Descripción |
+|---------|-------------|
+| A:      | Cambiar a la unidad de disquetes A |
+| C:      | Cambiar a la unidad de Disco Duro  |
+| DIR     | Mostrar los archivos en el directorio actual |
+| MKDIR   | Crear un directorio |
+| CD      | Cambiar de directorio |
+| COPY    | Copiar un archivo |
+| DEL     | Borrar un archivo |
+
+Aunque se trata de sistemas antiguos, es posible utilizarlos utilizando emuladores. En este enlace puedes probar un **IBM PC XT**, con el sistema operativo MS-DOS, arrancando de un disquete (Unidad A:)
+
+* [Acceso al emulador del IBM PC XT (Modelo 5160)](https://www.pcjs.org/machines/pcx86/ibm/5160/cga/)  
+
+Al arrancar el emulador se inicia el ordenador, se carga el sistema operativo y aparece el **prompt** del sistema. Estamos en la línea de comandos. Este es nuestro terminal, que nos permite comunicarnos con el MS-DOS
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-04-IBM-PC-XT-ms-dos.svg)  
+
+Vamos a probar algunos comandos. Primero mostramos todos los archivos del disquete, usando el comando `DIR`
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-05-IBM-PC-XT-ms-dos-2.svg)  
+
+En total hay 23 archivos. Como ejemplo final, vamos a entrar en el entorno de **Basic**, donde ejecutaremos un programa hola mundo. Desde el terminal ejecutamos el comando `BASIC`
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-06-IBM-PC-XT-Basic.svg)  
+
+Escribimos directamente el programa en BASIC, que en nuestro caso sólo tiene una única línea, y luego escribimos el comando `RUN` para ejecutarlo
+
+```
+10 print "Hola Mundo! :-)"
+run
+```
+
+Esto es lo que obtenemos:
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-07-IBM-PC-XT-Basic-2.svg)  
+
+Para volver a la **línea de comandos** del sistema operativo escribimos el comando `SYSTEM`
+
 (DEBUG)  
 🚧 TODO 🚧
 
-* Algunos comandos de MS-DOS
-* Emulador ms-dos!!
 * Linux/Unix
   * Terminales virtuales
   * Referencia al libro de Quique/Gorka
 * Terminales gráficos
   * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
-
+* Manual Basic IBM PC: http://www.retroarchive.org/dos/docs/basic_ref_1.pdfd
 (DEBUG)  
 🚧 TODO 🚧
  
