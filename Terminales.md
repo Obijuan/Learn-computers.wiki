@@ -1463,7 +1463,19 @@ A partir de los años 90 se desarrolló el [sistema operativo GNU/Linux](https:/
 
 Lo creó [Linux Torwals](https://es.wikipedia.org/wiki/Linus_Torvalds) para poder ejecutarlo en su ordenador PC de casa. Y poco a poco se fue extendiendo entre usuarios de todas partes del mundo
 
-Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima información en el libro [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html) escrito por los profesores de la URJC Enrique Soriano y Gorka Guardiola. En el apartado 4.7 (Página 261) encontrarás muchísima información sobre lo **terminales**
+Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima información en el libro [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html) escrito por los profesores de la URJC Enrique Soriano y Gorka Guardiola. En el apartado 4.7 (Página 261) encontrarás muchísima información sobre los **terminales**
+
+### Terminal tty1
+
+Los sistemas Linux iniciales arrancaban en **modo texto**, similar al ms-dos. El usuario ve una pantalla negra con letras blancas donde salen los **mensajes de arranque** hasta que aparece el mensaje **Login:**. La pantalla y el teclado constituyen la consola que está asociada a este terminal. Recibe el nombre de **tty1**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-09-Linux-debian-tty1.svg)  
+
+El usuario lo primero que hace es escribir el nobre y el password en este terminal. Esto le da acceso a sus datos privados, y a la línea de comandos del sistema operativo (Shell). A diferencia del ms-dos, Linux permite que muchos usuarios puedan utilizar el ordenador, cada uno con sus propios ficheros y datos privados
+
+### Terminales virtuales
+
+Sin embargo, Linux es también un sistema **Multitarea**, en las que se ejecutan procesos de forma concurrente. Esto permite que un mismo usuario tenga varias **sesiones** abiertas, cada una desde un **terminal virtual** diferente. Con las teclas Ctrl-Alt-F1, F2, F3... el usuario puede cambiar entre los diferentes terminales virtuales, y tener abiertas varias sesiones
 
 (DEBUG)  
 🚧 TODO 🚧
