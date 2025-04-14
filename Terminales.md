@@ -1627,6 +1627,7 @@ $ tput colors
   * rev: Activar el modo reverso (ESC[7m] 
   * ri: Scroll hacia atrás una línea (ESC M)  
   * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
+  * sitm: Activar el modo itálica (ESC[3m)
   * ritm: Terminar el modo italica (ESC[23m])
   * rmacs: Salir del modo de caracteres alternativo (ESC(B)
   * rmam: Activar márgenes automáticos (ESC[?7l)
@@ -1637,7 +1638,7 @@ $ tput colors
   * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
   * sgr: Definir los atributos del vídeo, con los parámetros de <p1> al <p9>
   * sgr0: Apagar todos los atributos (ESC(B ESC[m)
-
+ 
   
 
 (DEBUG)  
