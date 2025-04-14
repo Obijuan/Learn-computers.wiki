@@ -1454,6 +1454,10 @@ Esto es lo que obtenemos:
 
 Para volver a la **línea de comandos** del sistema operativo escribimos el comando `SYSTEM`
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-08-IBM-PC-XT-Basic-exit.svg)  
+
+## Sistemas Linux / Unix
+
 (DEBUG)  
 🚧 TODO 🚧
 
