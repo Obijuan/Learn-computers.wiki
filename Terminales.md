@@ -1486,7 +1486,10 @@ El usuario puede en cualquier momento **pasar un terminal virtual a otro**. Es c
 
 Ya estamos llegando al **final** de nuestra historia. Los **sistemas modernos** son **gráficos**. No sólo se muestra texto, sino también imágenes, dibujos, colores... Para interactual con el ordenador además del **teclado**, tenemos otros dispositivos como **ratones** o **pantallas táctiles**
 
-(Dibujo de login gráfico en mi ordenador)
+En esta foto vemos el sistema que tengo actualmente en mi portátil, un Linux Ubuntu 24.04. Esto es lo que aparece al terminar el arranque
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-10-Linux-login-grafico.svg)  
+
 
 (DEBUG)  
 🚧 TODO 🚧
