@@ -1573,24 +1573,37 @@ $ tput colors
   * bel: Código para el código de control audible (Ctrl-G)
   * blink: Código de control para activar el parpadeo (ESC[m)
   * bold: Activar negrita (ESC[1m)
+  * dim: Modo de baja intensidad (ESC[2m) 
   * cbt: Tabulación hacia atrás (ESC[Z)  
   * civis: Hacer que el cursor sea invisible (ESC[?25l)  
   * cnorm: Hacer que el cursor aparezca normal (ESC[?12l ESC[?25h)
+  * cvvis: Hacer el cursor muy visible (ESC[?12;25h)
   * clear: Borrar la pantalla (ESC[H ESC[2J)
   * cr: Carácter retorno de carro (\r)
   * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
   * cub: Mover el cursor un carácter a la izquierda (ESC[D)  
-
+  * cub1: Mover el cursor un carácter a la izquierda (^H)
+  * cud: Mover el cursor un carácter abajo (ESC[B)
+  * cud1: Mover el cursor un carácter bajo ('\n')
+  * cuf: Mover el cursor x caracteres a la derecha (ESC[<x>C)
+  * cuf1: Mover el cursor 1 carácter a la derecha (ESC[C)
+  * cup: Posicionar el cursor en la <fila> y <columna> dadas (ESC[<fila>;<col>H)  
+  * cuu: Mover el cursor x posiciones hacia arriba (ESC[<x>A)  
+  * cuu1: Mover el cursor 1 posición hacia arriba (ESC[A)  
+  * dch: Borrar x caracteres (ESC[<x>P)  
+  * dch1: Borrar 1 caracter (ESC[P)  
+  * dl: Borrar x líneas (ESC[<x>M)  
+  * dl1: Borrar 1 línea (ESC[M)  
+  * ech: Borrar x caracteres (ESC[<x>X)
+  * ed: Borrar hasta el final de la pantalla (ESC[J)
+  * el: Borrar hasta el final de la línea (ESC[K)  
+  * el1: Borrar hasta el inicio de la línea (ESC[1K)
+  * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
+  * home: Llevar el cursor a home (ESC[H)
 
 
 (DEBUG)  
 🚧 TODO 🚧
-	cub1=^H,
-	cud=\E[%p1%dB, cud1=\n, cuf=\E[%p1%dC, cuf1=\E[C,
-	cup=\E[%i%p1%d;%p2%dH, cuu=\E[%p1%dA, cuu1=\E[A,
-	cvvis=\E[?12;25h, dch=\E[%p1%dP, dch1=\E[P, dim=\E[2m,
-	dl=\E[%p1%dM, dl1=\E[M, ech=\E[%p1%dX, ed=\E[J, el=\E[K,
-	el1=\E[1K, flash=\E[?5h$<100/>\E[?5l, home=\E[H,
 	hpa=\E[%i%p1%dG, ht=^I, hts=\EH, ich=\E[%p1%d@,
 	il=\E[%p1%dL, il1=\E[L, ind=\n, indn=\E[%p1%dS,
 	initc=\E]4;%p1%d;rgb:%p2%{255}%*%{1000}%/%2.2X/%p3%{255}%*%{1000}%/%2.2X/%p4%{255}%*%{1000}%/%2.2X\E\\,
@@ -1638,8 +1651,6 @@ $ tput colors
   
 * infocmp
 * tput
-* Variable TERM
-* terminfo
 * stty
 
 * Conclusiones
