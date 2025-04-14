@@ -84,7 +84,7 @@
     * [Pyserial: Miniterm](#pyserial-miniterm)  
 * [Terminales emulados](#terminales-emulados)  
   * [Ordenadores personales con MS-DOS](#ordenadores-personales-con-ms-dos)  
-  * [Sistemas Linux / Unix](#sistemas-linux--unix)  
+  * [Ordenadores personales con LINUX](#ordenadores-personales-con-linux)  
 
 # Introducción
 
@@ -1459,12 +1459,17 @@ Para volver a la **línea de comandos** del sistema operativo escribimos el coma
 
 ## Ordenadores personales con Linux
 
+A partir de los años 90 se desarrolló el [sistema operativo GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), conocido coloquialmente como **LINUX**. Es un sistema escrito desde 0, que es **Libre**, y que se puede compilar utilizando **sólo herramientas libres** (El ecosistema de GNU). Está basado en UNIX. Se podría decir que es una reimplementación de UNIX desde cero pero Libre
+
+Lo creó [Linux Torwals](https://es.wikipedia.org/wiki/Linus_Torvalds) para poder ejecutarlo en su ordenador PC de casa. Y poco a poco se fue extendiendo entre usuarios de todas partes del mundo
+
+Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima información en el libro [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html) escrito por los profesores de la URJC Enrique Soriano y Gorka Guardiola. En el apartado 4.7 (Página 261) encontrarás muchísima información sobre lo **terminales**
+
 (DEBUG)  
 🚧 TODO 🚧
 
 * Linux/Unix
   * Terminales virtuales
-  * Referencia al libro de Quique/Gorka
 * Terminales gráficos
   * Los terminales virtuales evolucionaron a los actuales: terminales gráficos: xterm, gnome-terminal...
 * Manual Basic IBM PC: http://www.retroarchive.org/dos/docs/basic_ref_1.pdfd
@@ -1472,9 +1477,6 @@ Para volver a la **línea de comandos** del sistema operativo escribimos el coma
 🚧 TODO 🚧
  
 * Terminales están integrados en el kernel del sistema operativo
-* Terminales: Apartado 4.7. Página: 261 (Libro Gorka-Enrique)  
-* https://honecomp.github.io/librossoo.html
-* Libro S.o: https://raw.githubusercontent.com/honecomp/honecomp.github.io/main/books/librossoo.pdf
 * Software de terminal que se comunica con los procesos que corren en el sistema operativo. Todo se hace en software
 * Terminales emulados (Software)
   * PC/Linux: Terminal tty pantalla texto. Terminales virtuales
