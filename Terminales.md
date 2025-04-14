@@ -1472,7 +1472,7 @@ Los sistemas Linux iniciales arrancaban en **modo texto**, similar al ms-dos. El
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-09-Linux-debian-tty1.svg)  
 
-El usuario lo primero que hace es escribir el nobre y el password en este terminal. Esto le da acceso a sus datos privados, y a la línea de comandos del sistema operativo (Shell). A diferencia del ms-dos, Linux permite que muchos usuarios puedan utilizar el ordenador, cada uno con sus propios ficheros y datos privados
+El usuario lo primero que hace es escribir el **nombre** y el **password** en este terminal. Esto le da acceso a sus datos privados, y a la línea de comandos del sistema operativo (Shell). A diferencia del ms-dos, Linux permite que muchos usuarios puedan utilizar el ordenador, cada uno con sus propios ficheros y datos privados
 
 ### Terminales virtuales
 
