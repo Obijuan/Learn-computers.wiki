@@ -90,6 +90,7 @@
     * [Terminales gráficos](#terminales-gr%C3%A1ficos)  
 * [Terminales en Linux](#terminales-en-linux)  
   * [Terminales de visualización](#terminales-de-visualizaci%C3%B3n)  
+    * [Nombres de los terminales de visualización](#nombres-de-los-terminales-de-visualizaci%C3%B3n)  
 
 
 # Introducción
