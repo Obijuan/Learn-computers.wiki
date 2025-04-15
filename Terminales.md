@@ -1507,19 +1507,25 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 Terminamos este **cuaderno técnico** profundizando un poco más sobre **los terminales en Linux**. Estudiaremos algunos de los comandos que nos permiten obtener **información** sobre ellos, así como **cambiar parámetros** de su **configuración**
 
+Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado** por software, que lee las teclas y se las envía a la shell. También recibe todos los mensajes de la shell y los muestra en la ventana gráfica. Este terminal en el que trabajamos tiene unas **propiedades de visualización** que depende del tipo de terminal. Cuando nos referimos a estas propiedades de visualizació hablamos de **Terminales de visualización** (display terminals)
+
 ## Terminales de visualización
 
 Una parte muy importante de los terminales está relacionada con la **visualización de información**. Los terminales tienen una **pantalla**, física o emulada, en la que se muestra la información proveniente del programa que estamos ejecutando. Esta visualización depende de qué **tipo de terminal** sea. Por ejemplo, los antiguos terminales VT52 tienen 24 líneas de 80 caracteres, en monocromo. Sin embargo los terminales VT100 tienen un modo de 132x14 además de incluir **atributos** como vídeo inverso, subrayado, parpadeo, negrita...
 
 Para poder **emular** por software los terminales físicos necesitamos primero **describir** en una base de datos todos los parámetros del terminal: Número de líneas y columnas, atributos, secuencias de escape para cambiar atributos, movimientos del cursor, etc... De esta forma, el software puede leerla y saber de qué terminal se trata, para adaptarse a él. Esta **base de datos** se denomina [terminfo](https://en.wikipedia.org/wiki/Terminfo) (TERMinal INFOrmation)
 
-### Leyendo el nombre del terminal emulado
+### Nombres de los terminales de visualización
+
+En esta **base de datos de terminales de visualización**, se asigna un nombre a cada uno. El nombre del terminal que estamos utilizando está disponible en la **variable de entorno TERM**
+
+
 
 (DEBUG)  
 🚧 TODO 🚧 
 
 
-Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibe todos los mensajes de la shell y los muestra en la ventana gráfica
+
 
 Cada **terminal** tiene sus propias propiedades, que denominamos **capacidades**, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores...  
 
