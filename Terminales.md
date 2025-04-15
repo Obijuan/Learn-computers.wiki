@@ -1547,8 +1547,22 @@ Se han **resaltado en negrita** algunos de los terminales que ya conocemos
 
 ### La base de datos terminfo
 
+La base de datos [terminfo](https://en.wikipedia.org/wiki/Terminfo) se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**. Los ficheros con la información de los terminales están **compilados** y están en **binario** por lo que NO los podremos ver con el comando `cat`
 
-La base de datos terminfo se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**.
+Terminfo es una base de datos un poco enrevesada. La documentación para entenderla es larga y muy tediosa de leer. En esta sección NO haremos una revisión exhaustiva sino más bien presentaremos las **ideas generales** para entenderla. Se pueden encontrar TODOS LOS DETALLES EN SU [página de manual](https://man7.org/linux/man-pages/man5/terminfo.5.html)  
+
+Cada **terminal** tiene sus propias propiedades, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores... Todas estas propiedades están organizadas en **3 categorías**, según su tipo. Cada propiedad recibe un **nombre estandarizado**
+
+* **Propiedades Booleanas**: Sólo tiene dos valores: Activa o NO activa. En esta tabla se resumen algunas de estas propiedades, usando su nombre estandarizado
+
+| Propiedad | Descripción |
+|-----------|-------------|
+| **am**    | Márgenes automáticos  |
+| **bce**   | Borrar la pantalla usando el carácter del fondo |
+| **ccc**   | El terminal puede cambiar los colores  |
+| **km**    | El teclado tiene la tecla ALT  |
+| **xenl**  | Ignorar el carácter de nueva línea si justo se está en el extremo derecho del terminal |
+| **npc**   | No se usan caracteres de relleno |
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1674,7 +1688,7 @@ Ejemplos de tput...
 🚧 TODO 🚧 
 # Almacén
 
-Cada **terminal** tiene sus propias propiedades, que denominamos **capacidades**, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores...  
+
 
 (DEBUG)  
 🚧 TODO 🚧 
