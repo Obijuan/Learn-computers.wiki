@@ -1718,10 +1718,18 @@ obijuan@JANEL:~$
 
 ## Control del terminal
 
+El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un **teclado** con el que enviamos **caracteres de entrada** al programa que se ejecuta (que puede ser la shell). Este programa genera unos **caracteres de salida** que llegan a la **pantalla** donde se muestran. Este sería el **esquema simplificado**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-19-Linux-control-diagrama.svg)  
+
+Sin embargo esto no es así. Los caracteres que salen del teclado no llegan directamente a nuestro programa, sino que son **procesados** primero por el **driver** del dispositivo del terminal (ttyx). Luego se envían al programa. Y lo mismo en el otro sentido. Los caracteres que salen del programa no llegan directamente a la pantalla, sino que los **filtra** también este driver. Es esquema sería como este:
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
-![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-19-Linux-control-diagrama.svg)  
+
 
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
