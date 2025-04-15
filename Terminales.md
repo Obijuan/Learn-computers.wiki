@@ -1722,14 +1722,14 @@ El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un *
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-19-Linux-control-diagrama.svg)  
 
-Sin embargo esto no es así. Los caracteres que salen del teclado no llegan directamente a nuestro programa, sino que son **procesados** primero por el **driver** del dispositivo del terminal (ttyx). Luego se envían al programa. Y lo mismo en el otro sentido. Los caracteres que salen del programa no llegan directamente a la pantalla, sino que los **filtra** también este driver. Es esquema sería como este:
+Sin embargo esto no es así. Los caracteres que salen del teclado no llegan directamente a nuestro programa, sino que son **procesados** primero por el **driver** del **dispositivo del terminal** (tty). Luego se envían al programa. Y lo mismo en el otro sentido. Los caracteres que salen del programa no llegan directamente a la pantalla, sino que los **filtra** también este driver. El esquema sería como este:
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-20-Linux-control-diagrama.svg)  
 
+El dispositivo del terminal tiene **un comportamiento por defecto**, que se puede **configurar**
 
 (DEBUG)  
 🚧 TODO 🚧 
-
-
 
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
