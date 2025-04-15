@@ -1538,11 +1538,16 @@ linux
 obijuan@JANEL:~$
 ```
 
-La base de datos terminfo se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**. Como referencia todos estos nombres se listan a continuación:
+Como referencia se listan a continuación todos los nombres de los **terminales de visualización** disponibles en **Ubuntu 24.04**:
 
 ansi, cons25, cygwin, dumb, Eterm, hurd, **linux**, mach,  mach-bold,  mach-color,  mach-gnu,  mach-gnu-color, pcansi, rxvt,  rxvt-basic,  rxvt-m rxvt-unicode, rxvt-unicode-256color, screen,  screen-256color,  screen-256color-bce,  screen-bce,  screen-s,  screen-w,  screen.xterm-256color  sun, tmux,  tmux-256color, **vt100**,  vt102,  vt220  ,**vt52**, wsvt25,  wsvt25m, xterm,  **xterm-256color**,  xterm-color,  xterm-debian,  xterm-mono,  xterm-r5,  xterm-r6,  xterm-vt220,  xterm-xfree86
 
-Se han puesto en negrita algunos de los terminales que ya conocemos
+Se han **resaltado en negrita** algunos de los terminales que ya conocemos
+
+### La base de datos terminfo
+
+
+La base de datos terminfo se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**.
 
 (DEBUG)  
 🚧 TODO 🚧 
