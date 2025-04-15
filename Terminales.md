@@ -1564,21 +1564,28 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **xenl**  | Ignorar el carácter de nueva línea si justo se está en el extremo derecho del terminal |
 | **npc**   | No se usan caracteres de relleno |
 
+* **Propiedades numéricas**: Tienen un valor asignado. En esta tabla se muestran algunas de ellas, y sus valores en caso del terminal **xterm-256colors**
+
+| Propiedad   | Valor | Descripción |
+|-------------|-------|-------------|
+| **colors**  | 256   | Número máximo de colores en pantalla |
+| **lines**   | 24    | Número de líneas |
+| **cols**    | 80    | Número de columnas en una línea  |
+| **it**      | 8     | Número de espacios a los que equivale un TAB |
+| **pairs**   | 65536 | Numero máximo de pares de colores en la pantalla |
+
+* **Propiedades cadena**: Quedan definidas mediante una cadena de caracteres. Estas cadenas típicamente son códigos de control (Ctrl+letra) o secuencias de escape
+
+| Nombre   | Valor   | Descripción |
+|----------|---------|-------------|
+| **bel**  | Ctrl-G  | Código de control para emitir un pitido audible |
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
 Para el caso del terminal xterm-256color, las **capacidades** que tienen son:
-
-* **Capacidades Booleanas**:
-  * am : Márgenes automáticos
-  * bce: Borrar pantalla con el carácter del fondo
-  * ccc: El terminal puede cambiar los colores
-  * km: Teclado tiene tecla ALT
-  * mc5i: Eliminar eco local cuando conectado a una impresora
-  * mir: Cuando se insertan caracteres, el carácter avanza
-  * msgr: Precisión de 1 carácter
-  * npc: No se usan caracteres de relleno
-  * xenl: Ignorar el carácter de nueva línea si justo se está en el extremo derecho del terminal
 
 Utilizando el comando [tput](https://en.wikipedia.org/wiki/Tput) podemos comprobar las capacidades booleanas. Por ejemplo, si queremos saber si nuestro terminal tiene la capacidad de poder cambiar colores (capacidad ccc) escribimos esto:
 
@@ -1592,11 +1599,6 @@ El código de salida del comando **tput** nos indica:
 * 1: Esa capacidad NO está soportada
 
 * **Capacidades numéricas**:
-  * colors: Número máximo de colores en pantalla (256)
-  * cols: Número de columnas en una línea (80)
-  * it: Número de espacios a los que equivale un TAB (8)
-  * lines: Número de líneas del terminal (24)
-  * pairs: Número máximo de pares de colores en la pantalla (65536)
 
 Por ejemplo, para mostrar el número máximo de colores que tiene nuestra pantalla (capacidad colors) escribimos:
 
@@ -1606,7 +1608,7 @@ $ tput colors
 ```
 * **Capacidades cadena**
   * acsc: Pares de caracteres gráficos alternativos
-  * bel: Código para el código de control audible (Ctrl-G)
+  
   * blink: Código de control para activar el parpadeo (ESC[m)
   * bold: Activar negrita (ESC[1m)
   * dim: Modo de baja intensidad (ESC[2m) 
