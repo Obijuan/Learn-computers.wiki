@@ -1506,6 +1506,10 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 Terminamos este **cuaderno técnico** profundizando un poco más sobre **los terminales en Linux**. Estudiaremos algunos de los comandos que nos permiten obtener **información** sobre ellos, así como **cambiar parámetros** de su **configuración**
 
+## Terminales de visualización
+
+Una parte muy importante de los terminales está relacionada con la **visualización de información**. Los terminales tienen una **pantalla**, física o emulada, en la que se muestra la información proveniente del programa que estamos ejecutando. Esta visualización depende de qué tipo de terminal sea. Por ejemplo, los antiguos terminales VT52 tienen 24 líneas de 80 caracteres, en monocromo. Sin embargo los terminales VT100 pueden
+
 (DEBUG)  
 🚧 TODO 🚧 
 
@@ -1657,6 +1661,7 @@ Ejemplos de tput...
 
 (DEBUG)  
 🚧 TODO 🚧 
+* Termios python: https://docs.python.org/es/3.13/library/termios.html
 * infocmp
 * tput
 * stty
