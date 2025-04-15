@@ -1635,17 +1635,16 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **rep**       | 🔴ESC[❎b        | Repetir el caracter 🔴  ❎ veces     | 
 | **il**        | ESC[❎L          | Insertar ❎ lineas                   |
 | **il1**       | ESC[L            | Insertar 1 línea                     |
-
-  * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
-  * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
-  * ind: Scroll del texto arriba ('\n')
-  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)z
-  * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
-  * ri: Scroll hacia atrás una línea (ESC M)  
-  * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
-  * rs1: Cadena de reinicio (ESC c ESC]104\7)
-  * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
-
+| **csr**       | ESC[❎;❎r       | Establecer region de scroll desde linea inicial ❎ hasta final ❎ |
+| **ri**        | ESC M            | Scroll hacia atrás una línea       |
+| **rin**       | ESC[❎T          | Scroll hacia atrás ❎ líneas       |
+| **ind**       | '\n'             | Scroll del texto arriba            |
+| **indn**      | ESC[❎S          | Scroll hacia adelante de ❎ lineas |
+| **flash**     | ESC[?5h ESC[?5l  | Parpadeo rápido de la pantalla     |
+| **is2**       | ESC[!p ESC[?3;4l ESC[4l ESC>   | Cadena de inicialización |
+| **rs1**       | ESC c ESC]104\7                | Cadena de reinicio |
+| **rs2**       | ESC[!p ESC[?3;4l ESC[4l ESC\E> | Cadena de reinicio |
+ 
 
 (DEBUG)  
 🚧 TODO 🚧 
