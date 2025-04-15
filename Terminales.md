@@ -1576,23 +1576,26 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 
 * **Propiedades cadena**: Quedan definidas mediante una **cadena de caracteres**. Estas cadenas típicamente son códigos de control (Ctrl+letra) o secuencias de escape. En esta tabla se muestran algunos ejemplos. Los valores son los asignados para el terminal **xterm-256colors**
 
-| Nombre        | Valor   | Descripción |
-|---------------|---------|-------------|
-| **bel**       | Ctrl-G  | Código de control para emitir un pitido audible |
-| **cr**        | '\r'    | Carácter retorno de carro |
-| **ht**        | Ctrl-I  | Carácter de tabulación horizontal |
-| **nel**       | ESC E   | Nueva línea |
-| **ATRIBUTOS** |---------| -------------------------- |
-| **blink**     | ESC[m   | Activar atributos de parpadeo |
-| **bold**      | ESC[1m  | Activar atributos de negrita  |
-| **dim**       | ESC[2m  | Activar atributos de baja intensidad |
-| **sitm**      | ESC[3m  | Activar atributo de cursiva |
-| **ritm**      | ESC[23m | Desactivar atributo de cursiva |
-| **rev**       | ESC[7m  | Activar el modo inverso |
-| **invis**     | ESC[8m  | Activar modo Black (Caracteres invisibles) |
-| **smul**      | ESC[4m  | Activar el modo de subrayado |
-| **rmul**      | ESC[24m | Desactivar el modo subrayado |
-| **CURSOR**    |---------|------------------------------|
+| Nombre        | Valor       | Descripción |
+|---------------|-------------|-------------|
+| **bel**       | Ctrl-G      | Código de control para emitir un pitido audible |
+| **cr**        | '\r'        | Carácter retorno de carro |
+| **ht**        | Ctrl-I      | Carácter de tabulación horizontal |
+| **nel**       | ESC E       | Nueva línea |
+| **ATRIBUTOS** |-------------| -------------------------- |
+| **blink**     | ESC[m       | Activar atributos de parpadeo |
+| **bold**      | ESC[1m      | Activar atributos de negrita  |
+| **dim**       | ESC[2m      | Activar atributos de baja intensidad |
+| **sitm**      | ESC[3m      | Activar atributo de cursiva |
+| **ritm**      | ESC[23m     | Desactivar atributo de cursiva |
+| **rev**       | ESC[7m      | Activar el modo inverso |
+| **invis**     | ESC[8m      | Activar modo Black (Caracteres invisibles) |
+| **smul**      | ESC[4m      | Activar el modo de subrayado       |
+| **rmul**      | ESC[24m     | Desactivar el modo subrayado       |
+| **setab**     | ESC[4❎m    | Establecer el color del fondo ❎   |  
+| **setaf**     | ESC[3❎m    | Establecer el color de la tinta ❎ | 
+| **sgr0**      | ESC(B ESC[m | Apagar todos los atributos         |
+| **CURSOR**    |-------------|------------------------------------|
 | **civis**     | ESC[?25l         | Cursor invisible    |
 | **cnorm**     | ESC[?12l ESC[?25h| Mostrar cursor      |
 | **cvvis**     | ESC[?12;25h      | Cursor muy visible  |
@@ -1615,8 +1618,8 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **kcuu1**     | ESC 0A           | Tecla fecha arriba      |
 | **kcud1**     | ESC 0B           | Tecla flecha abajo      |
 | **kbs**       | Ctrl-?           | Tecla de DELETE (backspace) |
-| **kdch1**     |ESC[3<~           | Tecla de Borrar un caracter |
-  * kent: Tecla Enter (ESC 0M)
+| **kdch1**     | ESC[3<~          | Tecla de Borrar un caracter |
+| **kent**      | ESC 0M           | Tecla Enter                 |
 
 
  * clear: Borrar la pantalla (ESC[H ESC[2J)
@@ -1629,9 +1632,6 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
   * el: Borrar hasta el final de la línea (ESC[K)  
   * el1: Borrar hasta el inicio de la línea (ESC[1K)
 
- * setab: Establecer el color del fondo <bg> (ESC[4<bg>m)  
-  * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
- * sgr0: Apagar todos los atributos (ESC(B ESC[m)
 
 (DEBUG)  
 🚧 TODO 🚧 
