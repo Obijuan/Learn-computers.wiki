@@ -1649,6 +1649,11 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 
 ### Comando infocmp: Mostrar las propiedades del terminal
 
+El comando `infocmp` muestra **todas las propiedades disponibles** para el terminal por defecto. Lo que hace es leer la base de datos de **terminfo** y la decodifica. Su salida, no obstante, sigue siendo bastante crítica y complicada de descifrar. Aquí vemos un ejemplo en **Ubuntu 24.04**:
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-14-Linux-infocmp.svg)  
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
