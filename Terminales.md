@@ -1646,6 +1646,8 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **rs2**       | ESC[!p ESC[?3;4l ESC[4l ESC\E> | Cadena de reinicio |
  
 
+### Comando infocmp: Mostrar las propiedades del terminal
+
 (DEBUG)  
 🚧 TODO 🚧 
 
