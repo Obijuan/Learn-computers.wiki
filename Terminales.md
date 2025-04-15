@@ -1620,17 +1620,18 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **kbs**       | Ctrl-?           | Tecla de DELETE (backspace) |
 | **kdch1**     | ESC[3<~          | Tecla de Borrar un caracter |
 | **kent**      | ESC 0M           | Tecla Enter                 |
-
-
- * clear: Borrar la pantalla (ESC[H ESC[2J)
-  * dch: Borrar x caracteres (ESC[<x>P)  
-  * dch1: Borrar 1 caracter (ESC[P)  
-  * dl: Borrar x líneas (ESC[<x>M)  
-  * dl1: Borrar 1 línea (ESC[M)  
-  * ech: Borrar x caracteres (ESC[<x>X)
-  * ed: Borrar hasta el final de la pantalla (ESC[J)
-  * el: Borrar hasta el final de la línea (ESC[K)  
-  * el1: Borrar hasta el inicio de la línea (ESC[1K)
+| **BORRADO**   |------------------|-----------------------------|
+| **clear**     | ESC[H ESC[2J     | Borrar la pantalla          |
+| **ed**        | ESC[J            | Borrar hasta el final de la pantalla |
+| **el**        | ESC[K            | Borrar hasta el final de la línea    |
+| **el1**       | ESC[1K           | Borrar hasta el inicio de la línea   |
+| **dch1**      | ESC[P            | Borrar 1 caracter                    |
+| **dch**       | ESC[❎P          | Borrar ❎ caracteres                 |  
+| **ech**       | ESC[❎X          | Borrar ❎ caracteres                 |
+| **dl**        | ESC[❎M          | Borrar ❎ líneas                     |
+| **dl1**       | ESC[M            | Borrar 1 línea (ESC[M)               |
+ 
+ 
 
 
 (DEBUG)  
