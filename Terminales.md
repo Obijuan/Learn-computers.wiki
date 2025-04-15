@@ -1630,8 +1630,21 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **ech**       | ESC[❎X          | Borrar ❎ caracteres                 |
 | **dl**        | ESC[❎M          | Borrar ❎ líneas                     |
 | **dl1**       | ESC[M            | Borrar 1 línea (ESC[M)               |
- 
- 
+| **OTROS**     |------------------|--------------------------------------|
+| **ich**       | ESC[❎@          | Insertar ❎ caracteres               |
+| **rep**       | 🔴ESC[❎b        | Repetir el caracter 🔴  ❎ veces     | 
+| **il**        | ESC[❎L          | Insertar ❎ lineas                   |
+| **il1**       | ESC[L            | Insertar 1 línea                     |
+
+  * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
+  * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
+  * ind: Scroll del texto arriba ('\n')
+  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)z
+  * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
+  * ri: Scroll hacia atrás una línea (ESC M)  
+  * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
+  * rs1: Cadena de reinicio (ESC c ESC]104\7)
+  * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
 
 
 (DEBUG)  
@@ -1659,19 +1672,7 @@ $ tput colors
 256
 ```
 * **Capacidades cadena**
-  * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
-  * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
-  * ich: Insertar <x> caracteres (ESC[<x>@)
-  * il: Insertar <x> lineas (ESC[<x>L)
-  * il1: Insertar 1 línea (ESC[L)
-  * ind: Scroll del texto arriba ('\n')
-  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)z
-  * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
-  * rep: Repetir el caracter <car> <n> veces (<car>ESC[<n>b)  
-  * ri: Scroll hacia atrás una línea (ESC M)  
-  * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
-  * rs1: Cadena de reinicio (ESC c ESC]104\7)
-  * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
+
  
   
 Para conocer todas las capacidades de nuestro terminal, usamos el comando `infocmp`, aunque la notación que utilizan para la codificación es complicada y enrevesada
