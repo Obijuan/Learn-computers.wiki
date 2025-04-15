@@ -1508,7 +1508,11 @@ Terminamos este **cuaderno técnico** profundizando un poco más sobre **los ter
 
 ## Terminales de visualización
 
-Una parte muy importante de los terminales está relacionada con la **visualización de información**. Los terminales tienen una **pantalla**, física o emulada, en la que se muestra la información proveniente del programa que estamos ejecutando. Esta visualización depende de qué tipo de terminal sea. Por ejemplo, los antiguos terminales VT52 tienen 24 líneas de 80 caracteres, en monocromo. Sin embargo los terminales VT100 pueden
+Una parte muy importante de los terminales está relacionada con la **visualización de información**. Los terminales tienen una **pantalla**, física o emulada, en la que se muestra la información proveniente del programa que estamos ejecutando. Esta visualización depende de qué **tipo de terminal** sea. Por ejemplo, los antiguos terminales VT52 tienen 24 líneas de 80 caracteres, en monocromo. Sin embargo los terminales VT100 tienen un modo de 132x14 además de incluir **atributos** como vídeo inverso, subrayado, parpadeo, negrita...
+
+Para poder **emular** por software los terminales físicos necesitamos primero **describir** en una base de datos todos los parámetros del terminal: Número de líneas y columnas, atributos, secuencias de escape para cambiar atributos, movimientos del cursor, etc... De esta forma, el software puede leerla y saber de qué terminal se trata, para adaptarse a él. Esta **base de datos** se denomina [terminfo](https://en.wikipedia.org/wiki/Terminfo) (TERMinal INFOrmation)
+
+### Leyendo el nombre del terminal emulado
 
 (DEBUG)  
 🚧 TODO 🚧 
