@@ -1728,9 +1728,12 @@ Sin embargo esto no es así. Los caracteres que salen del teclado no llegan dire
 
 El dispositivo del terminal tiene **un comportamiento por defecto**, que se puede **configurar**. Este modo por defecto recibe el nombre de **modo canónico**. En realidad la unidad mínima de transferencia de información entre consola y programa no son caracteres aislados, sino **bloques de caracteres** que terminan con el carácter `\n`. Los caracteres se van acumulando en dos buffers, uno de entrada y otro de salida. Permanecen ahí hasta que se recibe `\n` y en ese momento envían el **bloque** completo
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-21-Linux-control-diagrama.svg)  
+
 (DEBUG)  
 🚧 TODO 🚧 
 
+* Procesado de entrada: eco local... buffer con edición....
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
 * Conclusiones
