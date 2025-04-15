@@ -1501,7 +1501,13 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-12-Linux-terminal-grafico.png)  
 
-### Parámetros del terminal en Linux
+# Terminales en Linux
+
+Terminamos este **cuaderno técnico** profundizando un poco más sobre **los terminales en Linux**. Estudiaremos algunos de los comandos que nos permiten obtener **información** sobre ellos, así como **cambiar parámetros** de su **configuración**
+
+(DEBUG)  
+🚧 TODO 🚧 
+
 
 Cuando abrimos la **línea de comandos** en un Linux actual (Por ejemplo Ubuntu 24.04), sabemos que se trata de **un terminal emulado**, que lee las teclas y se las envía a la shell. También recibe todos los mensajes de la shell y los muestra en la ventana gráfica
 
