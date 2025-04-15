@@ -1664,53 +1664,48 @@ El comando [tput](https://en.wikipedia.org/wiki/Tput) nos permite conocer el val
 
 Las **propiedades booleanas** se devuelven como **valor de salida** al ejecutar `tput`. Por ello, para observarlas hay que mirar la variable del sistema `$?`
 
+En este ejemplo comprobamos las propiedades booleanas **ccc** y **eo**. Para comprobarlas utilizamos el comando `tput` seguido de `echo $?` para ver su valor de salida:
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-16-Linux-tput.png)  
 
-
-
-(DEBUG)  
-🚧 TODO 🚧 
-
-
+Aquí las ponemos en **modo texto** para poder hacer copy & paste:
 
 ```bash
-$ tput am
-$ echo $?
+obijuan@JANEL:~$ tput ccc; echo $?
 0
+obijuan@JANEL:~$ tput eo; echo $?
+1
+obijuan@JANEL:~$
 ```
-El código de salida del comando **tput** nos indica:
-* 0: Esa capacidad está soportada
-* 1: Esa capacidad NO está soportada
 
-* **Capacidades numéricas**:
+Comprobamos que la propiedad **ccc** está activa, mientras que la **eo** no lo está
 
-Por ejemplo, para mostrar el número máximo de colores que tiene nuestra pantalla (capacidad colors) escribimos:
+> [!NOTE]  
+> Se utiliza Lógica inversa. Un 0 significa que la propiedad está activa, y un 1 que NO está activa
+
+Las **propiedades numéricas** imprimen directamente en su valor en la consola. Por ejemplo vamos a comprobar las propiedades **colors** y **cols**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-17-Linux-tput.png)  
+
+Aquí lo ponemos en **modo texto**
 
 ```bash
-$ tput colors
+obijuan@JANEL:~$ tput colors
 256
+obijuan@JANEL:~$ tput cols
+80
+obijuan@JANEL:~$
 ```
-* **Capacidades cadena**
-
- 
-  
-Para conocer todas las capacidades de nuestro terminal, usamos el comando `infocmp`, aunque la notación que utilizan para la codificación es complicada y enrevesada
-
-(Pantallazo?)
-
-Ejemplos de tput...
 
 (DEBUG)  
 🚧 TODO 🚧 
-# Almacén
 
+* **Capacidades cadena**
 
 
 (DEBUG)  
 🚧 TODO 🚧 
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
-* infocmp
-* tput
 * stty
 
 * Conclusiones
