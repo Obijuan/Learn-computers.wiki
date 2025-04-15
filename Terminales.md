@@ -1581,6 +1581,7 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **bel**       | Ctrl-G  | Código de control para emitir un pitido audible |
 | **cr**        | '\r'    | Carácter retorno de carro |
 | **ht**        | Ctrl-I  | Carácter de tabulación horizontal |
+| **nel**       | ESC E   | Nueva línea |
 | **ATRIBUTOS** |---------| -------------------------- |
 | **blink**     | ESC[m   | Activar atributos de parpadeo |
 | **bold**      | ESC[1m  | Activar atributos de negrita  |
@@ -1608,6 +1609,29 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **hpa**       | ESC[❎G          | Llevar el cursor a la columna indicada  |
 | **sc**        | ESC 7            | Save cursor: Almacenar la posicion actual del cursor |
 | **rc**        | ESC 8            | Restore Cursor. Llevar el cursor a la posición anteriormente guardada |
+| **TECLAS**    | -----------------|-------------------------|
+| **kcub1**     | ESC 0D           | Tecla flecha izquierda  |
+| **kcuf1**     | ESC 0C           | Tecla fecha derecha     |
+| **kcuu1**     | ESC 0A           | Tecla fecha arriba      |
+| **kcud1**     | ESC 0B           | Tecla flecha abajo      |
+| **kbs**       | Ctrl-?           | Tecla de DELETE (backspace) |
+| **kdch1**     |ESC[3<~           | Tecla de Borrar un caracter |
+  * kent: Tecla Enter (ESC 0M)
+
+
+ * clear: Borrar la pantalla (ESC[H ESC[2J)
+  * dch: Borrar x caracteres (ESC[<x>P)  
+  * dch1: Borrar 1 caracter (ESC[P)  
+  * dl: Borrar x líneas (ESC[<x>M)  
+  * dl1: Borrar 1 línea (ESC[M)  
+  * ech: Borrar x caracteres (ESC[<x>X)
+  * ed: Borrar hasta el final de la pantalla (ESC[J)
+  * el: Borrar hasta el final de la línea (ESC[K)  
+  * el1: Borrar hasta el inicio de la línea (ESC[1K)
+
+ * setab: Establecer el color del fondo <bg> (ESC[4<bg>m)  
+  * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
+ * sgr0: Apagar todos los atributos (ESC(B ESC[m)
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1634,50 +1658,20 @@ $ tput colors
 256
 ```
 * **Capacidades cadena**
-  * acsc: Pares de caracteres gráficos alternativos
-  * cbt: Tabulación hacia atrás (ESC[Z)  
-  * clear: Borrar la pantalla (ESC[H ESC[2J)
   * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
-  * dch: Borrar x caracteres (ESC[<x>P)  
-  * dch1: Borrar 1 caracter (ESC[P)  
-  * dl: Borrar x líneas (ESC[<x>M)  
-  * dl1: Borrar 1 línea (ESC[M)  
-  * ech: Borrar x caracteres (ESC[<x>X)
-  * ed: Borrar hasta el final de la pantalla (ESC[J)
-  * el: Borrar hasta el final de la línea (ESC[K)  
-  * el1: Borrar hasta el inicio de la línea (ESC[1K)
   * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
-  * hts: Set tab (ESC H)  
   * ich: Insertar <x> caracteres (ESC[<x>@)
   * il: Insertar <x> lineas (ESC[<x>L)
   * il1: Insertar 1 línea (ESC[L)
   * ind: Scroll del texto arriba ('\n')
-  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)
-  * initc: Modificar un color. Asigna a un índice de color (parámetro 1) un valor RBG (parámetros 2, 3 y 4) (ESC]4;<p1>;rgb:<p2>/<p3>/<p4>ESC\) 
+  * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)z
   * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
-  * kbs: Tecla de DELETE (backspace) (^?)
-  * kcub1: Tecla flecha izquierda (ESC 0D)
-  * kcud1: Tecla flecha abajo (ESC 0B)
-  * kcuf1: Tecla fecha derecha (ESC 0C)
-  * kcuu1: Tecla fecha arriba (ESC 0A)
-  * kdch1: Tecla de Borrar un caracter (ESC[3<~)
-  * kent: Tecla Enter (ESC 0M)
-  * nel: New line (ESC E)
-  * oc: Inicializar los pares de colores (ESC]104\7)
-  * op: Inicialiar el par por defecto (ESC[39;49m)  
   * rep: Repetir el caracter <car> <n> veces (<car>ESC[<n>b)  
   * ri: Scroll hacia atrás una línea (ESC M)  
   * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
-  * smacs: Activar el modo alternativo de caracteres (ESC(0 )
-  * rmacs: Salir del modo de caracteres alternativo (ESC(B)
-  * smam: Activar modo márgenes automáticos (ESC[?7h)
-  * rmam: Activar márgenes automáticos (ESC[?7l)
   * rs1: Cadena de reinicio (ESC c ESC]104\7)
   * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
-  * setab: Establecer el color del fondo <bg> (ESC[4<bg>m)  
-  * setaf: Establecer el color de la tinta <fg> (ESC[3<fg>m)
-  * sgr: Definir los atributos del vídeo, con los parámetros de <p1> al <p9>
-  * sgr0: Apagar todos los atributos (ESC(B ESC[m)
+ 
   
 Para conocer todas las capacidades de nuestro terminal, usamos el comando `infocmp`, aunque la notación que utilizan para la codificación es complicada y enrevesada
 
