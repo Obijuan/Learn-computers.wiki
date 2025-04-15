@@ -1518,23 +1518,13 @@ Para poder **emular** por software los terminales físicos necesitamos primero *
 
 ### Nombres de los terminales de visualización
 
-En esta **base de datos de terminales de visualización**, se asigna un nombre a cada uno. El nombre del terminal que estamos utilizando está disponible en la **variable de entorno TERM**
+En esta **base de datos de terminales de visualización**, se asigna un **nombre** a cada uno. El nombre del terminal que estamos utilizando está disponible en la **variable de entorno TERM**
 
-
-
-(DEBUG)  
-🚧 TODO 🚧 
-
-
-
-
-Cada **terminal** tiene sus propias propiedades, que denominamos **capacidades**, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores...  
-
-Para conocer el nombre del terminal que se está emulando miramos la variable de entorno **TERM**, con el comando `echo $TERM`. En Ubuntu el nombre del terminal es **xterm-256color**
+Para leer este nombre utilizamos el comando `echo $TERM`. Si estamos en una máquina Ubuntu 24.04 y hemos abierto un terminal gráfico su nombre será **xterm-256color**. Este nombre indica que estamos en un **terminal gráfico** a color, con un total de 256 colores. Por supuesto que este terminal de visualización tiene muchas más propiedades
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-13-TERM.png)  
 
-Sin embargo, si ejecutamos ese mismo comando en el terminal de texto **tty3** (Accesible con las teclas Ctrl-Alt+3), lo que obtenemos es que el terminal es de tipo **linux**
+Como experimento vamos a ver lo que pasa si abrimos otro terminal, pero **en modo texto**. Esto lo podemos hacer desde Ubuntu 24.04 apretando las teclas Ctrl-Alt+3. Nos aparecerá una ventana completa de texto, asociada al terminal **tty3**. Si ejecutamos el comando anterior observamos que ahora el terminal de visualización tiene el nombre **linux**. Como se trata de un terminal diferente, tendrá otras propiedades distintas
 
 ```bash
 Ubuntu 24.04.2 LTS JANEL tty3
@@ -1548,11 +1538,14 @@ linux
 obijuan@JANEL:~$
 ```
 
-Todos los terminales que se pueden emular están diponibles en una base de datos denominada [Terminfo](https://man7.org/linux/man-pages/man5/terminfo.5.html). En Ubuntu se encuentra en el directorio **/usr/share/terminfo/**
+La base de datos terminfo se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**. Como referencia todos estos nombres se listan a continuación:
 
-Todos los **nombres de terminales** se encuentra en esta lista:
+ansi, cons25, cygwin, dumb, Eterm, hurd, **linux**, mach,  mach-bold,  mach-color,  mach-gnu,  mach-gnu-color, pcansi, rxvt,  rxvt-basic,  rxvt-m rxvt-unicode, rxvt-unicode-256color, screen,  screen-256color,  screen-256color-bce,  screen-bce,  screen-s,  screen-w,  screen.xterm-256color  sun, tmux,  tmux-256color, **vt100**,  vt102,  vt220  ,**vt52**, wsvt25,  wsvt25m, xterm,  **xterm-256color**,  xterm-color,  xterm-debian,  xterm-mono,  xterm-r5,  xterm-r6,  xterm-vt220,  xterm-xfree86
 
-ansi, cons25, cygwin, dumb, Eterm, hurd, linux, mach,  mach-bold,  mach-color,  mach-gnu,  mach-gnu-color, pcansi, rxvt,  rxvt-basic,  rxvt-m rxvt-unicode, rxvt-unicode-256color, screen,  screen-256color,  screen-256color-bce,  screen-bce,  screen-s,  screen-w,  screen.xterm-256color  sun, tmux,  tmux-256color, vt100,  vt102,  vt220  ,vt52 ,wsvt25,  wsvt25m, xterm  xterm-256color  xterm-color  xterm-debian  xterm-mono  xterm-r5  xterm-r6  xterm-vt220  xterm-xfree86
+Se han puesto en negrita algunos de los terminales que ya conocemos
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Para el caso del terminal xterm-256color, las **capacidades** que tienen son:
 
@@ -1670,6 +1663,12 @@ Para conocer todas las capacidades de nuestro terminal, usamos el comando `infoc
 (Pantallazo?)
 
 Ejemplos de tput...
+
+(DEBUG)  
+🚧 TODO 🚧 
+# Almacén
+
+Cada **terminal** tiene sus propias propiedades, que denominamos **capacidades**, como por ejemplo el número total de **líneas** y **columnas**, movimiento del cursor, caracteres de escape ansi, colores...  
 
 (DEBUG)  
 🚧 TODO 🚧 
