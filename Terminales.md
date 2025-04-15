@@ -1591,6 +1591,13 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **invis**     | ESC[8m  | Activar modo Black (Caracteres invisibles) |
 | **smul**      | ESC[4m  | Activar el modo de subrayado |
 | **rmul**      | ESC[24m | Desactivar el modo subrayado |
+| **CURSOR**    |---------|------------------------------|
+| **civis**     | ESC[?25l         | Cursor invisible    |
+| **cnorm**     | ESC[?12l ESC[?25h| Mostrar cursor      |
+| **cvvis**     | ESC[?12;25h      | Cursor muy visible  |
+
+
+
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1619,9 +1626,6 @@ $ tput colors
 * **Capacidades cadena**
   * acsc: Pares de caracteres gráficos alternativos
   * cbt: Tabulación hacia atrás (ESC[Z)  
-  * civis: Hacer que el cursor sea invisible (ESC[?25l)  
-  * cnorm: Hacer que el cursor aparezca normal (ESC[?12l ESC[?25h)
-  * cvvis: Hacer el cursor muy visible (ESC[?12;25h)
   * clear: Borrar la pantalla (ESC[H ESC[2J)
   * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
   * cub: Mover el cursor un carácter a la izquierda (ESC[D)  
