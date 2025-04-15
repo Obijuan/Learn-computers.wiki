@@ -1715,11 +1715,11 @@ Color del fondo
 obijuan@JANEL:~$
 ```
 
+### Control del terminal
 
 (DEBUG)  
 🚧 TODO 🚧 
 
-* Control del terminal
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
 * Conclusiones
