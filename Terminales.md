@@ -1595,9 +1595,16 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **civis**     | ESC[?25l         | Cursor invisible    |
 | **cnorm**     | ESC[?12l ESC[?25h| Mostrar cursor      |
 | **cvvis**     | ESC[?12;25h      | Cursor muy visible  |
-
-
-
+| **cub**       | ESC[D            | Mover el cursor un carácter a la izquierda |  
+| **cub1**      | Ctrl-H           | Mover el cursor un carácter a la izquierda | 
+| **cuf1**      | ESC[C            | Mover el cursor un carácter a la derecha |
+| **cuu1**      | ESC[A            | Mover el cursor un carácter hacia arriba   |  
+| **cud**       | ESC(B            | Mover el cursor un carácter abajo |
+| **cud1**      | '\n'             | Mover el cursor un carácter bajo |
+| **cuf**       | ESC[❎C          | Mover el cursor ❎ caracteres a la derecha |
+| **cuu**       | ESC[❎A          | Mover el cursor ❎ posiciones hacia arriba | 
+| **cup**       | ESC[❎;❎H       | Posicionar el cursor en la <fila>❎ y <columna>❎ dadas |  
+ 
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1628,15 +1635,6 @@ $ tput colors
   * cbt: Tabulación hacia atrás (ESC[Z)  
   * clear: Borrar la pantalla (ESC[H ESC[2J)
   * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
-  * cub: Mover el cursor un carácter a la izquierda (ESC[D)  
-  * cub1: Mover el cursor un carácter a la izquierda (^H)
-  * cud: Mover el cursor un carácter abajo (ESC[B)
-  * cud1: Mover el cursor un carácter bajo ('\n')
-  * cuf: Mover el cursor x caracteres a la derecha (ESC[<x>C)
-  * cuf1: Mover el cursor 1 carácter a la derecha (ESC[C)
-  * cup: Posicionar el cursor en la <fila> y <columna> dadas (ESC[<fila>;<col>H)  
-  * cuu: Mover el cursor x posiciones hacia arriba (ESC[<x>A)  
-  * cuu1: Mover el cursor 1 posición hacia arriba (ESC[A)  
   * dch: Borrar x caracteres (ESC[<x>P)  
   * dch1: Borrar 1 caracter (ESC[P)  
   * dl: Borrar x líneas (ESC[<x>M)  
