@@ -1702,6 +1702,17 @@ obijuan@JANEL:~$
 
 * **Capacidades cadena**
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-18-Linux-tput.png)  
+
+```bash
+obijuan@JANEL:~$ tput bold; echo "Negrita"
+Negrita
+obijuan@JANEL:~$ tput sitm; echo "Cursiva"
+Cursiva
+obijuan@JANEL:~$ tput setab 4; echo "Color del fondo"
+Color del fondo
+obijuan@JANEL:~$
+```
 
 (DEBUG)  
 🚧 TODO 🚧 
