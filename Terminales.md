@@ -1721,6 +1721,8 @@ obijuan@JANEL:~$
 (DEBUG)  
 🚧 TODO 🚧 
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-19-Linux-control-diagrama.svg)  
+
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
 * Conclusiones
