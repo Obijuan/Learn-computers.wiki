@@ -94,6 +94,7 @@
     * [La base de datos terminfo](#la-base-de-datos-terminfo)  
     * [Comando infocmp: Mostrar las propiedades del terminal](#comando-infocmp-mostrar-las-propiedades-del-terminal)  
     * [Comando tput: Observar una propiedad](#comando-tput-observar-una-propiedad)  
+  * [Control del terminal](#control-del-terminal)  
 
 
 # Introducción
@@ -1715,7 +1716,7 @@ Color del fondo
 obijuan@JANEL:~$
 ```
 
-### Control del terminal
+## Control del terminal
 
 (DEBUG)  
 🚧 TODO 🚧 
