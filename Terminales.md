@@ -1604,7 +1604,10 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **cuf**       | ESC[❎C          | Mover el cursor ❎ caracteres a la derecha |
 | **cuu**       | ESC[❎A          | Mover el cursor ❎ posiciones hacia arriba | 
 | **cup**       | ESC[❎;❎H       | Posicionar el cursor en la <fila>❎ y <columna>❎ dadas |  
- 
+| **home**      | ESC[H            | Llevar el cursor a home |
+| **hpa**       | ESC[❎G          | Llevar el cursor a la columna indicada  |
+| **sc**        | ESC 7            | Save cursor: Almacenar la posicion actual del cursor |
+| **rc**        | ESC 8            | Restore Cursor. Llevar el cursor a la posición anteriormente guardada |
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1644,8 +1647,6 @@ $ tput colors
   * el: Borrar hasta el final de la línea (ESC[K)  
   * el1: Borrar hasta el inicio de la línea (ESC[1K)
   * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
-  * home: Llevar el cursor a home (ESC[H)
-  * hpa: Llevar el cursor a la columna indicada (ESC[<col>G)  
   * hts: Set tab (ESC H)  
   * ich: Insertar <x> caracteres (ESC[<x>@)
   * il: Insertar <x> lineas (ESC[<x>L)
@@ -1664,8 +1665,6 @@ $ tput colors
   * nel: New line (ESC E)
   * oc: Inicializar los pares de colores (ESC]104\7)
   * op: Inicialiar el par por defecto (ESC[39;49m)  
-  * sc: Almacenar la posicion actual del cursor (ESC 7)
-  * rc: Restore Cursor. Llevar el cursor a la posición anteriormente salvada (ESC 8)
   * rep: Repetir el caracter <car> <n> veces (<car>ESC[<n>b)  
   * ri: Scroll hacia atrás una línea (ESC M)  
   * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
