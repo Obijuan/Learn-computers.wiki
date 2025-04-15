@@ -1734,6 +1734,7 @@ El dispositivo del terminal tiene **un comportamiento por defecto**, que se pued
 🚧 TODO 🚧 
 
 * Procesado de entrada: eco local... buffer con edición....
+* Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
 * Conclusiones
