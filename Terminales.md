@@ -1697,12 +1697,13 @@ obijuan@JANEL:~$ tput cols
 obijuan@JANEL:~$
 ```
 
-(DEBUG)  
-🚧 TODO 🚧 
+Cuando se usa `tput` con **propiedades de cadena**, estas cadenas se imprimen en la consola, y como son **cadenas de control** con **secuencias de escape**, el propio terminal las interpretará y las ejecutará. Esto permite tener acceso a la modificación de atributos fácilmente
 
-* **Capacidades cadena**
+En este ejemplo se **establecen atributos** y a continuación se imprimem mensajes de texto para ver cómo han variado los atributos. Primero se cambia a **negrita**, luego a **cursiva** y finalmente se **cambia el color del fondo**. Los atributos sólo afectan a la cadena escrita con `echo` porque el prompt emite secuencias ANSI que cambian los colores y reestablecen los atributos
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-18-Linux-tput.png)  
+
+Esta es la salida en **modo texto**:
 
 ```bash
 obijuan@JANEL:~$ tput bold; echo "Negrita"
@@ -1714,11 +1715,11 @@ Color del fondo
 obijuan@JANEL:~$
 ```
 
+
 (DEBUG)  
 🚧 TODO 🚧 
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
-
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
 
