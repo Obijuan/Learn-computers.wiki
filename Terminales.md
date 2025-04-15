@@ -89,6 +89,7 @@
     * [Terminales vituales](#terminales-virtuales)  
     * [Terminales gráficos](#terminales-gr%C3%A1ficos)  
 * [Terminales en Linux](#terminales-en-linux)  
+  * [Terminales de visualización](#terminales-de-visualizaci%C3%B3n)  
 
 
 # Introducción
