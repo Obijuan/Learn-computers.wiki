@@ -1657,6 +1657,12 @@ Este es el resultado al ejecutarlo sobre el terminal de text **tty3**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-15-Linux-infocmp.png)  
 
+### Comando tput: Observar una propiedad
+
+El comando [tput](https://en.wikipedia.org/wiki/Tput) nos permite conocer el valor de una determinada propiedad. Su comportamiento depende del tipo de propiedad. Vamos a ver algunos ejemplos de su uso, en el terminal **xterm-256colors**
+
+Las **propiedades booleanas** se devuelven como **valor de salida** al ejecutar `tput`. Por ello, para observarlas hay que mirar la variable del sistema `$?`
+
 
 
 
@@ -1664,9 +1670,7 @@ Este es el resultado al ejecutarlo sobre el terminal de text **tty3**
 (DEBUG)  
 🚧 TODO 🚧 
 
-Para el caso del terminal xterm-256color, las **capacidades** que tienen son:
 
-Utilizando el comando [tput](https://en.wikipedia.org/wiki/Tput) podemos comprobar las capacidades booleanas. Por ejemplo, si queremos saber si nuestro terminal tiene la capacidad de poder cambiar colores (capacidad ccc) escribimos esto:
 
 ```bash
 $ tput am
