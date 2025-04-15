@@ -1653,6 +1653,13 @@ El comando `infocmp` muestra **todas las propiedades disponibles** para el termi
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-14-Linux-infocmp.svg)  
 
+ESte es el resultado al ejecutarlo sobre el terminal de text **tty3**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-15-Linux-infocmp.png)  
+
+
+
+
 
 (DEBUG)  
 🚧 TODO 🚧 
