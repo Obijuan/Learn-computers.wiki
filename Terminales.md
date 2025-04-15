@@ -91,6 +91,7 @@
 * [Terminales en Linux](#terminales-en-linux)  
   * [Terminales de visualización](#terminales-de-visualizaci%C3%B3n)  
     * [Nombres de los terminales de visualización](#nombres-de-los-terminales-de-visualizaci%C3%B3n)  
+    * [La base de datos terminfo](#la-base-de-datos-terminfo)  
 
 
 # Introducción
