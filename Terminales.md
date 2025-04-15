@@ -92,6 +92,7 @@
   * [Terminales de visualización](#terminales-de-visualizaci%C3%B3n)  
     * [Nombres de los terminales de visualización](#nombres-de-los-terminales-de-visualizaci%C3%B3n)  
     * [La base de datos terminfo](#la-base-de-datos-terminfo)  
+    * [Comando infocmp: Mostrar las propiedades del terminal](#comando-infocmp-mostrar-las-propiedades-del-terminal)  
 
 
 # Introducción
