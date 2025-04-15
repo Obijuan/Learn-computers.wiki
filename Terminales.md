@@ -1574,13 +1574,23 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
 | **it**      | 8     | Número de espacios a los que equivale un TAB |
 | **pairs**   | 65536 | Numero máximo de pares de colores en la pantalla |
 
-* **Propiedades cadena**: Quedan definidas mediante una cadena de caracteres. Estas cadenas típicamente son códigos de control (Ctrl+letra) o secuencias de escape
+* **Propiedades cadena**: Quedan definidas mediante una **cadena de caracteres**. Estas cadenas típicamente son códigos de control (Ctrl+letra) o secuencias de escape. En esta tabla se muestran algunos ejemplos. Los valores son los asignados para el terminal **xterm-256colors**
 
-| Nombre   | Valor   | Descripción |
-|----------|---------|-------------|
-| **bel**  | Ctrl-G  | Código de control para emitir un pitido audible |
-
-
+| Nombre        | Valor   | Descripción |
+|---------------|---------|-------------|
+| **bel**       | Ctrl-G  | Código de control para emitir un pitido audible |
+| **cr**        | '\r'    | Carácter retorno de carro |
+| **ht**        | Ctrl-I  | Carácter de tabulación horizontal |
+| **ATRIBUTOS** |---------| -------------------------- |
+| **blink**     | ESC[m   | Activar atributos de parpadeo |
+| **bold**      | ESC[1m  | Activar atributos de negrita  |
+| **dim**       | ESC[2m  | Activar atributos de baja intensidad |
+| **sitm**      | ESC[3m  | Activar atributo de cursiva |
+| **ritm**      | ESC[23m | Desactivar atributo de cursiva |
+| **rev**       | ESC[7m  | Activar el modo inverso |
+| **invis**     | ESC[8m  | Activar modo Black (Caracteres invisibles) |
+| **smul**      | ESC[4m  | Activar el modo de subrayado |
+| **rmul**      | ESC[24m | Desactivar el modo subrayado |
 
 (DEBUG)  
 🚧 TODO 🚧 
@@ -1608,16 +1618,11 @@ $ tput colors
 ```
 * **Capacidades cadena**
   * acsc: Pares de caracteres gráficos alternativos
-  
-  * blink: Código de control para activar el parpadeo (ESC[m)
-  * bold: Activar negrita (ESC[1m)
-  * dim: Modo de baja intensidad (ESC[2m) 
   * cbt: Tabulación hacia atrás (ESC[Z)  
   * civis: Hacer que el cursor sea invisible (ESC[?25l)  
   * cnorm: Hacer que el cursor aparezca normal (ESC[?12l ESC[?25h)
   * cvvis: Hacer el cursor muy visible (ESC[?12;25h)
   * clear: Borrar la pantalla (ESC[H ESC[2J)
-  * cr: Carácter retorno de carro (\r)
   * csr: Establecer region de scroll (ESC[<top>;<bottom>r)  
   * cub: Mover el cursor un carácter a la izquierda (ESC[D)  
   * cub1: Mover el cursor un carácter a la izquierda (^H)
@@ -1639,7 +1644,6 @@ $ tput colors
   * flash: Parpadeo rápido de la pantalla (ESC[?5h ESC[?5l)
   * home: Llevar el cursor a home (ESC[H)
   * hpa: Llevar el cursor a la columna indicada (ESC[<col>G)  
-  * ht: Tabulador horizontal (^I)
   * hts: Set tab (ESC H)  
   * ich: Insertar <x> caracteres (ESC[<x>@)
   * il: Insertar <x> lineas (ESC[<x>L)
@@ -1647,7 +1651,6 @@ $ tput colors
   * ind: Scroll del texto arriba ('\n')
   * indn: Scroll hacia adelante de <x> lineas (ESC[<x>S)
   * initc: Modificar un color. Asigna a un índice de color (parámetro 1) un valor RBG (parámetros 2, 3 y 4) (ESC]4;<p1>;rgb:<p2>/<p3>/<p4>ESC\) 
-  * invis: Activar modo black: Caracteres invisibles (ESC[8m)   
   * is2: Cadena de inicialización (ESC[!p ESC[?3;4l ESC[4l ESC>)
   * kbs: Tecla de DELETE (backspace) (^?)
   * kcub1: Tecla flecha izquierda (ESC 0D)
@@ -1662,17 +1665,12 @@ $ tput colors
   * sc: Almacenar la posicion actual del cursor (ESC 7)
   * rc: Restore Cursor. Llevar el cursor a la posición anteriormente salvada (ESC 8)
   * rep: Repetir el caracter <car> <n> veces (<car>ESC[<n>b)  
-  * rev: Activar el modo reverso (ESC[7m] 
   * ri: Scroll hacia atrás una línea (ESC M)  
   * rin: Scroll hacia atrás <n> líneas (ESC[<n>T)
-  * sitm: Activar el modo itálica (ESC[3m)
-  * ritm: Terminar el modo italica (ESC[23m])
   * smacs: Activar el modo alternativo de caracteres (ESC(0 )
   * rmacs: Salir del modo de caracteres alternativo (ESC(B)
   * smam: Activar modo márgenes automáticos (ESC[?7h)
   * rmam: Activar márgenes automáticos (ESC[?7l)
-  * smul: Activar el modo de subrayado (ESC[4m)
-  * rmul: Desactivar el modo subrayado (ESC[24m)
   * rs1: Cadena de reinicio (ESC c ESC]104\7)
   * rs2: Cadena de reinicio (ESC[!p ESC[?3;4l ESC[4l ESC\E> )
   * setab: Establecer el color del fondo <bg> (ESC[4<bg>m)  
