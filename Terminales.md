@@ -1828,6 +1828,14 @@ El eco local lo quitamos con el comando `stty -echo`. Una vez ejecutado este com
 
 Para volver a activar el eco local ejecutamos el comando `stty echo` (pero en el pantallazo no aparece el comando porque el eco local está eliminado)
 
+* **Experimento 3**: Configuración el puerto serie
+
+El comando **stty** también se usa para configurar el **puerto serie**. Tenemos que utilizar la opción `-F` y a continuación pasarle el nombre del dispositivo serie a utilizar. En este ejemplo primero vemos la configuración actual. Por defecto está a 9600 baudios. A continuación lo configuramos a **115200** baudios, eliminamos el **eco local** y activamos el **modo raw**
+
+En estas condiciones ejecutamos el comando `cat /dev/ttyUSB1` que nos muestra en la consola todo lo recibido por el puerto serie
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-29-Linux-stty-exp3.png)  
+
 (DEBUG)  
 🚧 TODO 🚧 
 
