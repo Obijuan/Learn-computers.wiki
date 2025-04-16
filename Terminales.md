@@ -1735,9 +1735,23 @@ Analizaremos por separado cada una de las arquitecturas asociadas a la **entrada
 
 ### Arquitectura de la salida
 
+El esquema de la **arquitectura de salida** se muestra en esta figura
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-22-Linux-arq-salida.svg)  
+
+Cuando el programa en ejecución quiere **sacar información textual** por la pantalla, envía los caractares al terminal mediante la escritura en el **dispositivo tty**. Estos caracteres NO se imprimen directamente en la pantalla, sino que se almacenan primero en un **buffer**. Permanecen ahí hasta que se recibe el carácter `\n`. En ese momento el **bloque de caracteres** almacenado se envía a la siguiente etapa
+
+Esta segunda etapa está asociada al **terminal de salida**. Se hace la distinción entre los **caracteres visibles** y los **caracteres de control**. Entre los caracteres de control incluimos las **secuencias de escape**. Si el caráctere es visible, se muestra por la pantalla. Si se trata de secuencias de control, se actúa en consecuencia
+
+Un **ejemplo de secuencia de control** es la recepción de la cadena `ESC[m` que activa el **atributo de parpadeo**, y por tanto los siguientes caracteres visibles que se impriman aparecen parpadeantes
+
+En la pantalla no sólo aparece la información enviada por el **programa**, sino que también se imprimen los caracteres que se están tecleando. PERO llegan directamente a la segunda etapa, gracias al **eco local**. No pasan por el buffer. Y no funcionan como un blqoue finalizado en '\n', sino carácter a carácter
+
+### Arquitectura de la entrada
+
 (DEBUG)  
 🚧 TODO 🚧 
-* Esquema de la arquitectura de salida
+
 
 (DEBUG)  
 🚧 TODO 🚧 
