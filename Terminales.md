@@ -1774,7 +1774,7 @@ En esta **animación** se muestra el funcionamiento
 
 ¿Por que funciona así? Este comportamiento permite **simplificar los programas**. No tienen que preocuparse de gestionar la edición de la entrada por parte del usuario. El usuario escribe comandos y los puede editar. Cuando ya lo tiene listo pulsa enter y ese comando le llega al programa. El programa no se entera de que ha habido una edición
 
-### Control del terminal
+## Control del terminal
 
 (DEBUG)  
 🚧 TODO 🚧 
