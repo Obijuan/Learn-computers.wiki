@@ -1750,7 +1750,7 @@ En la pantalla no sólo aparece la información enviada por el **programa**, sin
 
 En esta **animación** se muestra el funciona de la impresión del mensaje visible **HOLA\n**
 
-(TODO)  
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-23-Linux-arq-salida-anim.gif)  
 
 ### Arquitectura de la entrada
 
