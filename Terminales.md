@@ -1788,15 +1788,27 @@ También lo podemos configurar utilizando el comando [stty](https://manpages.ubu
 
 ### Termios
 
+La **interfaz** para modificar el comportamiento del terminal se denomina [Termios](https://www.man7.org/linux/man-pages/man3/termios.3.html) (TERMinal Input/Output Settings). En Linux se tiene acceso a esta documentación mediante el comando `man termios`
+
+Esta documentación hace referencia a la interfaz **en lenguaje C**, que es el lenguaje del sistema por excelencia, pero por supuesto los mismos conceptos aplican para el restro de lenagujes de programación. En este enlace, por ejemplo, se encuentra la documentación de [Termios para Python]( https://docs.python.org/es/3.13/library/termios.html)
+
+No es el objetivo de este cuaderno ténico entrar en los detalles. Sólo resaltar algunas de las cosas que se pueden lograr con Termios:
+
+* Eliminar el eco local
+* Configurar la entrada en modo **raw** (crudo), para que llegan las teclas como tales, sin procesar
+* Configurar el buffer de entrada para ser transparente, y no esperar a recibir '\n' para realizar el envío. Así nuestros programas tiene acceso carácter a carácter, según escribe el usuario
+* Volcar el buffer de salida (flush)
+* Configurar un timeout para el buffer de entrada. Si no se recibe algún carácter en el tiempo indicado, la lectura finaliza con error
+* Configurar un tamaño mínimo para el buffer de entrada. Si se reciben los elementos indicados, la lectura devuelve el control
+
+### Comando stty
+
 (DEBUG)  
 🚧 TODO 🚧 
 
 
 (DEBUG)  
 🚧 TODO 🚧 
-* Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
-* Termios python: https://docs.python.org/es/3.13/library/termios.html
-* stty
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
 
