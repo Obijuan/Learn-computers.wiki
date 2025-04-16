@@ -99,6 +99,7 @@
     * [Arquitectura de la entrada](#arquitectura-de-la-entrada)  
   * [Control del terminal](#control-del-terminal)   
     * [Termios](#termios)  
+    * [Comando stty](#comando-stty)  
 
 
 # Introducción
