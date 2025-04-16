@@ -1804,6 +1804,10 @@ No es el objetivo de este cuaderno ténico entrar en los detalles. Sólo resalta
 
 ### Comando stty
 
+Desde la **línea de comandos** podemos cambiar el comportamiento del terminal con el comando [stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html)  
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
