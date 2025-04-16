@@ -1737,6 +1737,10 @@ Analizaremos por separado cada una de las arquitecturas asociadas a la **entrada
 
 (DEBUG)  
 🚧 TODO 🚧 
+* Esquema de la arquitectura de salida
+
+(DEBUG)  
+🚧 TODO 🚧 
 * Buffer de entrada: Descripción
 * Buffer de salida: Descripción
 * Procesado de entrada: eco local... buffer con edición....
