@@ -96,6 +96,7 @@
     * [Comando tput: Observar una propiedad](#comando-tput-observar-una-propiedad)  
   * [Arquitectura del Terminal](#arquitectura-del-terminal)  
     * [Arquitectura de la salida](#arquitectura-de-la-salida)  
+    * [Arquitectura de la entrada](#arquitectura-de-la-entrada)  
 
 
 # Introducción
