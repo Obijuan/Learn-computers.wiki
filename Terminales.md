@@ -1836,6 +1836,22 @@ En estas condiciones ejecutamos el comando `cat /dev/ttyUSB1` que nos muestra en
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-29-Linux-stty-exp3.png)  
 
+* **Experimento 4**: Puerto serie: Envío y recepción de datos en serie
+
+En este experimento grabamos en la placa de FPGA Alhambra-II un circuito que simplemente hace eco de todo lo recibido por el puerto serie a la velcodiad de 115200 baudios. Configuramos el dispositivo serie como antes: modo raw y eliminación del eco local. Abrimos un terminal y ejecutamos el comando `cat > /dev/ttyUSB1` para visualizar todo lo que se recibe
+
+Abrimos otro terminal desde el que enviamos cadenas. Estas cadenas llegan a la FPGA, hace eco de ellas, y se reciben en el otro terminal
+
+Para enviar cadenos lo podemos hacer de estas maneras:
+
+* `echo "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje\n". El comando echo añade automáticamente el carácter `\n`
+* `echo -n "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje". El flag `-n` elimina el `\n` final
+* `printf "mensaje"` > /dev/ttyUSB1: Envía la cadena puesta entre comillas. Por defecto sin `\n`
+
+En estos pantallazos se muestra un ejemplo:
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
