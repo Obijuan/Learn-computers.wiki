@@ -1758,13 +1758,24 @@ Este buffer de salida se puede **volcar** a la pantalla en cualquier momento, si
 
 ### Arquitectura de la entrada
 
+Este es el esquema de la **arquitectura de entrda**
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-24-Linux-arq-entrada.svg)  
+
+Los caracteres recibidos del teclado no se envían directamente al programa en ejecución, sino que se procesan primero. Si se trata de caracteres visibles se almacenan en el **buffer de entrada** y NO se envía al programa todavía. Si lo que se recibe es una tecla especial, como por ejemplo **DEL**, se borra el último carácter introducido en el buffer. El **programa** NO se entera que el usuario ha apretado la tecla de borrado
+
+Cuando el usuario aprieta la tecla **ENTER**, el driver del terminal genera el carácter `\n` que hace que el buffer se vacíe, enviando todo su contenido al programa (incluido el carácter '\n')
+
+Además, se hace eco en la pantalla de todo lo que escribe el usuario. Es lo que ya conocemos del **ECO LOCAL**. El progorama NO sabe nada de estos caracteres impresos en la pantalla. Simplemente recibe una cadena finalizada en `\n` cada vez que el usaurio aprieta ENTER
+
+En esta **animación** se muestra el funcionamiento
+
 (DEBUG)  
 🚧 TODO 🚧 
 
 
 (DEBUG)  
 🚧 TODO 🚧 
-* Buffer de entrada: Descripción
 * Procesado de entrada: eco local... buffer con edición....
 * Control del terminal
 * Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
