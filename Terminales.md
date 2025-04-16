@@ -1730,6 +1730,8 @@ El dispositivo del terminal tiene **un comportamiento por defecto**, que se pued
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-21-Linux-control-diagrama.svg)  
 
+Analizaremos por separado cada una de las arquitecturas asociadas a la **entrada** y la **salida**. Una vez más hay que resaltar que **no estamos entrando en profundidad**, sino más bien presentando las **ideas generales** para tener intuición de lo que está ocurriendo
+
 ### Arquitectura de la salida
 
 (DEBUG)  
