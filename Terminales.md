@@ -1806,7 +1806,27 @@ No es el objetivo de este cuaderno ténico entrar en los detalles. Sólo resalta
 
 Desde la **línea de comandos** podemos cambiar el comportamiento del terminal con el comando [stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html)  
 
+Si ejecutamos el comando directamente, devuelve la configuración actual
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-26-Linux-stty.png)  
+
+Nos informa que la velocidad del terminal es de 38400 baudios. Esto es algo heredado del pasado, y parte de la configuración por defecto actual. Pero lógicamente en los terminales de acceso al sistema actuales NO hay comunicación serie
+
+Vamos a hacer algunas pruebas del funcionamiento de **stty**
+
+* **Experimento 1**: Traducir los caracteres en mayúsculas a minúsculas
+
+Si ejecutamos el comando `stty iuclc`, la entrada se configura para convertir TODAS las mayúsculas a minúsculas. Tras su ejecución ya no veremos las mayúsculas en el eco local. Si ejecutamos ahora otra vez `stty`, veremos que aparece la opción que hemos establecido `iuclc`
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-27-Linux-stty-exp1.png)  
+
+* **Experimento 2**: Eliminar el eco local
+
+El eco local lo quitamos con el comando `stty -echo`. Una vez ejecutado este comando, al escribir NO VEREMOS NADA EN EL TEMINAL. Pero al dar al Enter se ejecutará el comando que habíamos tecleado. No aparece en la pantalla porque hemos eliminado el eco local, pero SÍ ESTÁ EN EL BUFFER de entrada
+
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-28-Linux-stty-exp2.png)  
+
+Para volver a activar el eco local ejecutamos el comando `stty echo` (pero en el pantallazo no aparece el comando porque el eco local está eliminado)
 
 (DEBUG)  
 🚧 TODO 🚧 
