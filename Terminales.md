@@ -1748,6 +1748,10 @@ Un **ejemplo de secuencia de control** es la recepción de la cadena `ESC[m` que
 
 En la pantalla no sólo aparece la información enviada por el **programa**, sino que también se imprimen los caracteres que se están tecleando. PERO llegan directamente a la segunda etapa, gracias al **eco local**. No pasan por el buffer. Y no funcionan como un blqoue finalizado en '\n', sino carácter a carácter
 
+En esta **animación** se muestra el funciona de la impresión del mensaje visible **HOLA\n**
+
+(TODO)  
+
 ### Arquitectura de la entrada
 
 (DEBUG)  
