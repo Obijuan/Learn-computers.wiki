@@ -1757,7 +1757,6 @@ En la pantalla no sólo aparece la información enviada por el **programa**, sin
 (DEBUG)  
 🚧 TODO 🚧 
 * Buffer de entrada: Descripción
-* Buffer de salida: Descripción
 * Procesado de entrada: eco local... buffer con edición....
 * Control del terminal
 * Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
