@@ -1770,14 +1770,18 @@ Además, se hace eco en la pantalla de todo lo que escribe el usuario. Es lo que
 
 En esta **animación** se muestra el funcionamiento
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-25-Linux-arq-entrada-anim.gif)  
+
+¿Por que funciona así? Este comportamiento permite **simplificar los programas**. No tienen que preocuparse de gestionar la edición de la entrada por parte del usuario. El usuario escribe comandos y los puede editar. Cuando ya lo tiene listo pulsa enter y ese comando le llega al programa. El programa no se entera de que ha habido una edición
+
+### Control del terminal
+
 (DEBUG)  
 🚧 TODO 🚧 
 
 
 (DEBUG)  
 🚧 TODO 🚧 
-* Procesado de entrada: eco local... buffer con edición....
-* Control del terminal
 * Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
