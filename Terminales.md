@@ -98,6 +98,7 @@
     * [Arquitectura de la salida](#arquitectura-de-la-salida)  
     * [Arquitectura de la entrada](#arquitectura-de-la-entrada)  
   * [Control del terminal](#control-del-terminal)   
+    * [Termios](#termios)  
 
 
 # Introducción
