@@ -95,7 +95,7 @@
     * [Comando infocmp: Mostrar las propiedades del terminal](#comando-infocmp-mostrar-las-propiedades-del-terminal)  
     * [Comando tput: Observar una propiedad](#comando-tput-observar-una-propiedad)  
   * [Arquitectura del Terminal](#arquitectura-del-terminal)  
-    * [Arquitectura de salida](#arquitectura-de-la-salida)  
+    * [Arquitectura de la salida](#arquitectura-de-la-salida)  
 
 
 # Introducción
