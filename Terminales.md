@@ -1716,7 +1716,7 @@ Color del fondo
 obijuan@JANEL:~$
 ```
 
-## Control del terminal
+## Arquitectura del terminal
 
 El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un **teclado** con el que enviamos **caracteres de entrada** al programa que se ejecuta (que puede ser la shell). Este programa genera unos **caracteres de salida** que llegan a la **pantalla** donde se muestran. Este sería el **esquema simplificado**
 
@@ -1737,6 +1737,7 @@ El dispositivo del terminal tiene **un comportamiento por defecto**, que se pued
 * Buffer de entrada: Descripción
 * Buffer de salida: Descripción
 * Procesado de entrada: eco local... buffer con edición....
+* Control del terminal
 * Termios: https://manpages.debian.org/bookworm/manpages-dev/termios.3.en.html  
 * Termios python: https://docs.python.org/es/3.13/library/termios.html
 * stty
