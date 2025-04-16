@@ -1730,6 +1730,8 @@ El dispositivo del terminal tiene **un comportamiento por defecto**, que se pued
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-21-Linux-control-diagrama.svg)  
 
+### Arquitectura de la salida
+
 (DEBUG)  
 🚧 TODO 🚧 
 * Buffer de entrada: Descripción
