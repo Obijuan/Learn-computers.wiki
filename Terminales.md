@@ -1850,6 +1850,24 @@ Para enviar cadenos lo podemos hacer de estas maneras:
 
 En estos pantallazos se muestra un ejemplo:
 
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-30-Linux-stty-exp4.svg)  
+
+```bash
+obijuan@JANEL:~$ stty -F /dev/ttyUSB1 115200 -echo raw
+obijuan@JANEL:~$ cat /dev/ttyUSB1
+
+```
+
+```bash
+echo "Hola" > /dev/ttyUSB1
+echo -n "123" > /dev/ttyUSB1
+printf "456\n" > /dev/ttyUSB1
+printf "Adios!" > /dev/ttyUSB1
+echo "" > /dev/ttyUSB1
+echo "bye!" > /dev/ttyUSB1 
+```
+
+
 
 
 (DEBUG)  
