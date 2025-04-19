@@ -1835,7 +1835,6 @@ Este es el resultado al ejecutarlo sobre el terminal de text **tty3**
 
 ### Comando tput: Observar una propiedad
 
-🚧 (DEBUG) 🚧  
 
 El comando [tput](https://en.wikipedia.org/wiki/Tput) nos permite conocer el valor de una determinada propiedad. Su comportamiento depende del tipo de propiedad. Vamos a ver algunos ejemplos de su uso, en el terminal **xterm-256colors**
 
@@ -1860,7 +1859,9 @@ Comprobamos que la propiedad **ccc** está activa, mientras que la **eo** no lo 
 > [!NOTE]  
 > Se utiliza Lógica inversa. Un 0 significa que la propiedad está activa, y un 1 que NO está activa
 
-Las **propiedades numéricas** imprimen directamente en su valor en la consola. Por ejemplo vamos a comprobar las propiedades **colors** y **cols**
+🚧 (DEBUG) 🚧  
+
+Las **propiedades numéricas** imprimen directamente su valor en la consola. Por ejemplo vamos a comprobar las propiedades **colors** y **cols**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-17-Linux-tput.png)  
 
