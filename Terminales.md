@@ -396,7 +396,7 @@ Las pulsaciones de las teclas son nuestra **acciones de entrada**
 (DEBUG)  
 🚧 TODO 🚧 
 
-Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que transmiten la fuerza del usuario a los **actuadores**, que generan las acciones de salida correspondientes
+Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que transmiten la fuerza del usuario a los **actuadores**, los cuales generan las acciones de salida correspondientes
 
 En este **esquema** se recopilan todas estas ideas:
 
