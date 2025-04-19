@@ -438,6 +438,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * Desplazamiento del cursor
 * Acciones de entrada
 * Acciones de salida
+* Energía mecánica
 
 # Máquina de escribir eléctrica
 
