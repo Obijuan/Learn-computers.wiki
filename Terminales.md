@@ -1253,7 +1253,7 @@ Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ord
 
 🚧 (DEBUG) 🚧  
 
-En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hace que el modem devuelva como respuesta **OK**
+En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hacen que el modem devuelva como respuesta **OK**
 
 En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque hay muchísimos más
 
