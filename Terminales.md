@@ -813,10 +813,6 @@ De manera esquemática el **tubo de rayos catódicos** lo podemos representar co
 
 #### Rasterización
 
-
-(DEBUG)  
-🚧 TODO 🚧
-
 Los **monitores CRT** muestran las imágenes en el CRT mediante un proceso conocido como **rasterización** o [escaneo ráster](https://en-m-wikipedia-org.translate.goog/wiki/Raster_scan?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=rq). El haz de electrones se mueve horizontalmente de izquierda a derecha y vuelve de nuevo a la izquierda. Eso se conoce como un **barrido horizontal**. Su vuelta a la parte izquierda se denomina **retroceso horizontal**
 
 Por otro lado, al finalizar un barrido horizontal el haz avanza hacia la siguiente línea. Así, la pantalla se recorre hacia abajo, línea a línea. Esto se conoce como un **barrido vertical**. Cuando el haz llega a la parte inferior derecha, vuelve a su posición de origen en la essquina superior izquierda. Esto se conoce como **retroceso vertical**
@@ -824,6 +820,9 @@ Por otro lado, al finalizar un barrido horizontal el haz avanza hacia la siguien
 En esta figura se muestra este proceso de **rasterización**:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-12-crt-rasterizacion.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Cuando se produce el retroceso vertical, se ha completado el dibujo de un **fotograma**, que también denominamos **frame**. Este proceso de rasterización se repite continuamente a una frecuencia mayor a **50Hz** para que se produzca la ilusión óptica de la visualización de una imagen en el ojo humano
 
