@@ -1094,6 +1094,8 @@ En esta tabla se **resumen** las secuencias de escape principales. Se utiliza el
 
 # Ordenadores personales como terminales
 
+🚧 (DEBUG) 🚧  
+
 A partir de la familia de **terminales VT100**, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de **monitores** especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los **teclados**. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico grabado de fábrica, que no se puede cambiar
 
 En estas fotos se muestran los terminales [VT220](https://es.wikipedia.org/wiki/VT220) y [VT320](https://es.wikipedia.org/wiki/VT320). Se puede apreciar el gran parecido que tienen a ordenadores personales  
