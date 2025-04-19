@@ -935,9 +935,6 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,3016) se encuentra
 
 En estes terminal ya se empiezan a utilizar muchas señales de control, y por tanto los caracters de control ASCII se **quedan cortos**. Por ello se incluye el **carácter de escape ESC** segudio de un número de 7 bits para (representado por un carácter) para generar más acciones de control. Técnicamente ya no son caracteres de control, sino **secuencias de ESCAPE**
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Estos son los **caracteres de control** implementados
 
 | Código | ID | Descripción |
@@ -973,6 +970,9 @@ Para **borrar** la pantalla hay que hacer 2 operaciones: primero enviar un **HOM
 El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símbolos gráficos (no ASCII) definidos en su **CGROM**. Los códigos asignados son desde el 0x5E al 0x7E. Permite dibujar símbolos como un rectángulo sólido, subíndices, el símbolo de grados, el símbolo de más y menos...
 
 ## VT100
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El [VT100](https://terminals-wiki.org/wiki/index.php/DEC_VT100) lo creó DEC en  1978 y marcó un hito. Se convirtió en un estándard de facto. Los emuladores de terminal actuales son **compatibles** todavía con el VT100
 
