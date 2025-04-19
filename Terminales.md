@@ -1859,8 +1859,6 @@ Comprobamos que la propiedad **ccc** está activa, mientras que la **eo** no lo 
 > [!NOTE]  
 > Se utiliza Lógica inversa. Un 0 significa que la propiedad está activa, y un 1 que NO está activa
 
-🚧 (DEBUG) 🚧  
-
 Las **propiedades numéricas** imprimen directamente su valor en la consola. Por ejemplo vamos a comprobar las propiedades **colors** y **cols**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-17-Linux-tput.png)  
@@ -1894,6 +1892,8 @@ obijuan@JANEL:~$
 ```
 
 ## Arquitectura del terminal
+
+🚧 (DEBUG) 🚧  
 
 El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un **teclado** con el que enviamos **caracteres de entrada** al programa que se ejecuta (que puede ser la shell). Este programa genera unos **caracteres de salida** que llegan a la **pantalla** donde se muestran. Este sería el **esquema simplificado**
 
