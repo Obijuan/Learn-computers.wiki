@@ -439,6 +439,7 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 * Acciones de entrada
 * Acciones de salida
 * Energía mecánica
+* Actuadores
 
 # Máquina de escribir eléctrica
 
