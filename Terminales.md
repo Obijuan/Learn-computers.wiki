@@ -334,9 +334,6 @@ En esta **animación** se muestra el proceso de impresión del **mensaje AA**
 
 ## Retorno de carro y salto de línea
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Los caracteres se van escribiendo de izquierda a derecha, mientras el carro se mueve de derecha a izquierda. Llega un momento en el que los 
 caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en el papel, y por tanto **ya no caben más**. El cursor se encuentra situado en el **extremo derecho** de la línea
 
@@ -355,6 +352,9 @@ Ahora el siguiente carácter se imprime justo debajo del de la línea superior, 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-16-carro.svg)  
 
 ## Escritura de un mensaje
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 El proceso de impresión de mensajes con **caracteres diferentes** es similar. Lo que varía es la **colocación de las palancas**, y su geometría. Pero todas ellas **impactan** en **la posición actual del cursor**. Eso sí, sólo puede impactar una cada vez, o de lo contrario las palancas chocan entre sí y la máquina se bloquea
 
