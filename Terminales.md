@@ -1110,13 +1110,14 @@ Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia
 
 ## Conexión punto punto entre dos ordenadores PC remotos
 
-🚧 (DEBUG) 🚧  
-
 Una de las aplicaciones de los primeros ordenadores personales como **terminales** era la de **conectarse a otros ordenadores remotos**, a través de la **línea telefónica**. Esto ocurría en los 80 años, antes de que **internet** estuviese en los hogares. Supuso un gran avance, ya que permitía a la gente **intercambiar mensajes** y **programas** sin salir de sus casas
 
 El sistema era muy parecido al de los antiguos **teletipos**, pero usando ordenadores PC. Cada ordenador se conecta a un **módem**, y ambos módems establecen la conexión a través de la **línea telefónica**. El **esquema** se muestra en esta figura:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-03-conexion-pto-pto.svg)  
+
+🚧 (DEBUG) 🚧  
+
 
 El proceso era el siguiente. Primero se contactaba por **teléfono** con la persona, que normalmente era **un amigo**. Se trataba de una llamada normal, de **voz**, entre dos personas. El amigo **configuraba** el ordenador en **modo escucha** y colgaba el teléfono. A continuación se realizaba una **segunda llamada**, pero esta era generada directamente por el ordenador. El **PC remoto** descolgaba la llamada y emitía unos pitidos que el modem del **PC local** reconocía y **se establecía la comunicación**
 
