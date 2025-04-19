@@ -2,7 +2,7 @@
 
 # Descripción
 
-Recorrido por la evolución de los **terminales de texto**, desde sus orígenes más **artesanales** hasta su forma actual en los sistemas operativos modernos. Veremos cómo han ido evolucionando los dispositivos y conceptos clave, y cómo, a pesar del paso del tiempo, los terminales siguen siendo herramientas fundamentales para entender y dominar el funcionamiento de los ordenadores
+Viaje por los **terminales de texto**, desde sus orígenes más **artesanales** hasta su forma actual en el sistema operativo **Linux**. Explicaremos cómo han ido evolucionando **los dispositivos** y **conceptos clave** que dieron forma a estas herramientas. Cuando escribimos comandos en un terminal gráfico de Linux, en realidad, muchísimos de las ideas y conceptos usados provienen de **sistemas más antiguos**. Escribimos comandos en el **presente**, pero el **pasado** nos influye mucho más de lo que pensamos
 
 # Contenido
 
