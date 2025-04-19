@@ -764,7 +764,7 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 (DEBUG)  
 🚧 TODO 🚧
 
-2. Las pantallas son **silenciosas**. La presentación de los caracteres en la pantalla no genera ningún sonido. Todo lo contrario con los teletipos, que cada caracter se genera mediante un **golpeo** mecánica contra el papel, lo que produce bastante ruido
+2. Las pantallas son **silenciosas**. La presentación de los caracteres en la pantalla no genera ningún sonido. Todo lo contrario con los teletipos, que cada caracter se genera mediante un **golpeo** contra el papel, lo que produce bastante ruido
 
 3. La **velocidad de impresión** en el monitor es varios órdenes de magnitud **más rápida** que la impresión en papel. Por ello el cuello de botella ya no es la impresión. Puedes mostrar información muy rápidamente
 
