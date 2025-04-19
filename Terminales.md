@@ -218,9 +218,6 @@ Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la
 
 ## Imprimiendo una palabra
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Para imprimir una palabra bastaría con tener los **sellos** de **TODOS** sus caracteres, y realizar la estampación **secuencialmente**, carácter a carácter. Se comienza por el primer carácter, luego se coloca el siguiente a su derecha y así sucesivamente hasta completar la impresión
 
 Por ejemplo, si queremos imprimir el mensaje **HOLA** necesitamos tener **4 sellos**, uno para cada letra
@@ -255,11 +252,20 @@ Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto
 
 ## Conceptos nuevos
 
+* Imprenta
+* Libro
+* Estampación
+* Sello
+* Tampón de tinta
+* Impresión por impacto
 * Impresión de un carácter
 * Impresión de un mensaje
-* Impresión por impacto
 
 # La máquina de escribir
+
+(DEBUG)  
+🚧 TODO 🚧 
+
 
 La [máquina de escribir](https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir) permite **imprimir mensajes** en papel utilizando **caracteres estándares**. La ventaja es que cada carácter se imprime siempre **EXACTAMENTE IGUAL**, y por tanto los mensaje salen siempre iguales. Ya no es necesario que el usuario sepa caligrafía, sino que basta con que apriete **teclas**. Aunque este proceso también es manual, permite **mayor velodiad** de escritura. Sobre todo si el usuario sabe **mecanografía**, y por tanto tiene memorizadas las posiciones de las teclas
 
