@@ -868,10 +868,6 @@ Los píxeles se activan de uno en uno, secuencialmente, según llega la señal d
 
 ## Funcionamiento
 
-(DEBUG)  
-🚧 TODO 🚧
-
-
 El funcionamiento del **videoterminal** es similar al del teletipo. Todos los caracteres que se teclean se envían por la línea serie al computador (TX), y también hacia el propio terminal si está activo el **modo local** (eco local). Los caracteres recibidos desde el computador se procesan primero, para determinar si son **caracteres visibles** o bien **caracteres de control**
 
 Los **caracteres visibles** se almacenan en **la memoria del terminal**, en la dirección de memoria indicada por el **cursor**, secuencialmente, según llegan. Cada vez que se almacena uno se incrementa la dirección del cursor. Esta memoria, en paralelo con la escritura de caracteres, está siendo leido por el **circuito de refresco**. Se comienza por el primer carácter (correspondiente a la esquina superior izquierda) y se lleva a la **CGROM** que es la memoria que contiene los bits que definen a ese carácter. Típicamente cada carácter está definido por una matriz de 5x7 puntos. Lo que se obtiene es la primera línea de ese carácter. Luego se pasa al siguiente, y se obtiene su primer línea. De esta forma se genera la **señal de vídeo** correspondiente a la **primera línea**, completándose **un barrido horizontal**
@@ -879,6 +875,9 @@ Los **caracteres visibles** se almacenan en **la memoria del terminal**, en la d
 El proceso se repite con el resto de líneas de la primera fila de caracteres, y así sucesivamente con todas las filas de caracteres. El proceso se resume en **este esquema**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-17-memoria.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Si lo que se recibe es un **carácter de control**, no se almacena en memoria, sino que se procesa y se actúa en consecuencia. Por ejemplo borrar el carácter, mover el cursor, emitir un pitido, etc...
 
