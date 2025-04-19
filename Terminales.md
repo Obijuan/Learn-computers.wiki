@@ -477,9 +477,6 @@ La salida de cada tecla es ahora un número, de 1 bit. Los bits de todas las tec
 
 ## Impresión de salida
 
-(DEBUG)  
-🚧 TODO 🚧
-
 La **palanca** que mueve el sello con el carácter a imprimir ya no se acciona mecánicamente a partir de la fuerza aplicada a la tecla por el usuario, sino que lo mueve un **un actuador**. Dado que la palanca tiene sólo dos posiciones: reposo e impacto, sólo necesitamos un **bit** para controlar su posición. Cuando el actuador recibe el **bit 0**, la palanca se coloca en **posición de reposo**. Cuando recibe el **bit 1** se mueve a la **posición de impacto** 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-06-palanca.svg)  
@@ -505,6 +502,9 @@ En esta figura se esquematizan todos los **actuadores**, con sus respectivas se�
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-09-actuadores.svg)  
 
 ## Controlador
+
+(DEBUG)  
+🚧 TODO 🚧
 
 En la máquina de escribir no eléctrica, hemos visto cómo la salida está ligada a la entrada a través de mecanismos. Sin embargo, en la eléctrica la asociación entre el **teclado** y la **impresión de caracteres** está determinado por un circuito **controlador**
 
