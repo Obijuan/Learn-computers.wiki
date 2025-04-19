@@ -105,6 +105,10 @@
       * [Experimento 3: Configuración del puerto serie](#experimento-3-configuraci%C3%B3n-el-puerto-serie)  
       * [Experimento 4: Puerto serie: Envío y recepción de datos en serie](#experimento-4-puerto-serie-env%C3%ADo-y-recepci%C3%B3n-de-datos-en-serie)  
 * [Conclusiones](https://github.com/Obijuan/Learn-computers/wiki/Terminales#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+* [Enlaces](#enlaces)  
+
 
 
 # Introducción
@@ -1883,6 +1887,14 @@ obijuan@JANEL:~$ cat /dev/ttyUSB1
 🚧 TODO 🚧 
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Créditos
 
