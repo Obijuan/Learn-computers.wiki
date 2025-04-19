@@ -1124,8 +1124,6 @@ Este comportamiento de conexión punto-punto se logra mediante la utilización d
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-04-conexion-programa-terminal.svg)  
 
-🚧 (DEBUG) 🚧  
-
 Nada más establecerse la comunicación, el sistema se convierta en **un chat**, y ambos usuarios pueden "chatear", cada uno desde su casa. Esto lo vemos actualmente como algo normal, pero por aquél entonces era algo extraordinario, y muy emocionante. Los programas terminales incorporan, además, la posiblidad de **transferir ficheros** entre los ordenadores
 
 Todavía recuerdo con gran emoción y excitación la primeva vez que recibí un fichero remoto, transmitido por un amigo mío, desde su casa, y yo en la mía. Se trataba de un juego muy simple. Una vez concluida la comunicación, ejecuté el fichero, y funcionó perfectamente. Era la primera vez en mi vida que veía con mis propios ojos cómo se transportaban digitalmente los archivos, y ví cómo se abría un mundo totalmente nuevo. Por aquel entonces, con 15 años, decidí estudiar **ingeniería de Telecomunicaciones**
@@ -1138,6 +1136,8 @@ Dos de los **programas de comunicaciones** que solíamos utilizar eran [Télix](
 Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática   
 
 ## Conexión con BBS
+
+🚧 (DEBUG) 🚧  
 
 Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos otra forma de **comunicarnos** y de **intercambiar mensajes** y **programas** entre usuarios: [Las BBS](https://es.wikipedia.org/wiki/Bulletin_Board_System). Una **BBS** es un ordenador que está **conectado permanentemente** a una **línea de teléfono**. Es decir, que es un ordenador que atiende a todas las llamadas recibidas de otros ordenadores. Mientras está atendiendo a una, la línea está ocupada y NO se pueden conectar otros ordenadores
 
