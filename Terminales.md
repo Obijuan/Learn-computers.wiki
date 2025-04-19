@@ -1814,13 +1814,13 @@ Nos informa que la velocidad del terminal es de 38400 baudios. Esto es algo here
 
 Vamos a hacer algunas pruebas del funcionamiento de **stty**
 
-* **Experimento 1**: Traducir los caracteres en mayúsculas a minúsculas
+#### Experimento 1: Traducir los caracteres en mayúsculas a minúsculas
 
 Si ejecutamos el comando `stty iuclc`, la entrada se configura para convertir TODAS las mayúsculas a minúsculas. Tras su ejecución ya no veremos las mayúsculas en el eco local. Si ejecutamos ahora otra vez `stty`, veremos que aparece la opción que hemos establecido `iuclc`
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-27-Linux-stty-exp1.png)  
 
-* **Experimento 2**: Eliminar el eco local
+#### Experimento 2: Eliminar el eco local
 
 El eco local lo quitamos con el comando `stty -echo`. Una vez ejecutado este comando, al escribir NO VEREMOS NADA EN EL TEMINAL. Pero al dar al Enter se ejecutará el comando que habíamos tecleado. No aparece en la pantalla porque hemos eliminado el eco local, pero SÍ ESTÁ EN EL BUFFER de entrada
 
@@ -1828,7 +1828,7 @@ El eco local lo quitamos con el comando `stty -echo`. Una vez ejecutado este com
 
 Para volver a activar el eco local ejecutamos el comando `stty echo` (pero en el pantallazo no aparece el comando porque el eco local está eliminado)
 
-* **Experimento 3**: Configuración el puerto serie
+### Experimento 3: Configuración el puerto serie
 
 El comando **stty** también se usa para configurar el **puerto serie**. Tenemos que utilizar la opción `-F` y a continuación pasarle el nombre del dispositivo serie a utilizar. En este ejemplo primero vemos la configuración actual. Por defecto está a 9600 baudios. A continuación lo configuramos a **115200** baudios, eliminamos el **eco local** y activamos el **modo raw**
 
@@ -1836,7 +1836,7 @@ En estas condiciones ejecutamos el comando `cat /dev/ttyUSB1` que nos muestra en
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-29-Linux-stty-exp3.png)  
 
-* **Experimento 4**: Puerto serie: Envío y recepción de datos en serie
+### Experimento 4: Puerto serie: Envío y recepción de datos en serie
 
 En este experimento grabamos en la placa de FPGA Alhambra-II un circuito que simplemente hace eco de todo lo recibido por el puerto serie a la velcodiad de 115200 baudios. Configuramos el dispositivo serie como antes: modo raw y eliminación del eco local. Abrimos un terminal y ejecutamos el comando `cat > /dev/ttyUSB1` para visualizar todo lo que se recibe
 
