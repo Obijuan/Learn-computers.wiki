@@ -1001,9 +1001,6 @@ El usuario puede **configurar** varios aspecto del terminal. Estos son los más 
 
 ### Caracteres de control
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Estos son los **caracteres de control** implementados
 
 | Código | ID | Descripción |
@@ -1046,7 +1043,7 @@ El VT100 tiene **2 modos** de procesamiento de secuencias de escape, para amplic
 
 El problema es que estas secuencias son **privadas** de DEC, y sólo usadas por DEC. Por ello, el VT100 implementa las nuevas **secuencias de escape ANSI**, que están definidas en los estándares [x3.41-1974](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1974.pdf) y [x3.64-1977](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf)  
 
-En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el símbolo ❎ para denotar un **parámetro numérico**
+En esta tabla se **resumen** las secuencias de escape principales. Se utiliza el símbolo ❎ para denotar un **parámetro numérico**
 
 | Secuencia ANSI  | Descripción |
 |-----------------|-------------|
@@ -1061,6 +1058,9 @@ En esta tabla se **resumen** las secuencias de escape princpales. Se utiliza el 
 |  ESC[❎;...;🔴m | Establecer los atributos |
 
 ## Conceptos nuevos
+
+(DEBUG)  
+🚧 TODO 🚧
 
 * VT (Video terminal)
 * Pantalla de vídeo
