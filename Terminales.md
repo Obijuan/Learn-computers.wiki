@@ -1893,8 +1893,6 @@ obijuan@JANEL:~$
 
 ## Arquitectura del terminal
 
-🚧 (DEBUG) 🚧  
-
 El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un **teclado** con el que enviamos **caracteres de entrada** al programa que se ejecuta (que puede ser la shell). Este programa genera unos **caracteres de salida** que llegan a la **pantalla** donde se muestran. Este sería el **esquema simplificado**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-19-Linux-control-diagrama.svg)  
@@ -1902,6 +1900,8 @@ El **funcionamiento simplificado** del terminal es el que ya conocemos. Hay un *
 Sin embargo esto no es así. Los caracteres que salen del teclado no llegan directamente a nuestro programa, sino que son **procesados** primero por el **driver** del **dispositivo del terminal** (tty). Luego se envían al programa. Y lo mismo en el otro sentido. Los caracteres que salen del programa no llegan directamente a la pantalla, sino que los **filtra** también este driver. El esquema sería como este:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-20-Linux-control-diagrama.svg)  
+
+🚧 (DEBUG) 🚧  
 
 El dispositivo del terminal tiene **un comportamiento por defecto**, que se puede **configurar**. Este modo por defecto recibe el nombre de **modo canónico**. En realidad la unidad mínima de transferencia de información entre consola y programa no son caracteres aislados, sino **bloques de caracteres** que terminan con el carácter `\n`. Los caracteres se van acumulando en dos buffers, uno de entrada y otro de salida. Permanecen ahí hasta que se recibe `\n` y en ese momento envían el **bloque** completo
 
