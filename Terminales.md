@@ -100,6 +100,9 @@
   * [Control del terminal](#control-del-terminal)   
     * [Termios](#termios)  
     * [Comando stty](#comando-stty)  
+      * [Experimento 1: Traducir los caracteres de mayúsculas a minúsculas](#experimento-1-traducir-los-caracteres-en-may%C3%BAsculas-a-min%C3%BAsculas)  
+      * [Experimento 2: Eliminar el eco local](#experimento-2-eliminar-el-eco-local)  
+      * [Experimento 3: Configuración del puerto serie](#experimento-3-configuraci%C3%B3n-el-puerto-serie)  
 
 
 # Introducción
