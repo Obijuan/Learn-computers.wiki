@@ -141,7 +141,7 @@ El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque 
 
 Los **soportes** donde escribir fueron evolucionando hasta llegar al **papel** y la **tinta**. Aquí es donde comenzamos nuestro viaje. El problema a resolver es cómo plasmar **símbolos** y **caracteres** en un papel. Una vez en ese soporte, ya se pueden **almacenar**, **transportar** y **leer**
 
-La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una **pluma** sobre el papel. Necesitamos que la **tinta** se deposite en el papel en los lugares donde nos interese. En esta figura vemos el mensaje impreso **HOLA**, que se ha generado metiendo la pluma en la tinta, presionando la pluma sobre el papél para depositar la tinta y moviendo la pluma para generar las **letras** de este mensaje
+La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una **pluma** sobre el papel. Necesitamos que la **tinta** se deposite en el papel en los lugares donde nos interese. En esta figura vemos el mensaje impreso **HOLA**, que se ha generado metiendo la pluma en la tinta, presionando la pluma sobre el papel para depositar la tinta y moviendo la pluma para generar las **letras** de este mensaje
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
 
