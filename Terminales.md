@@ -1901,8 +1901,6 @@ Sin embargo esto no es así. Los caracteres que salen del teclado no llegan dire
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-20-Linux-control-diagrama.svg)  
 
-🚧 (DEBUG) 🚧  
-
 El dispositivo del terminal tiene **un comportamiento por defecto**, que se puede **configurar**. Este modo por defecto recibe el nombre de **modo canónico**. En realidad la unidad mínima de transferencia de información entre consola y programa no son caracteres aislados, sino **bloques de caracteres** que terminan con el carácter `\n`. Los caracteres se van acumulando en dos buffers, uno de entrada y otro de salida. Permanecen ahí hasta que se recibe `\n` y en ese momento envían el **bloque** completo
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-21-Linux-control-diagrama.svg)  
@@ -1910,6 +1908,8 @@ El dispositivo del terminal tiene **un comportamiento por defecto**, que se pued
 Analizaremos por separado cada una de las arquitecturas asociadas a la **entrada** y la **salida**. Una vez más hay que resaltar que **no estamos entrando en profundidad**, sino más bien presentando las **ideas generales** para tener intuición de lo que está ocurriendo
 
 ### Arquitectura de la salida
+
+🚧 (DEBUG) 🚧  
 
 El esquema de la **arquitectura de salida** se muestra en esta figura
 
