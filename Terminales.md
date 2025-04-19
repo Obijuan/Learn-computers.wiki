@@ -353,9 +353,6 @@ Ahora el siguiente carácter se imprime justo debajo del de la línea superior, 
 
 ## Escritura de un mensaje
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 El proceso de impresión de mensajes con **caracteres diferentes** es similar. Lo que varía es la **colocación de las palancas**, y su geometría. Pero todas ellas **impactan** en **la posición actual del cursor**. Eso sí, sólo puede impactar una cada vez, o de lo contrario las palancas chocan entre sí y la máquina se bloquea
 
 Las palancas se sitúan a una **distancia radial fija** del cursor, todas con el mismo centro. En este dibujo simplificado se han añadido **4 palancas** (que no están a escala) con las letras `H`, `O`, `L` y `A`. Cada una está asociada a una tecla, y su colocación en la posición de reposo es indiferente. Lo importante es que cuando el usuario aprieta la tecla, la palanca correspondiente a ella impacta en el papel
@@ -375,6 +372,9 @@ En esta **animación** se muestra la impresión del mensaje "HOLA"
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-20-HOLA.gif)  
 
 ### Esquema de impresión
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Si nos fijamos sólo en la **salida de la máquina**, sin entrar en los detalles de los mecanismos, lo que vemos es un **cursor fijo** que señala el hueco donde se va a **imprimir** el siguiente carácter. Al apretar una tecla se imprime el carácter en esta posición y **se mueve el papel hacia la izquierda**. Estos pasos los resumimos en la siguiente figura
 
