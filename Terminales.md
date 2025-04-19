@@ -610,7 +610,7 @@ Actualmente todos los computadores y dispositivos del mundo utilizan el [código
 🚧 TODO 🚧
 
 
-Los primeros **32 caracteres** (con códigos del 0 al 31) son **caracters de control**, mientras que el resto son **caracteres visibles** (del 32 al 127). En esta tabla se muestra la **tabla ASCII**
+Los primeros **32 caracteres** (con códigos del 0 al 31) son **caracteres de control**, mientras que el resto son **caracteres visibles** (del 32 al 127). En esta tabla se muestra la **tabla ASCII**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-08-ASCII.svg)  
 
