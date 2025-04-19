@@ -186,9 +186,6 @@ Pero en esta sesión NO estamos interesados en la imprenta ni la reproducción m
 
 ## Mecanismo
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 El **mecanismo de estampación** es similar al de los [Sellos](https://es.wikipedia.org/wiki/Sello). Los sellos son unas superficies (normalmente de goma) que tienen en relieve el carácter, símbolo o dibujos que queremos **estampar** en un papel. El sello se moja en **tinta** y se estampa en el **papel**. La transferencia de tinta entre el sello y el papel se hace mediante **presión**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-04-sello-01.svg)  
@@ -198,6 +195,9 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-05-sello-02.png) 
 
 ## Imprimiendo un carácter
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 En el caso de la imprenta se utilizan **planchas** grandes, que imprimen una **página completa**. Sin embargo nosotros no estamos interesados en eso, sino en el **estampado individual** de cada carácter. Lo denominamos **impresión de un carácter**
 
