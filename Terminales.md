@@ -1203,8 +1203,6 @@ En los **ordenadores actuales** sólo hay **conectores USB**, por lo que hay que
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-14-USB-Serie.svg)  
 
-🚧 (DEBUG) 🚧  
-
 La mayoría de sistemas empotrados que conectamos al ordenador (arduinos, fpgas, raspberries...) se conectan por USB, pero en su interior lleva este chip que realiza la conversión. Uno de los chips USB-serie más extendidos es el **FT232R**
 
 También existen **cables USB-serie** que por un lado llevan el conector USB macho y por el otro un conector de pines hembra. Uno muy utilizado es el **FTDI TTL-232R-5V**
@@ -1214,6 +1212,9 @@ También existen **cables USB-serie** que por un lado llevan el conector USB mac
 Puedes encontrar más información sobre este cable en el cuaderno técnico: [Skycube 1.0: Cable de descarga FTDI](http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI)  
 
 ### Conexión a Modems
+
+
+🚧 (DEBUG) 🚧  
 
 Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierte una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital. Lo que logramos con esto es acceder desde un **ordenador local** (que hace de terminal) a un **ordenador remoto**
 
