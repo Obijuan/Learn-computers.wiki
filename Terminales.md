@@ -840,9 +840,6 @@ Para tener un poco más de intuición sobre cómo funcionan estas señales, vamo
  🔴 🔴  
 ```
 
-(DEBUG)  
-🚧 TODO 🚧
-
 En esta figura se muestra el **valor de todas las señales**. Todas ellas son **digitales**: lo que se envían son 2 valores de tensión diferentes que representan los bits 0 y 1. El valor de los 8 píxeles se envía en serie a través de la señal de vídeo. Primero el valor de los 4 píxeles de la primera línea, y luego los 4 de la segunda. Cada vez que se termina una línea, se activa la señal HSYNC. Cuando se termina de enviar la segunda línea, se activan HSYNC y VSYNC, y se vuelve a comenzar. La señal de **VSYNC** es la que delimita la imagen actual, también llamado **frame** (fotograma)
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-14-crt-senales.svg)  
@@ -852,6 +849,9 @@ Esta señal de vídeo se envía continuamente al CRT, en un proceso que se denom
 Si quieres aprender más sobre los circuitos implicados en el control de las pantallas, puedes consultar [el Cuaderno Técnico 20][12] y el [Cuaderno técnico][13] de FPGAs Libres
 
 ### Monitores LCD
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Los **monitores modernos** ya no se basan en el Tubo de Rayos catódicos, y por ello ocupan mucho menos espacio: son **planos**. PERO, aunque no tengan CRT, la **señales de vídeo** y la terminología es la misma que para los monitores de CRT. Seguimos hablando de **señales de sintronización vertical** y **horizontal**, **refresco**, **rasterización**, etc...
 
