@@ -1909,8 +1909,6 @@ Analizaremos por separado cada una de las arquitecturas asociadas a la **entrada
 
 ### Arquitectura de la salida
 
-🚧 (DEBUG) 🚧  
-
 El esquema de la **arquitectura de salida** se muestra en esta figura
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-22-Linux-arq-salida.svg)  
@@ -1926,6 +1924,8 @@ En la pantalla no sólo aparece la información enviada por el **programa**, sin
 En esta **animación** se muestra el funciona de la impresión del mensaje visible **HOLA\n**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-23-Linux-arq-salida-anim.gif)  
+
+🚧 (DEBUG) 🚧  
 
 ¿Y por qué este comportamiento? Para **optimizar**. El **rendimiento** de las aplicaciones **es mucho mayor** si se hace de esta manera, que no imprimiendo los caracteres en la consola según se reciben
 
