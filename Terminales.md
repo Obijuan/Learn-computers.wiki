@@ -876,9 +876,6 @@ El proceso se repite con el resto de líneas de la primera fila de caracteres, y
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-17-memoria.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Si lo que se recibe es un **carácter de control**, no se almacena en memoria, sino que se procesa y se actúa en consecuencia. Por ejemplo borrar el carácter, mover el cursor, emitir un pitido, etc...
 
 La **CGROM** es la memoria donde están almacenados **los píxeles** que componen cada uno de los caracteres. Por ejemplo, el Carácter 'A' de 5x7 píxeles estaría almacenado en esta memoria de la siguiente manera:
@@ -888,6 +885,10 @@ La **CGROM** es la memoria donde están almacenados **los píxeles** que compone
 En las siguientes secciones vamos a ver algunos de los **videterminales** más usados
 
 ## VT05
+
+(DEBUG)  
+🚧 TODO 🚧
+
 
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
