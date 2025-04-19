@@ -1551,8 +1551,6 @@ Terminal serie que viene integrado en el paquete python **pyserial**
 
 # Terminales emulados
 
-🚧 (DEBUG) 🚧  
-
 Ya estamos llegando a los **Terminales modernos**. Hemos visto que originalmente un terminal era un **dispositivo físico** usado para comunicarse con un **ordenador remoto**, a través de un cable. Con la llegada de los **ordenadores personales**, el teclado y la pantalla se usan para enviar comandos al propio ordenador local, y comunicarse directamenten con el **sistema operativo**. El ordenador remoto y el terminal local se funden en un único dispositivo
 
 El **teclado** y la **pantalla** pasan a llamarse **la consola**. Tenemos la consola de entrada (teclado) y la consola de salida (pantalla). Esta consola se comunica directamente con el sistema operativo. Al arrancar el ordenador, se ejecuta un programa llamado **shell** que es el que permite que introduzcamos **comandos para dialogar** con el **sistema operativo**, y poder así acceder a los **ficheros** para crearlos, modificarlos y ejecutar otros programas
@@ -1560,6 +1558,8 @@ El **teclado** y la **pantalla** pasan a llamarse **la consola**. Tenemos la con
 Ya no hay puerto serie ni comunicación remota, sino que la **shell** está conectada directametne a la **consola**. Esta pantalla donde nos comunicamos con el sistema operativo es **la nueva terminal**, que solemos llamar **la línea de comandos**. Se trata de [un terminal emulado](https://es.wikipedia.org/wiki/Emulador_de_terminal), en el que la comunicación entre el usuario y el programa se hacen por software: lo que teclea el usuario se envía a la shell, y los mensajes de salida de la shell se muestran en la pantalla
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-01-diagrama.svg)  
+
+🚧 (DEBUG) 🚧  
 
 Desde la shell se **ejecutan programas**. Al hacerlo la shell **pasa el control al programa** y la **consola** se conecta ahora a este nuevo programa, para que el usuario puedo **interaccionar** con él. Al salir del programa la shell **retoma el control** de la consola
 
