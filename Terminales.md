@@ -1143,8 +1143,6 @@ Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos ot
 
 La persona encargada de la **gestión de la BBS** se denomina [Sysop](https://es.wikipedia.org/wiki/Sysop) (SYStem OPerator)
 
-🚧 (DEBUG) 🚧  
-
 Cuando un usuario se conecta a una BBS puede realizar diferentes **actividades** como leer sus **correos** personales, dejados en la misma BBS por otros usuarios que se han conectado anteriormente, acceder a los **foros** o entrar en la **zona de descargas** para bajarse programas. También se tiene la posiblidad de **chatear con el Sysop**
 
 Las **velocidades** típicas de conexión son de **1200** ó **2400 baudios**
@@ -1156,6 +1154,8 @@ El usuario se conecta a la BBS utilizando un **software de comunicaciones**, com
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-07-conexion-pc-bbs.svg)  
 
 ## Conexiones serie a dispositivos
+
+🚧 (DEBUG) 🚧  
 
 Actualmente una de las aplicaciones de los ordenadores personales es la de **comunicarse** con **dispositivos externos**, que típicamente están implementados con **procesadores**. Es decir, que son también **ordenadores**. Mediante la **comunicación serie** podemos enviar **comandos** a los dispositivos conectados, y leer información en ellos. Mediante los **terminales serie** convertimos el ordenador en un **terminal lógico** para comunicarse con ellos
 
