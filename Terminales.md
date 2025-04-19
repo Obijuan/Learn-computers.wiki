@@ -1949,8 +1949,6 @@ En esta **animación** se muestra el funcionamiento
 
 ## Control del terminal
 
-🚧 (DEBUG) 🚧  
-
 El funcionamiento normal del Terminal, el que hemos visto con los **buffers** en los apartados anteriores, se denomina **modo canónico**. Es el comportamiento por defecto
 
 Sin embargo este comportamiento se puede cambiar. Lo podemos configurar. Por ejemplo para eliminar el **eco local**. O para eliminar el buffer de entrada y permitir que los caracteres lleguen directamente a nuestro programa, sin tener que apretar la tecla **ENTER**
@@ -1960,6 +1958,8 @@ Este comportamiento lo podemos configurar mediante **llamadas al sistema operati
 También lo podemos configurar utilizando el comando [stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html), que acepta unos parámetros y realiza estas llamadas al sistema para configurar el comportamiento del terminal
 
 ### Termios
+
+🚧 (DEBUG) 🚧  
 
 La **interfaz** para modificar el comportamiento del terminal se denomina [Termios](https://www.man7.org/linux/man-pages/man3/termios.3.html) (TERMinal Input/Output Settings). En Linux se tiene acceso a esta documentación mediante el comando `man termios`
 
