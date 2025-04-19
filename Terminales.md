@@ -1696,8 +1696,6 @@ Para poder **emular** por software los terminales físicos necesitamos primero *
 
 ### Nombres de los terminales de visualización
 
-🚧 (DEBUG) 🚧  
-
 En esta **base de datos de terminales de visualización**, se asigna un **nombre** a cada uno. El nombre del terminal que estamos utilizando está disponible en la **variable de entorno TERM**
 
 Para leer este nombre utilizamos el comando `echo $TERM`. Si estamos en una máquina Ubuntu 24.04 y hemos abierto un terminal gráfico su nombre será **xterm-256color**. Este nombre indica que estamos en un **terminal gráfico** a color, con un total de 256 colores. Por supuesto que este terminal de visualización tiene muchas más propiedades
@@ -1725,6 +1723,8 @@ ansi, cons25, cygwin, dumb, Eterm, hurd, **linux**, mach,  mach-bold,  mach-colo
 Se han **resaltado en negrita** algunos de los terminales que ya conocemos
 
 ### La base de datos terminfo
+
+🚧 (DEBUG) 🚧  
 
 La base de datos [terminfo](https://en.wikipedia.org/wiki/Terminfo) se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**. Los ficheros con la información de los terminales están **compilados** y están en **binario** por lo que NO los podremos ver con el comando `cat`
 
