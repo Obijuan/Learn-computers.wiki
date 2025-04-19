@@ -1931,8 +1931,6 @@ Este buffer de salida se puede **volcar** a la pantalla en cualquier momento, si
 
 ### Arquitectura de la entrada
 
-🚧 (DEBUG) 🚧  
-
 Este es el esquema de la **arquitectura de entrda**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-24-Linux-arq-entrada.svg)  
@@ -1950,6 +1948,8 @@ En esta **animación** se muestra el funcionamiento
 ¿Por que funciona así? Este comportamiento permite **simplificar los programas**. No tienen que preocuparse de gestionar la edición de la entrada por parte del usuario. El usuario escribe comandos y los puede editar. Cuando ya lo tiene listo pulsa enter y ese comando le llega al programa. El programa no se entera de que ha habido una edición
 
 ## Control del terminal
+
+🚧 (DEBUG) 🚧  
 
 El funcionamiento normal del Terminal, el que hemos visto con los **buffers** en los apartados anteriores, se denomina **modo canónico**. Es el comportamiento por defecto
 
