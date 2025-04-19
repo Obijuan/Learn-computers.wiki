@@ -1641,8 +1641,6 @@ El usuario puede en cualquier momento **pasar un terminal virtual a otro**. Es c
 
 ### Terminales gráficos
 
-🚧 (DEBUG) 🚧  
-
 Ya estamos llegando al **final** de nuestra historia. Los **sistemas modernos** son **gráficos**. No sólo se muestra texto, sino también imágenes, dibujos, colores... Para interactual con el ordenador además del **teclado**, tenemos otros dispositivos como **ratones** o **pantallas táctiles**
 
 En esta foto vemos el sistema que tengo actualmente en mi portátil, un **Linux Ubuntu 24.04**. Esto es lo que aparece al **terminar el arranque**
@@ -1659,7 +1657,34 @@ Cuando uno de estos terminales está activo, decimos que tiene el **foco**, y po
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-12-Linux-terminal-grafico.png)  
 
+## Conceptos nuevos
+
+* Sistema operativo
+* Shell
+* Línea de comandos
+* MS-DOS
+* Sistema operativo monousuario
+* Prompt
+* BASIC
+* Linux
+* Unix
+* tty1
+* Login
+* Password
+* Sistema operativo Multiusuario
+* Terminal virtual
+* Sistema operativo Multitarea
+* Proceso
+* Sesión
+* Terminal gráfico
+* Ratón
+* Pantalla táctil
+* Escritorio gráfico
+* Xterm
+
 # Terminales en Linux
+
+🚧 (DEBUG) 🚧  
 
 Terminamos este **cuaderno técnico** profundizando un poco más sobre **los terminales en Linux**. Estudiaremos algunos de los comandos que nos permiten obtener **información** sobre ellos, así como **cambiar parámetros** de su **configuración**
 
