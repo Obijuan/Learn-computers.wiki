@@ -1959,8 +1959,6 @@ También lo podemos configurar utilizando el comando [stty](https://manpages.ubu
 
 ### Termios
 
-🚧 (DEBUG) 🚧  
-
 La **interfaz** para modificar el comportamiento del terminal se denomina [Termios](https://www.man7.org/linux/man-pages/man3/termios.3.html) (TERMinal Input/Output Settings). En Linux se tiene acceso a esta documentación mediante el comando `man termios`
 
 Esta documentación hace referencia a la interfaz **en lenguaje C**, que es el lenguaje del sistema por excelencia, pero por supuesto los mismos conceptos aplican para el restro de lenagujes de programación. En este enlace, por ejemplo, se encuentra la documentación de [Termios para Python]( https://docs.python.org/es/3.13/library/termios.html)
@@ -1975,6 +1973,8 @@ No es el objetivo de este cuaderno ténico entrar en los detalles. Sólo resalta
 * Configurar un tamaño mínimo para el buffer de entrada. Si se reciben los elementos indicados, la lectura devuelve el control
 
 ### Comando stty
+
+🚧 (DEBUG) 🚧  
 
 Desde la **línea de comandos** podemos cambiar el comportamiento del terminal con el comando [stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html)  
 
