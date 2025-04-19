@@ -196,9 +196,6 @@ En esta foto vemos más detalles. Observamos que el sello está en relieve: hay 
 
 ## Imprimiendo un carácter
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 En el caso de la imprenta se utilizan **planchas** grandes, que imprimen una **página completa**. Sin embargo nosotros no estamos interesados en eso, sino en el **estampado individual** de cada carácter. Lo denominamos **impresión de un carácter**
 
 Para imprimir un único carácter, como por ejemplo la letra **L**, lo primero que necesitamos es crear un **sello** para esa letra. Está formado por el propio sello, que está en relieve y un **mango** para ejercer la presión y realizar la impresión
@@ -219,6 +216,9 @@ En estas imágenes se muestra el **proceso de impresión**:
 Este proceso lo podemos repetir cuantas veces queramos, para imprimir siempre la misma letra **L** sobre el papel, en posiciones diferentes
 
 ## Imprimiendo una palabra
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Para imprimir una palabra bastaría con tener los **sellos** de **TODOS** sus caracteres, y realizar la estampación **secuencialmente**, carácter a carácter. Se comienza por el primer carácter, luego se coloca el siguiente a su derecha y así sucesivamente hasta completar la impresión
 
