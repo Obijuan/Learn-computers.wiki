@@ -664,7 +664,7 @@ Estos son el resto de código de control, que se están **en deshuso**
 🚧 TODO 🚧
 
 
-Los caracteres visibles son los que tienen una representación gráfico, y son por tanto los que **se imprimen** en el papel. El carácter espacio (SP), también llamado blanco, es una excepción: no se imprime nada, pero también se considera un **carácter visible**
+Los caracteres visibles son los que tienen una representación gráfica, y son por tanto los que **se imprimen** en el papel. El carácter espacio (SP), también llamado blanco, es una excepción: no se imprime nada, pero también se considera un **carácter visible**
 
 Si nos fijamos en la tabla ascii presentada en el apartado anterior, vemos que está formada por **8 líneas** de 16 caracteres cada una. Las dos primeras líneas son los **caracteres de control**, mientras que el resto de líneas son los visibles. A nivel de bit lo distinguimos muy fácilmente observando los 2 bits de mayor peso (del código de 7 bits). Si están ambos a **0** entonces es un carácter de control
 
