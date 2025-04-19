@@ -1269,13 +1269,13 @@ Los **comandos AT** están **estandarizados**. Se puede encontrar más informaci
 
 #### Comunicaciones con el Modem
 
-🚧 (DEBUG) 🚧  
-
 La comunicación con el modem la hacemos usando un **programa de terminal serie** (ver apartado siguiente) que envía al modem todo lo que tecleamos y nos muestra en pantalla las respuestas del módem. Al arrancarlo estamos en **modo normal**. Escribimos comandos AT para configuarlo y para realizar la llamada al ordenador remoto. En cuanto se establece la conexión el modem envía la respuesta **CONNECT** y pasa automáticamente al **modo online**. ¡¡Ya podemos interactuar con el ordenador remoto!!
 
 La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese momento el modem pasa al modo normal de nuevo
 
 ### Conexión con sistemas empotrados
+
+🚧 (DEBUG) 🚧  
 
 Otra de las aplicaciones de los **PCs como terminales** es la de comunicarse con [Sistemas empotrados](https://es.wikipedia.org/wiki/Sistema_embebido). Se trata de placas que incorporan típicamente un [Microcontrolador](https://es.wikipedia.org/wiki/Microcontrolador). Los microcontroladores son **procesadores** que disponen de **periféricos** integrados. Son pequeños ordenadores. Todos ellos siempre incluyen una unidad para **comunicaciones serie asíncronas**. Esta es la forma más básica de comunicación, además de ser fiable y consumir pocos recursos hardware. Recibe diversos nombres según el microntrolador, como **SCI** (Serial communication interface) o **UART** (Universal Asynchronous Receiver Transmiter)  
 
