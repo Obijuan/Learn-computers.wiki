@@ -1724,8 +1724,6 @@ Se han **resaltado en negrita** algunos de los terminales que ya conocemos
 
 ### La base de datos terminfo
 
-🚧 (DEBUG) 🚧  
-
 La base de datos [terminfo](https://en.wikipedia.org/wiki/Terminfo) se encuentra en el directorio **/usr/share/terminfo/**. Navegando por ese directorio veremos los nombres de **todos los terminales de visualización disponibles**. Los ficheros con la información de los terminales están **compilados** y están en **binario** por lo que NO los podremos ver con el comando `cat`
 
 Terminfo es una base de datos un poco enrevesada. La documentación para entenderla es larga y muy tediosa de leer. En esta sección NO haremos una revisión exhaustiva sino más bien presentaremos las **ideas generales** para entenderla. Se pueden encontrar TODOS LOS DETALLES EN SU [página de manual](https://man7.org/linux/man-pages/man5/terminfo.5.html)  
@@ -1826,6 +1824,8 @@ Cada **terminal** tiene sus propias propiedades, como por ejemplo el número tot
  
 
 ### Comando infocmp: Mostrar las propiedades del terminal
+
+🚧 (DEBUG) 🚧  
 
 El comando `infocmp` muestra **todas las propiedades disponibles** para el terminal por defecto. Lo que hace es leer la base de datos de **terminfo** y la decodifica. Su salida, no obstante, sigue siendo bastante crítica y complicada de descifrar. Aquí vemos un ejemplo en **Ubuntu 24.04**:
 
