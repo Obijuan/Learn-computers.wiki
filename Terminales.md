@@ -453,9 +453,6 @@ Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes
 
 ## Teclado de entrada
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El teclado de la máquina de escribir eléctrica se comporta de **manera similar** a la tradicional: Cuando el usuario aprieta una tecla, se realiza la impresión del carácter en el papel, y el carro se mueve un carácter a la izquierda para que el cursor apunte a la siguiente posición, sin embargo ahora la **fuerza** de presión ejercida por el usuario NO se transmite mecánicamente, sino **eléctricamente**
 
 Cada tecla funciona igual que los **interruptores eléctricos**. Al pulsarla se **cierra un circuito** y se obtiene una **tensión** en un **cable de entrada** (indicado como **In** en la figura). Al dejar de apretar la tecla, esta vuelve a su posición original gracias a un **muelle** de recuperación, lo que provoca que el circuito se abra y la tensión del cable de entrada cambie. El resultado es que la pulsación de la tecla provoca **un pulso eléctrico** en el cable
@@ -479,6 +476,9 @@ La salida de cada tecla es ahora un número, de 1 bit. Los bits de todas las tec
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-05-teclado.svg)  
 
 ## Impresión de salida
+
+(DEBUG)  
+🚧 TODO 🚧
 
 La **palanca** que mueve el sello con el carácter a imprimir ya no se acciona mecánicamente a partir de la fuerza aplicada a la tecla por el usuario, sino que lo mueve un **un actuador**. Dado que la palanca tiene sólo dos posiciones: reposo e impacto, sólo necesitamos un **bit** para controlar su posición. Cuando el actuador recibe el **bit 0**, la palanca se coloca en **posición de reposo**. Cuando recibe el **bit 1** se mueve a la **posición de impacto** 
 
