@@ -2111,6 +2111,30 @@ Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos
 
 # Enlaces:
 
+* [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))
+* [Códice](https://es.wikipedia.org/wiki/C%C3%B3dice)
+* [Caligrafía](https://es.wikipedia.org/wiki/Caligraf%C3%ADa)  
+* [La imprenta](https://es.wikipedia.org/wiki/Imprenta)  
+* [Sellos](https://es.wikipedia.org/wiki/Sello)  
+* [Máquina de escribir](https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir) 
+* [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores) 
+* [Teletipos](https://es.wikipedia.org/wiki/Teletipo) 
+* [Papel continuo](https://es.wikipedia.org/wiki/Papel_continuo)  
+* [Código ASCII](https://es.wikipedia.org/wiki/ASCII)  
+* [Teletipo AS-33](Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores)  
+* [PDP-8](https://es.wikipedia.org/wiki/PDP-8)  
+* [PDP-11](https://es.wikipedia.org/wiki/PDP-11)  
+* [Terminales DECwrite](https://en.wikipedia.org/wiki/DECwriter)  
+* [Empresa DEC](https://es.wikipedia.org/wiki/Digital_Equipment_Corporation)  
+* [Tubo de rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos)  
+* [Rasterización](https://en-m-wikipedia-org.translate.goog/wiki/Raster_scan?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=rq)  
+* [Cuaderno Técnico 20: Pantallas de vídeo. Fundamentos. Display de 1x4 LEDs](Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores)  
+* [Pantallas de video. Fundamentos. Matriz de 4x4 LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/Pantallas-de-video.-Fundamentos.-Matriz-de-4x4-LEDs)  
+* [VT05](https://en.wikipedia.org/wiki/VT05) 
+* [Wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05)  
+* [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
+
+
 * [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 * Terminal (wikipedia): https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica) 
 * Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
