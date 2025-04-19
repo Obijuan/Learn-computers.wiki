@@ -886,10 +886,6 @@ En las siguientes secciones vamos a ver algunos de los **videterminales** más u
 
 ## VT05
 
-(DEBUG)  
-🚧 TODO 🚧
-
-
 El [VT05](https://en.wikipedia.org/wiki/VT05) (1975) fue el primer terminal de video **alfanumérico** de DEC que se popularizó y sirvió como precursor de la famosa **serie VT100**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-02-vt05.jpg)  
@@ -924,6 +920,10 @@ Estos son los **caracteres de control** implementados
 | 0x1F   | EOS  |        | Borrar desde el cursor hasta la última linea |
 
 ## VT52
+
+(DEBUG)  
+🚧 TODO 🚧
+
 
 El [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52) (1977) fue otro modelo muy popular de DEC, de la **serie VT5x**
 
