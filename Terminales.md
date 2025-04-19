@@ -116,8 +116,10 @@ Viaje por los **terminales de texto**, desde sus orígenes más **artesanales** 
 * [Enlaces](#enlaces)  
 
 
-
 # Introducción
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica))  son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente las interfaces con los computadores son gráficas, sin embargo nos centraremos sólo en las **interfaces de texto**, y por tanto veremos los **terminales de texto**, que son los clásicos
 
@@ -1889,12 +1891,13 @@ obijuan@JANEL:~$ cat /dev/ttyUSB1
 
 # Conclusiones
 
-(DEBUG)  
-🚧 TODO 🚧 
-* Conclusiones
-  * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
+Al escribir un **comando linux** en el **terminal gráfico** estamos invocando ideas y conceptos **pasados**. Ese terminal gráfico está imitando las **pantallas de texto**, que nos muestran información en forma de **vídeo**, y que a su vez están imitando el **papel** en blanco donde imprimían los **teletipos**
 
-En conclusión, la evolución de los terminales refleja la transformación profunda de las interfaces de comunicación entre humanos y máquinas, desde sistemas puramente mecánicos hasta entornos digitales sofisticados. Comprender esta trayectoria no solo permite valorar los avances tecnológicos, sino también reconocer la lógica que aún subyace en muchas herramientas modernas. Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos contextos técnicos y profesionales, y conocer su funcionamiento nos conecta con los principios esenciales de la computación. Esta mirada histórica ofrece una base sólida para adentrarse en el uso eficiente y consciente de las tecnologías actuales.
+Los **teletipos**, a su vez, heredan los conceptos de la **máquina de escribir eléctrica**, que es una evolución de la **máquina de escribir manual**. La técnica para imprimir está basada en la **estampación de caracteres**, que fue inventada con la imprenta, y que evolucionó a partir de las letras manuscritas
+
+Conceptos como **tinta** se siguen utilizando hoy en día en los terminales para especificar el color de los caracteres. Otros conceptos, como **retorno de carro** provienen de la máquina de escribir
+
+Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos contextos técnicos y profesionales, y conocer su funcionamiento nos conecta con los principios esenciales de la computación. Escribimos comandos en el **presente**, estamos influídos por el **pasado** mucho más de lo que pensamos
 
 # Autor
 
