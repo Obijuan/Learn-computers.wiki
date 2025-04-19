@@ -799,12 +799,12 @@ A la salida del haz de electrones se sitúan dos placas conectadas a la tensión
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-08-crt-deflector-y.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 En la trayectoria del haz de electrones también se sitúan otras dos placas, con diferente orientación, denominadas **placas de deflexión horizontal** cuya misión es **curvar el haz** en el eje horizontal proporcionalmente a la tensión aplicada $V_x$. Cuando sólo actúan estas placas el punto visible se desplaza sobre el eje x, cuya distancia depende de la tensión aplicada
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-09-crt-deflector-x.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Cuando se activan **ambas placas de deflexión**, horizontal y vertical, aplicando sobre ellas las tensiones $V_x$ e $V_y$ respectivamente, logramos que el haz de electrones se posiciones en **cualquier parte de la pantalla**. Así podemos dibujar un punto en cualquier punto (x,y) de la pantalla, sin mas que aplicar las tensiones $V_x$ e $V_y$ correctas
 
