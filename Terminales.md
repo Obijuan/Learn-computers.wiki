@@ -2062,8 +2062,6 @@ obijuan@JANEL:~$ cat /dev/ttyUSB1
 
 # Conclusiones
 
-🚧 (DEBUG) 🚧  
-
 Al escribir un **comando linux** en el **terminal gráfico** estamos invocando ideas y conceptos **pasados**. Ese terminal gráfico está imitando las **pantallas de texto**, que nos muestran información en forma de **vídeo**, y que a su vez están imitando el **papel** en blanco donde imprimían los **teletipos**
 
 Los **teletipos**, a su vez, heredan los conceptos de la **máquina de escribir eléctrica**, que es una evolución de la **máquina de escribir manual**. La técnica para imprimir está basada en la **estampación de caracteres**, que fue inventada con la imprenta, y que evolucionó a partir de las letras manuscritas
