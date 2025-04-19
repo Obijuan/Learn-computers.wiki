@@ -322,9 +322,6 @@ El usuario aprieta la **tecla A**. Esto provoca que el cursor suba (y con él la
 
 Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter. Este movimiento del carro hacia la izquierda es siempre de la misma distancia, ya que todos los caracteres tienen el mismo ancho (Son caracteres monoespacio)
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-10-mensaje-AA.svg)  
 
 Repetimos el proceso. Ocurre exactamente lo mismo, pero ahora el siguiente carácter **A** se imprime a la derecha del anterior
@@ -336,6 +333,9 @@ En esta **animación** se muestra el proceso de impresión del **mensaje AA**
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-12-mensaje-AA.gif)  
 
 ## Retorno de carro y salto de línea
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Los caracteres se van escribiendo de izquierda a derecha, mientras el carro se mueve de derecha a izquierda. Llega un momento en el que los 
 caracteres alcanzan **el extremo derecho** de la línea donde se han impreso en el papel, y por tanto **ya no caben más**. El cursor se encuentra situado en el **extremo derecho** de la línea
