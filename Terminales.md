@@ -1059,19 +1059,38 @@ En esta tabla se **resumen** las secuencias de escape principales. Se utiliza el
 
 ## Conceptos nuevos
 
-(DEBUG)  
-🚧 TODO 🚧
-
-* VT (Video terminal)
+* Videoterminal
 * Pantalla de vídeo
-* Pantalla CRT
+* Imagen de vídeo
+* Tubos de rayos catódicos (CRT)
+* Monitores CRT
+* Placas de deflexion
+* Emisor de electrones
+* Raster
+* Rasterización
+* Barrido horizontal
+* Retroceso horizontal
+* Barrido vertical
+* Retroceso vertical
+* Fotograma (frame)
+* Señal de vídeo
+* Señal de sincronización horizontal (HSYNC)
+* Señal de sincronizacion vertical (VSYNC)
 * Refresco de pantalla
-* Posicionamiento y movimiento del cursor
-* Secuencia de ESCAPE
-* Códigos ANSI
+* Pantallas LCD
+* Memoria de vídeo
+* CGROM
+* Circuito de refresco 
+* Píxel
+* VT05
+* VT52
+* VT100
 * Tecla shift
 * Tecla caps Lock
-
+* HOME
+* Secuencias de escape
+* Códigos ANSI
+* Posicionamiento del cursor
 
 # Ordenadores personales como terminales
 
