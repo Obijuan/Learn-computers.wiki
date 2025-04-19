@@ -821,12 +821,12 @@ En esta figura se muestra este proceso de **rasterización**:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-12-crt-rasterizacion.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Cuando se produce el retroceso vertical, se ha completado el dibujo de un **fotograma**, que también denominamos **frame**. Este proceso de rasterización se repite continuamente a una frecuencia mayor a **50Hz** para que se produzca la ilusión óptica de la visualización de una imagen en el ojo humano
 
 #### Señales de vídeo y sincronización  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El monitor tiene 2 conectores. Uno es el de **alimentación**, que se enchufa a la red eléctrica. El otro conector lleva las señales al CRT para generar las imágenes
 
