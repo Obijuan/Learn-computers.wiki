@@ -100,7 +100,7 @@
   * [Control del terminal](#control-del-terminal)   
     * [Termios](#termios)  
     * [Comando stty](#comando-stty)  
-      * [Experimento 1: Traducir los caracteres de mayúsculas a minúsculas](#experimento-1-traducir-los-caracteres-en-may%C3%BAsculas-a-min%C3%BAsculas)  
+      * [Experimento 1: Traducir los caracteres de mayúsculas a minúsculas](#experimento-1-traducir-los-caracteres-de-may%C3%BAsculas-a-min%C3%BAsculas)  
       * [Experimento 2: Eliminar el eco local](#experimento-2-eliminar-el-eco-local)  
       * [Experimento 3: Configuración del puerto serie](#experimento-3-configuraci%C3%B3n-el-puerto-serie)  
       * [Experimento 4: Puerto serie: Envío y recepción de datos en serie](#experimento-4-puerto-serie-env%C3%ADo-y-recepci%C3%B3n-de-datos-en-serie)  
@@ -1818,7 +1818,7 @@ Nos informa que la velocidad del terminal es de 38400 baudios. Esto es algo here
 
 Vamos a hacer algunas pruebas del funcionamiento de **stty**
 
-#### Experimento 1: Traducir los caracteres en mayúsculas a minúsculas
+#### Experimento 1: Traducir los caracteres de mayúsculas a minúsculas
 
 Si ejecutamos el comando `stty iuclc`, la entrada se configura para convertir TODAS las mayúsculas a minúsculas. Tras su ejecución ya no veremos las mayúsculas en el eco local. Si ejecutamos ahora otra vez `stty`, veremos que aparece la opción que hemos establecido `iuclc`
 
