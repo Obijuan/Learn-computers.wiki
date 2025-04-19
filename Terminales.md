@@ -1559,8 +1559,6 @@ Ya no hay puerto serie ni comunicación remota, sino que la **shell** está cone
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-01-diagrama.svg)  
 
-🚧 (DEBUG) 🚧  
-
 Desde la shell se **ejecutan programas**. Al hacerlo la shell **pasa el control al programa** y la **consola** se conecta ahora a este nuevo programa, para que el usuario puedo **interaccionar** con él. Al salir del programa la shell **retoma el control** de la consola
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-02-programa.svg)  
@@ -1568,6 +1566,8 @@ Desde la shell se **ejecutan programas**. Al hacerlo la shell **pasa el control 
 En los siguientes apartamos seguimos nuestro viaje histórico examinando la evolución de los **terminales emulados** en los ordenadores personales
 
 ## Ordenadores personales con MS-DOS
+
+🚧 (DEBUG) 🚧  
 
 El [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS) era el sistema operativo con el que venían los primeros PCs. Se trataba de un sistema operativo mono-usuario. Es decir, que sólo atiende a **un único usuario**, que es el que tiene el control de la consola
 
