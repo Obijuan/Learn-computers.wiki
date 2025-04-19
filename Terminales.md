@@ -1974,8 +1974,6 @@ No es el objetivo de este cuaderno ténico entrar en los detalles. Sólo resalta
 
 ### Comando stty
 
-🚧 (DEBUG) 🚧  
-
 Desde la **línea de comandos** podemos cambiar el comportamiento del terminal con el comando [stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html)  
 
 Si ejecutamos el comando directamente, devuelve la configuración actual
@@ -1987,6 +1985,8 @@ Nos informa que la velocidad del terminal es de 38400 baudios. Esto es algo here
 Vamos a hacer algunas pruebas del funcionamiento de **stty**
 
 #### Experimento 1: Traducir los caracteres de mayúsculas a minúsculas
+
+🚧 (DEBUG) 🚧  
 
 Si ejecutamos el comando `stty iuclc`, la entrada se configura para convertir TODAS las mayúsculas a minúsculas. Tras su ejecución ya no veremos las mayúsculas en el eco local. Si ejecutamos ahora otra vez `stty`, veremos que aparece la opción que hemos establecido `iuclc`
 
