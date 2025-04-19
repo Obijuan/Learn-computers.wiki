@@ -825,9 +825,6 @@ Cuando se produce el retroceso vertical, se ha completado el dibujo de un **foto
 
 #### Señales de vídeo y sincronización  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El monitor tiene 2 conectores. Uno es el de **alimentación**, que se enchufa a la red eléctrica. El otro conector lleva las señales al CRT para generar las imágenes
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-13-crt-electronica.svg)  
@@ -842,6 +839,9 @@ Para tener un poco más de intuición sobre cómo funcionan estas señales, vamo
 🔴 🔴 
  🔴 🔴  
 ```
+
+(DEBUG)  
+🚧 TODO 🚧
 
 En esta figura se muestra el **valor de todas las señales**. Todas ellas son **digitales**: lo que se envían son 2 valores de tensión diferentes que representan los bits 0 y 1. El valor de los 8 píxeles se envía en serie a través de la señal de vídeo. Primero el valor de los 4 píxeles de la primera línea, y luego los 4 de la segunda. Cada vez que se termina una línea, se activa la señal HSYNC. Cuando se termina de enviar la segunda línea, se activan HSYNC y VSYNC, y se vuelve a comenzar. La señal de **VSYNC** es la que delimita la imagen actual, también llamado **frame** (fotograma)
 
