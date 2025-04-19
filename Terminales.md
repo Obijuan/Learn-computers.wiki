@@ -1567,8 +1567,6 @@ En los siguientes apartamos seguimos nuestro viaje histórico examinando la evol
 
 ## Ordenadores personales con MS-DOS
 
-🚧 (DEBUG) 🚧  
-
 El [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS) era el sistema operativo con el que venían los primeros PCs. Se trataba de un sistema operativo mono-usuario. Es decir, que sólo atiende a **un único usuario**, que es el que tiene el control de la consola
 
 Al encenderlo entraba directamente en la **línea de comandos** del MS-DOS, donde el usuario escribe comandos y ejecuta programas
@@ -1619,6 +1617,9 @@ Para volver a la **línea de comandos** del sistema operativo escribimos el coma
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-08-IBM-PC-XT-Basic-exit.svg)  
 
 ## Ordenadores personales con Linux
+
+🚧 (DEBUG) 🚧  
+
 
 A partir de los años 90 se desarrolló el [sistema operativo GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), conocido coloquialmente como **LINUX**. Es un sistema escrito desde 0, que es **Libre**, y que se puede compilar utilizando **sólo herramientas libres** (El ecosistema de GNU). Está basado en UNIX. Se podría decir que es una reimplementación de UNIX desde cero pero Libre
 
