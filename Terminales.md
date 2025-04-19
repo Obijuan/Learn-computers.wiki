@@ -610,12 +610,12 @@ Los primeros **32 caracteres** (con códigos del 0 al 31) son **caracteres de co
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-08-ASCII.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Los **bits de mayor peso** determinan el **grupo del carácter**: códigos de control, Número, letra mayúscula o letra minúscula
 
 ### Códigos de control
+
+(DEBUG)  
+🚧 TODO 🚧
 
 TODOS los códigos de control tienen los **2 bits de mayor peso** a **00**. En total hay 32 caracteres de control, pero de todos ellos sólo hay unos pocos que se utilizan actualmente. El resto estaban pensados para la implementación de protocolos de transmisión de caracteres, pero han quedado obsoletos y no se usan
 
