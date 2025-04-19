@@ -2133,6 +2133,39 @@ Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos
 * [VT05](https://en.wikipedia.org/wiki/VT05) 
 * [Wiki de terminales](https://terminals-wiki.org/wiki/index.php/DEC_VT05)  
 * [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
+* [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52)  
+* [Manual de usuario del VT52](https://manx-docs.org/details.php/1,3016)  
+* [VT100](https://terminals-wiki.org/wiki/index.php/DEC_VT100)  
+* [Manual de usario del VT100](https://manx-docs.org/details.php/1,2935)  
+* [Secuencias ANSI. Estándar X3.41-1974](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1974.pdf)  
+* [Secuencias ANSI. Estándar x3.64-1977](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub1-2-1977.pdf)  
+* [Ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal)  
+* [Terminal VT220](https://es.wikipedia.org/wiki/VT220)  
+* [Terminal VT320](https://es.wikipedia.org/wiki/VT320)  
+* [IBM PC/XT](https://es.wikipedia.org/wiki/IBM_Personal_Computer_XT)  
+* [Ordenador Amstrad PC1512](https://es.wikipedia.org/wiki/Amstrad_PC1512)  
+* [Programa Telix](https://en.wikipedia.org/wiki/Telix)  
+* [Programa procomm](https://museodelainformatica.com/programas/procomm.html)  
+* [BBS](https://es.wikipedia.org/wiki/Bulletin_Board_System) 
+* [Sysop](https://es.wikipedia.org/wiki/Sysop)  
+* [Software de BBS](https://en.wikipedia.org/wiki/List_of_BBS_software)  
+* [WWIV](https://en.wikipedia.org/wiki/WWIV)  
+* [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
+* [Norma RS-232](https://es.wikipedia.org/wiki/RS-232)  
+* [Skycube 1.0: Cable de descarga FTDI](http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI)  
+* [Modem](https://es.wikipedia.org/wiki/M%C3%B3dem)  
+* [HAYES](https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products)  
+* [PDF del manual original del smartmodel Hayes](https://sysovl.info/pages/blobs/hayes/sm300.pdf)  
+* [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes)  
+* [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
+* [Sistemas empotrados](Serial asynchronous automatic dialling and control)  
+* [Microcontrolador](https://es.wikipedia.org/wiki/Microcontrolador)  
+
+
+
+
+
+
 
 
 * [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
