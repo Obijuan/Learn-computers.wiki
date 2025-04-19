@@ -569,9 +569,6 @@ La comunicación entre los teletipos es **serie asíncrona**, en la que por las 
 
 ## Funcionamiento  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El **teletipo** funciona igual que una **máquina de escribir eléctrica**: todo lo que escribimos en el teclado se **imprime** en el papel de salida. Estos caracteres que le llegan por su teclado los denominamos **caracteres locales**. Son los que ha escrito el **usuario local**
 
 Sin embargo, la máquina también es capaz de imprimir los caracteres que recibe de la máquina remota, que han sido escritos por el usuario remoto. Es lo que llamamos los **caracteres remotos**. Por tanto, el teletipo es una máquina de escribir electrónica que **imprime** en el papel tanto **los caracteres locales** como los **remotos**
@@ -591,6 +588,9 @@ Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una t
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-07-esquema.svg)  
 
 ## Codificación de caracteres
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Ya vimos cómo en la **máquina de escribir eléctrica** el teclado está mecanicamente desacoplado del papel. Tanto los **caracteres** como las **teclas** se condifican como **números**, que en realidad son **impulsos eléctricos** transmitidos por los cables. Estos números los define el fabricante, y pueden ser cualesquiera. Sólo se usan a nivel interno por lo que el usuario en realidad le son indiferentes
 
