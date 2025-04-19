@@ -504,9 +504,6 @@ En esta figura se esquematizan todos los **actuadores**, con sus respectivas se�
 
 ## Controlador
 
-(DEBUG)  
-🚧 TODO 🚧
-
 En la máquina de escribir no eléctrica, hemos visto cómo la salida está ligada a la entrada a través de mecanismos. Sin embargo, en la eléctrica la asociación entre el **teclado** y la **impresión de caracteres** está determinado por un circuito **controlador**
 
 Las teclas pulsadas son **números de entrada** que llegan a este controlador, que provocan otro **número de salida**: el carácter a imprimir (si lo hay), además de otras acciones de control como retorno de carro, salto de línea etc...
@@ -516,6 +513,10 @@ Las teclas pulsadas son **números de entrada** que llegan a este controlador, q
 El que las teclas y los caracteres sean **números** es un gran salto evolutivo, y tiene un fuerte impacto en la aparición del terminal, como veremos más adelante
 
 ## La tecla ENTER
+
+(DEBUG)  
+🚧 TODO 🚧
+
 
 Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la tecla **ENTER**. Al apretar esta tecla la máquina automáticamente genera un **retorno de carro** y un **salto de línea**. El cursor apunta a la primera posición de la siguiente línea
 
