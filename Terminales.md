@@ -971,9 +971,6 @@ El terminal tiene lo que llaman un **modo gráfico** en el que se imprimen símb
 
 ## VT100
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El [VT100](https://terminals-wiki.org/wiki/index.php/DEC_VT100) lo creó DEC en  1978 y marcó un hito. Se convirtió en un estándard de facto. Los emuladores de terminal actuales son **compatibles** todavía con el VT100
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-20-vt100.png)  
@@ -1003,6 +1000,9 @@ El usuario puede **configurar** varios aspecto del terminal. Estos son los más 
 * **Modo Autorepeat** para las **teclas** (on/off). Este es el modo que existe actualmente en todos los ordenadores. Si se mantiene pulsada una tecla más de medio segundo, se emite repetidamente el carácter a una velocidad de **30 caracteres por segundo**
 
 ### Caracteres de control
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Estos son los **caracteres de control** implementados
 
