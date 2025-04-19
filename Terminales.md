@@ -2000,8 +2000,6 @@ Para volver a activar el eco local ejecutamos el comando `stty echo` (pero en el
 
 ### Experimento 3: Configuración el puerto serie
 
-🚧 (DEBUG) 🚧  
-
 El comando **stty** también se usa para configurar el **puerto serie**. Tenemos que utilizar la opción `-F` y a continuación pasarle el nombre del dispositivo serie a utilizar. En este ejemplo primero vemos la configuración actual. Por defecto está a 9600 baudios. A continuación lo configuramos a **115200** baudios, eliminamos el **eco local** y activamos el **modo raw**
 
 En estas condiciones ejecutamos el comando `cat /dev/ttyUSB1` que nos muestra en la consola todo lo recibido por el puerto serie
@@ -2045,6 +2043,8 @@ obijuan@JANEL:~$ cat /dev/ttyUSB1
 ```
 
 # Conclusiones
+
+🚧 (DEBUG) 🚧  
 
 Al escribir un **comando linux** en el **terminal gráfico** estamos invocando ideas y conceptos **pasados**. Ese terminal gráfico está imitando las **pantallas de texto**, que nos muestran información en forma de **vídeo**, y que a su vez están imitando el **papel** en blanco donde imprimían los **teletipos**
 
