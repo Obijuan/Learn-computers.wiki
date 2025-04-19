@@ -561,9 +561,6 @@ En este **vídeo de Youtube** se muestra el funcionamiento de un **Teletipo real
 
 ## Transmisión de mensajes  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se conectan mediante cables de transmisión. Uno lo denominamos el **Teletipo local** y otro el **teletipo remoto**. En cada teletipo hay un usuario. El usuario en el teletipo local escribe el mensaje y este se imprime en la máquina local, PERO también se **envía** al teletipo remoto y se imprime en él. El usuario remoto escribe la respuesta, que se imprime en ambos teletipos, el remoto y el local. De esta forma los teletipos son una especie de **chat** donde todo queda registrado en el papel continuo en ambos teletipos
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/teletipo-05-transmision.svg)  
@@ -571,6 +568,9 @@ La **misión** del Teletipo es **transmitir mensajes** remotos. Dos teletipos se
 La comunicación entre los teletipos es **serie asíncrona**, en la que por las líneas se transmisión se envían los bits de los caracteres a una determinada velocidad en **bits por segundos** (que en este caso son también baudios). Las velocidades de los primeros teletipos eran de **45 baudios**, y luego pasaron a **110 baudios**
 
 ## Funcionamiento  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El **teletipo** funciona igual que una **máquina de escribir eléctrica**: todo lo que escribimos en el teclado se **imprime** en el papel de salida. Estos caracteres que le llegan por su teclado los denominamos **caracteres locales**. Son los que ha escrito el **usuario local**
 
