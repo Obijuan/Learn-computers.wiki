@@ -104,7 +104,7 @@
       * [Experimento 2: Eliminar el eco local](#experimento-2-eliminar-el-eco-local)  
       * [Experimento 3: Configuración del puerto serie](#experimento-3-configuraci%C3%B3n-el-puerto-serie)  
       * [Experimento 4: Puerto serie: Envío y recepción de datos en serie](#experimento-4-puerto-serie-env%C3%ADo-y-recepci%C3%B3n-de-datos-en-serie)  
-* [Conclusiones](https://github.com/Obijuan/Learn-computers/wiki/Terminales#concluciones)  
+* [Conclusiones](https://github.com/Obijuan/Learn-computers/wiki/Terminales#conclusiones)  
 
 
 # Introducción
@@ -1877,7 +1877,7 @@ obijuan@JANEL:~$ stty -F /dev/ttyUSB1 115200 -echo raw
 obijuan@JANEL:~$ cat /dev/ttyUSB1
 ```
 
-# Concluciones
+# Conclusiones
 
 (DEBUG)  
 🚧 TODO 🚧 
