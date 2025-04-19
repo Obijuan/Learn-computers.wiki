@@ -783,16 +783,16 @@ El [Tubo de rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-05-crt.png)  
 Fotos: [Video Terminal DEC VT220][11]. Fuente: Wikipedia  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Vamos a describir el CRT **paso a paso**, añadiendo paulatinamente los diferentes elementos. No se muestran todos los detalles. Sólo lo necesario para entender la idea de su funcionamiento
 
 Empezamos por el propio tubo, que puede tener diferentes formas. En su interior está hecho el vacío. Uno de los extremos es más ancho y grande, y es el que se usa de **pantalla**. Su parte interior está recubierta de un material que brilla cuando los electrones impactan sobre él. Típicamente se usaba fósforo, y que genera un color verde. Por eso las pantallas originales eran **verdes** (y monocromas). La pantalla es uniforme, pero nosotros la dibujaremos con un **centro** y los dos ejes x e y, para usarlos como referencia
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-06-crt-tubo.svg)  
 
-Dentro del tubo hay un **emisor de electrones**, que está conectado a una **fuente de alimentación** (Tensión V+). Emite un **haz de electrones** que van en línea recta hacia el **centro de la pantalla**. Este haz incide sobre la pantalla, que tiene en su parte interior un película de **fósforo** que **emite luz** al impactar los electrones. Lo que vemos es un **punto** luminoso en el centro de la pantalla
+(DEBUG)  
+🚧 TODO 🚧
+
+Dentro del tubo hay un **emisor de electrones**, que está conectado a una **fuente de alimentación** (Tensión V+). Emite un **haz de electrones** que va en línea recta hacia el **centro de la pantalla**. Este haz incide sobre la pantalla, que tiene en su parte interior un película de **fósforo** que **emite luz** al impactar los electrones. Lo que vemos es un **punto** luminoso en el centro de la pantalla
 
 La **intensidad del haz** se regula con una entrada de tensión $V_b$. Si la tensión es 0, NO hay emisión de electrones. Si la tensión es la máxima, se genera un haz con muchos electrones, lo que provoca que el punto **luzca con mayor intensidad**
 
