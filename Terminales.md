@@ -514,9 +514,6 @@ El que las teclas y los caracteres sean **números** es un gran salto evolutivo,
 
 ## La tecla ENTER
 
-(DEBUG)  
-🚧 TODO 🚧
-
 
 Una de las innovaciones que introdujo la máquina de escribir eléctrica fue la tecla **ENTER**. Al apretar esta tecla la máquina automáticamente genera un **retorno de carro** y un **salto de línea**. El cursor apunta a la primera posición de la siguiente línea
 
@@ -524,10 +521,24 @@ Una de las innovaciones que introdujo la máquina de escribir eléctrica fue la 
 
 ## Conceptos nuevos
 
+* Máquina de escribir eléctrica
+* Energía eléctrica
+* Pulso eléctrico
+* Bit
+* Circuito digital
+* Código de tecla
+* Señal de control
+* Código de carácter
+* Circuito Controlador 
+* Acciones de control
+* Números
 * Tecla ENTER
-* Los caracteres y teclas están codificados internamente como **Números**
+* Códificación de caracters y teclas como números
 
 # El Teletipo (TTY)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Los [Teletipos](https://es.wikipedia.org/wiki/Teletipo) funcionan de manera similar a una **Máquina de escribir eléctrica**. Tienen un **teclado**, un **carro** y un **papel** de salida donde se **imprimen los caracteres**
 
