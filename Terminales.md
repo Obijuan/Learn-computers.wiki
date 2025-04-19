@@ -1191,8 +1191,6 @@ En esta **tabla** se resumen todas las **señales RS-232**
 
 #### Conectores
 
-🚧 (DEBUG) 🚧  
-
 Actualmente los ordenadores ya no vienen con **puerto serie** sino que se usa el **USB** al que se le conecta un **conversor USB-Serie**. Los conectores típicos que vienen con los PCs son el USB-A y el USB-C
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-13-Conectores.svg)  
@@ -1204,6 +1202,8 @@ En la norma RS232 **sólo hay 9 señales definidas**. Por ello, de los 25 pines 
 En los **ordenadores actuales** sólo hay **conectores USB**, por lo que hay que conectar **conversores USB-Serie**. Se trata de un **chip** que recibe por un lado los pines físicos del USB (4) y por el otro lado tiene las 9 señales de la normal RS-232
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-14-USB-Serie.svg)  
+
+🚧 (DEBUG) 🚧  
 
 La mayoría de sistemas empotrados que conectamos al ordenador (arduinos, fpgas, raspberries...) se conectan por USB, pero en su interior lleva este chip que realiza la conversión. Uno de los chips USB-serie más extendidos es el **FT232R**
 
