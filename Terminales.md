@@ -683,9 +683,6 @@ Los **códigos de control** de la **fila 0** se generan apretando la **tecla con
 
 ## El primer terminal
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Los teletipos fueron los **primero terminales**. Sus señales de **IN** y **OUT** no se conectan a **líneas de transmisión** sino directamente las mismas señales de entrada/salida de **un computador** (Típicamente mediante las señales TX/RX de la comunicación serie asíncrona)
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-12-terminal-esquema.svg)  
@@ -704,18 +701,44 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 ## Conceptos nuevos
 
+* Teletipo
+* TTY
 * Papel continuo
 * Cursor móvil
-* TTY
-* Eco local
+* Transmisión de mensajes
+* Teletipo local
+* Teletipo remoto
+* Línea de transmisión
+* Comunicación serie asíncrona
+* Velocidad de transmisión 
+* Bits por segundos 
+* Baudios
+* Caracteres locales
+* Caracteres remotos
+* Eco Local
+* Codificación de caracteres
+* Caracteres visibles
 * Caracteres de control
 * Código ASCII
-* Tecla Control
+* Byte
+* Bit de mayor peso
+* Bit de menor peso
+* Códigos de control
+* Campana (bel)
+* Retroceso (Backspace)
+* Tabulación horizontal
+* Escape
+* Nibble
+* Letras mayúsculas
+* Letras minúsculas
+* Tecla control
 * Terminal
-* Velocidad en bit por segundo
-* Baudios
+* Consola
 
 # Vídeo Terminal
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El papel se sustituye por una **pantalla de vídeo**, pasando a ser un **papel electrónico**. Lo mismo que ocurre con el papel se **emula** ahora en la pantalla de vídeo: impresión de caracteres, movimiento del cursor, retorno de carro, salto de línea...
 
