@@ -443,9 +443,6 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 # Máquina de escribir eléctrica
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Las máquinas de escribir son **mecánicas**. Esto significa que la **energía** para accionar las palancas e imprimir los caracteres proviene directamente de la **pulsación de teclas**. Es el usuario el que aplica una **fuerza** sobre la tecla, que se **transmite** al sistema de impacto a través de los **mecanismos internos**. Para que se produzca correctamente esta transmisión hay que apretar la tecla relativamente con fuerza, y hay que hundirla mucho
 
 Las **máquinas de escribir eléctricas** son funcionalmente iguales a las mecánicas, con las mismas acciones: Impacto de la palanca, movimiento del cursor arriba-abajo, y desplazamiento del carro a la izquierda. Los elementos también son los mismos: Carro, teclado, rodillo, papel, cursor... En estas imágenes lo podemos comprobar para la máquina de escribir eléctrica **modelo Olivetti TEKNE 3**
@@ -455,6 +452,9 @@ Las **máquinas de escribir eléctricas** son funcionalmente iguales a las mecá
 Estas máquinas utilizan la **energía eléctrica** para accionar los diferentes **actuadores**: palancas de golpeo, movimiento del cursor arriba, abajo y movimiento del carro hacia la izquierda. El usuario aprieta una tecla con **suavidad** y se genera el impacto correspondiente. El resultado de esto es que estas máquinas funcionan **más rápidamente** y son mucho **más cómodas** para el usaurio
 
 ## Teclado de entrada
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El teclado de la máquina de escribir eléctrica se comporta de **manera similar** a la tradicional: Cuando el usuario aprieta una tecla, se realiza la impresión del carácter en el papel, y el carro se mueve un carácter a la izquierda para que el cursor apunte a la siguiente posición, sin embargo ahora la **fuerza** de presión ejercida por el usuario NO se transmite mecánicamente, sino **eléctricamente**
 
