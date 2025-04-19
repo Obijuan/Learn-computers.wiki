@@ -2160,25 +2160,34 @@ Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos
 * [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
 * [Sistemas empotrados](Serial asynchronous automatic dialling and control)  
 * [Microcontrolador](https://es.wikipedia.org/wiki/Microcontrolador)  
-
-
-
-
-
-
-
-
-* [Cuaderno ténico 10 de FPGAs Libres: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
-* Terminal (wikipedia): https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica) 
-* Máquina de escribir (wikipedia): https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir
-* Historia de los Video terminales: * Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history
-* Terminal wiki: https://terminals-wiki.org/wiki/index.php/Main_Page  
-* [Manual de usuario del VT05](https://vt100.net/docs/vt05-rm/)  
-* Historia de los terminales VT: https://archive.ph/20120723065716/http://vt100.net/vt_history  
-* Software Telix (Museo de la informática): https://museodelainformatica.com/programas/telix.html   
-* Software Telix (wikipedia): https://en.wikipedia.org/wiki/Telix
-* [Tutorial de Electrónica Digital para Makers: Capítulo 30: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
-* [Skycube 1.0: Cable de descarga FTDI](http://www.iearobotics.com/wiki/index.php?title=Skycube_1.0:_Cable_de_descarga_FTDI)  
+* [Máquina de control numérico](https://es.wikipedia.org/wiki/Control_num%C3%A9rico)  
+* [G-CODES](https://es.wikipedia.org/wiki/G-code)  
+* [GCODES de las impresoras 3D del proyecto RepRap](https://reprap.org/wiki/G-code)  
+* [Tutorial de montaje de la Prusa 2](http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Los_comandos_G-code)  
+* [Script communicator](https://github.com/szieke/ScriptCommunicator_serial-terminal)  
+* [Minicom](https://es.wikipedia.org/wiki/Minicom)  
+* [Tio](https://github.com/tio/tio) 
+* [Putty](https://www.putty.org/)  
+* [GNU Screen](https://www.gnu.org/software/screen/)  
+* [GTKTerm](https://github.com/wvdakker/gtkterm)  
+* [Picocom](https://developer.ridgerun.com/wiki/index.php/Setting_up_Picocom_-_Ubuntu)  
+* [Tuicom](https://github.com/gui2maraes/tuicom)  
+* [Arduino terminal](https://www.arduino.cc/en/software/)  
+* [Icestudio](https://github.com/FPGAwars/icestudio)  
+* [Pyserial-miniterm](https://github.com/pyserial/pyserial/blob/master/serial/tools/miniterm.py)
+* [Terminal emulado](https://es.wikipedia.org/wiki/Emulador_de_terminal)  
+* [MS-DOS](https://es.wikipedia.org/wiki/MS-DOS)  
+* [Acceso al emulador del IBM PX XT (Modelo 5160)](https://www.pcjs.org/machines/pcx86/ibm/5160/cga/)  
+* [Sistema operativo GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux)  
+* [Linus Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds)
+* [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html)  
+* [Terminfo](https://en.wikipedia.org/wiki/Terminfo)  
+* [Página de manual de terminfo](https://man7.org/linux/man-pages/man5/terminfo.5.html)  
+* [Comando tput](https://en.wikipedia.org/wiki/Tput)  
+* [Termios](https://www.man7.org/linux/man-pages/man3/termios.3.html)
+* [Termios para python](https://docs.python.org/es/3.13/library/termios.html)  
+* [Comando stty](https://manpages.ubuntu.com/manpages/focal/es/man1/stty.1.html)  
+* [Historia de los Video terminales](https://archive.ph/20120723065716/http://vt100.net/vt_history)
 * [Manual Basic IBM PC (PDF)](http://www.retroarchive.org/dos/docs/basic_ref_1.pdf)
 
 <!-- Referencias -->
