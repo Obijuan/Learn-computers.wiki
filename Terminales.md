@@ -143,9 +143,6 @@ La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una *
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel. Escribiendo varios caracteres en la misma **línea** generamos **palabras** que nos permiten expresar **mensajes**.  Las líneas tienen un **ancho**. Cuando se alcanza el extremo derecho, hay que escribir en la línea siguiente.  Cuando se rellenan **todas las líneas** se completa la **página**. Así pues, la **página** tiene una anchura y una altura, que se puede definir en caracteres
 
 Otro gran invento de la humanidad fue apilar y agrupar estas páginas para formar un [códice](https://es.wikipedia.org/wiki/C%C3%B3dice). Es en realidad un **libro**, pero como está escrito a mano se denomina **códice**
@@ -166,17 +163,23 @@ Foto: [Página de códice][3] Fuente: Wikipedia
 
 ## Recapitulación de conceptos:
 
-* Carácter
-* Línea
-* Página
-* Tipo de letra
 * Papel
 * Tinta
+* Pluma
+* Carácter
+* Palabra
+* Mensaje
+* Línea
+* Página
 * Anchura de página (en caracteres)
 * Altura de página (en caracteres)
-
+* Caligrafía
+* Tipos de letra
 
 # Estampado de caracteres
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Lo que nos interesa es **escribir caracteres estándares** más rápidamente. Con la caligrafía y los tipos de letra logramos la **estandarización**, pero NO la velocidad. Los códices siguen siendo obras de arte. Son copias únicas. Cada página escrita es una obra de arte, hecha a mano
 
