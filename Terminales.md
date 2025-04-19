@@ -750,10 +750,6 @@ Los primeros videoterminales fueron **gráficos**, como por ejemplo el VT01 y VT
 
 ## Pantallas de vídeo
 
-(DEBUG)  
-🚧 TODO 🚧
-
-
 La gran novedad de los **videoterminales** es que la información la presentan electrónicamente en una **pantalla**. El papel queda sustituido por una **imagen de vídeo**. Esto supuso un **gran avance**. 
 
 La tecnología empleada para la construcción de las pantallas de los primeros videoterminales son los **Tubos de rayos catódicos**, conocidos con las siglas **CRT** (cathode-ray tube). En esta sección estudiaremos los **principios de funcionamiento** de las pantallas de vídeo, igual que hicimos con las máquinas de escribir
@@ -764,7 +760,11 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 1. El monitor NO tiene **partes móviles**. Pasamos de representar la información utilizando movimientos mecánicos a hacerlo electrónicamente, domando los **electrones** convenientemente. Esto hace que los terminales sean **más robustos**, con menos fallos y más duraderos. Además de ser más fáciles de mantener y reparar
 
-2. Las pantallas son **silencionsas**. La presentación de los caracteres en la pantalla no genera ningún sonido. Todo lo contrario con los teletipos, que cada caracter se genera meidante un **golpeo** mecánica contra el papel, lo que produce bastante ruido
+
+(DEBUG)  
+🚧 TODO 🚧
+
+2. Las pantallas son **silenciosas**. La presentación de los caracteres en la pantalla no genera ningún sonido. Todo lo contrario con los teletipos, que cada caracter se genera meidante un **golpeo** mecánica contra el papel, lo que produce bastante ruido
 
 3. La **velocidad de impresión** en el monitor es varios órdenes de magnitud **más rápida** que la impresión en papel. Por ello el cuello de botella ya no es la impresión. Puedes mostrar información muy rápidamente
 
