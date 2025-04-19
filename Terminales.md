@@ -385,9 +385,6 @@ Es importante observar que TODOS los caracteres tienen el mismo tamaño. Esto es
 
 ## Entradas y Salidas  
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 En la máquina de escribir ya podemos detectar los elementos de **entrada** y **salida**. La entrada son las **teclas**, que el usuario pulsa ejerciendo una **fuerza mecánica** sobre ellas. La salida es el **papel** con los **caracteres impresos**. Para generar esa salida, hay **3 acciones de salida**, que llamamos **actuaciones**:
 
 * **Actuación 1**: Movimiento del cursor hacia arriba (para que la cinta entindada suba)
@@ -396,7 +393,10 @@ En la máquina de escribir ya podemos detectar los elementos de **entrada** y **
 
 Las pulsaciones de las teclas son nuestra **acciones de entrada**
 
-Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que se transmiten la fuerza del usuario a los **actuadores** que generan las acciones de salida
+(DEBUG)  
+🚧 TODO 🚧 
+
+Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que se transmiten la fuerza del usuario a los **actuadores**, que generan las acciones de salida correspondientes
 
 En este **esquema** se recopilan todas estas ideas:
 
