@@ -1237,8 +1237,6 @@ La comunicación entre el PC y el módem se realiza a través del **puerto serie
 
 #### Modos de funcionamiento
 
-🚧 (DEBUG) 🚧  
-
 El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en el que se encuentra nada más encenderlo. En este modo **no hay conexión** con el modem remotor todavía. Todos los caracteres que se envían desde el PC **los procesa el módem**, y devuelve respuestas en caso necesario. La comunicación es sólo entre en PC y el Módem
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-17-modem-modo-normal.svg)  
@@ -1252,6 +1250,8 @@ Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ord
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-20-PC-PC-connection.svg)  
 
 #### Comandos AT
+
+🚧 (DEBUG) 🚧  
 
 En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hace que el modem devuelva como respuesta **OK**
 
