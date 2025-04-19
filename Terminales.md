@@ -1508,6 +1508,46 @@ Terminal serie que viene integrado en el paquete python **pyserial**
   * Ejemplo de ejecución en Ubuntu Linux 24.04: `python -m serial.tools.miniterm /dev/ttyUSB1 115200` 
   * Se sale con Ctrl-]
 
+## Conceptos nuevos
+
+* Ordenador personal (PC)
+* VT220
+* VT320
+* Modem
+* Línea telefónica
+* Ordenador local
+* Ordenador remoto
+* Comunicación full-duplex
+* Conexión punto-punto
+* Programa terminal de comunicaciones
+* Chat
+* Transferencia de ficheros
+* BBS
+* Sysop
+* Correo electrónico
+* Foro 
+* Cliente
+* Servidor
+* Terminal serie
+* Puerto serie
+* Microcontrolador
+* UART
+* Norma RS-232
+* Señal portadora
+* Conversor usb-serie
+* Conector DB25
+* Conector DB9
+* FTDI FT232R
+* Smartmodem de Hayes
+* Comandos AT
+* Sistemas empotrados
+* Arduino
+* FPGA
+* Máquinas CNC
+* Código G (GCODES)
+* Programa de comunicaciones serie
+* Terminal emulado
+
 # Terminales emulados
 
 🚧 (DEBUG) 🚧  
