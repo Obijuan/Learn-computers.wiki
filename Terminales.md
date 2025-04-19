@@ -1289,8 +1289,6 @@ La conexión con los sistema empotrados actuales se realiza utilizando un **cabl
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-21-empotrado-diagrama.svg)  
 
-🚧 (DEBUG) 🚧  
-
 Un ejemplo es la placa **Arduino uno**. Aunque se conecta por **USB**, en realidad disponibles de un **puerto serie virtual** con el que nos podemos comunicar. La aplicación típica es la **depuración**. El arduino puede **imprimir mensajes** en **la consola** gracias a esta comunicación serie
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-22-Arduino.svg)  
@@ -1300,6 +1298,8 @@ En la placa **Alhambra-II** se incorpora el **chip FTDI**, que además de las se
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-24-Alhambra-II.svg)  
 
 ### Conexión con máquinas CNC
+
+🚧 (DEBUG) 🚧  
 
 Las [Máquinas de control numérico](https://es.wikipedia.org/wiki/Control_num%C3%A9rico) se usan en la industria para la fabricación de piezas. Ejemplos de estas máquinas son **tornos**, **fresadoras**, **cortadoras láser** e **impresoras 3D**. Se trata de máquinas **automatizadas**. Cada operación que realizan no se la indica un operario sino **una instrucción**
 
