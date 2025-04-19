@@ -1,4 +1,9 @@
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Portada/Portada.png)  
+
+# Descripción
+
+Recorrido por la evolución de los **terminales de texto**, desde sus orígenes más **artesanales** hasta su forma actual en los sistemas operativos modernos. Veremos cómo han ido evolucionando los dispositivos y conceptos clave, y cómo, a pesar del paso del tiempo, los terminales siguen siendo herramientas fundamentales para entender y dominar el funcionamiento de los ordenadores
+
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
@@ -1888,6 +1893,8 @@ obijuan@JANEL:~$ cat /dev/ttyUSB1
 🚧 TODO 🚧 
 * Conclusiones
   * Terminal actual (terminal emulado gráfico), imita a las pantallas de texto, que a su vez imitan el papel en blanco donde escribian los teletipos, que a su vez se inspiraron en las máquinas de escribir eléctricas, las cuales provienen de las máquinas de escribir manuales, que son una especie de mini-imprenta de caracteres, que evolucionó a partir de las letras manuscritas
+
+En conclusión, la evolución de los terminales refleja la transformación profunda de las interfaces de comunicación entre humanos y máquinas, desde sistemas puramente mecánicos hasta entornos digitales sofisticados. Comprender esta trayectoria no solo permite valorar los avances tecnológicos, sino también reconocer la lógica que aún subyace en muchas herramientas modernas. Los terminales, lejos de ser obsoletos, siguen siendo fundamentales en numerosos contextos técnicos y profesionales, y conocer su funcionamiento nos conecta con los principios esenciales de la computación. Esta mirada histórica ofrece una base sólida para adentrarse en el uso eficiente y consciente de las tecnologías actuales.
 
 # Autor
 
