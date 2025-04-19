@@ -403,9 +403,6 @@ En este **esquema** se recopilan todas estas ideas:
 
 Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, eslabones, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondientes
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 El mecanismo que usaremos no es real, es una **aproximación simplificada** para entender mejor la relación entre **la tecla** y **la palanca de impacto**. La palanca de impacto tiene forma de **L**, con el eje de rotación en la unión de los dos palos de la L. En su parte horizontal lleva enganchado un **muelle** de recuperación que mueve esta palanca a su posición de reposo mientras que no se ejerzan otras fuerzas externas:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-25-IO-palanca.svg)  
@@ -422,13 +419,30 @@ En esta **animación** vemos el **mecanismo en acción**. Es puramente mecánico
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-27-IO-tecla-palanca-anim.gif)  
 
-## Conceptos nuevos
+## Conceptos nuevos 
 
+* Máquina de escribir
+* Tecla
+* Mecanografía
+* Palanca de impacto
+* Rodillo
+* Cinta de tinta
 * Cursor
+* Letras monoespacio
+* Carro
 * Retorno de carro
 * Salto de línea
+* Entrada
+* Salida
+* Teclado
+* Desplazamiento del cursor
+* Acciones de entrada
+* Acciones de salida
 
 # Máquina de escribir eléctrica
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Las máquinas de escribir son **mecánicas**. Esto significa que la **energía** para accionar las palancas e imprimir los caracteres proviene directamente de la **pulsación de teclas**. Es el usuario el que aplica una **fuerza** sobre la tecla, que se **transmite** al sistema de impacto a través de los **mecanismos internos**. Para que se produzca correctamente esta transmisión hay que apretar la tecla relativamente con fuerza, y hay que hundirla mucho
 
