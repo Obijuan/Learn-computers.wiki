@@ -1925,13 +1925,13 @@ En esta **animación** se muestra el funciona de la impresión del mensaje visib
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-23-Linux-arq-salida-anim.gif)  
 
-🚧 (DEBUG) 🚧  
-
 ¿Y por qué este comportamiento? Para **optimizar**. El **rendimiento** de las aplicaciones **es mucho mayor** si se hace de esta manera, que no imprimiendo los caracteres en la consola según se reciben
 
 Este buffer de salida se puede **volcar** a la pantalla en cualquier momento, sin necesidad de recibir el carácter `\n`. Es la operación de control que se denomina **flush**
 
 ### Arquitectura de la entrada
+
+🚧 (DEBUG) 🚧  
 
 Este es el esquema de la **arquitectura de entrda**
 
