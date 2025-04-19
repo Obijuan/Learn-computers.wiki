@@ -1251,8 +1251,6 @@ Cuando estamos en este modo existe una conexión **punto-punto** entre ambos ord
 
 #### Comandos AT
 
-🚧 (DEBUG) 🚧  
-
 En el modo normal el módem espera recibir [Comandos AT](https://es.wikipedia.org/wiki/Conjunto_de_comandos_Hayes). Son cadenas de caracteres que comienzan por **AT** (De ahí su nombre) y permiten **configurar** el modem, así como leer información de él. La mayoría de estos comandos, una vez ejecutados, hacen que el modem devuelva como respuesta **OK**
 
 En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque hay muchísimos más
@@ -1270,6 +1268,8 @@ En esta tabla se muestran algunos de los **comandos AT más comunes**, aunque ha
 Los **comandos AT** están **estandarizados**. Se puede encontrar más información en este documento: [Serial asynchronous automatic dialling and control](http://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-V.250-200307-I!!PDF-E&type=items)  
 
 #### Comunicaciones con el Modem
+
+🚧 (DEBUG) 🚧  
 
 La comunicación con el modem la hacemos usando un **programa de terminal serie** (ver apartado siguiente) que envía al modem todo lo que tecleamos y nos muestra en pantalla las respuestas del módem. Al arrancarlo estamos en **modo normal**. Escribimos comandos AT para configuarlo y para realizar la llamada al ordenador remoto. En cuanto se establece la conexión el modem envía la respuesta **CONNECT** y pasa automáticamente al **modo online**. ¡¡Ya podemos interactuar con el ordenador remoto!!
 
