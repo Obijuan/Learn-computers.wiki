@@ -1275,8 +1275,6 @@ La comunicación se termina cuando alguno de los dos cuelga el teléfono. En ese
 
 ### Conexión con sistemas empotrados
 
-🚧 (DEBUG) 🚧  
-
 Otra de las aplicaciones de los **PCs como terminales** es la de comunicarse con [Sistemas empotrados](https://es.wikipedia.org/wiki/Sistema_embebido). Se trata de placas que incorporan típicamente un [Microcontrolador](https://es.wikipedia.org/wiki/Microcontrolador). Los microcontroladores son **procesadores** que disponen de **periféricos** integrados. Son pequeños ordenadores. Todos ellos siempre incluyen una unidad para **comunicaciones serie asíncronas**. Esta es la forma más básica de comunicación, además de ser fiable y consumir pocos recursos hardware. Recibe diversos nombres según el microntrolador, como **SCI** (Serial communication interface) o **UART** (Universal Asynchronous Receiver Transmiter)  
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-21-empotrado-diagrama.svg)  
@@ -1290,6 +1288,8 @@ En esta figura se muestran dos ejemplos de **sistemas empotrados**: la placa **A
 La conexión con los sistema empotrados actuales se realiza utilizando un **cable USB**, pero en la mayoría de estas placas hay un chip de **conversión USB-serie**, como el FTDI
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-21-empotrado-diagrama.svg)  
+
+🚧 (DEBUG) 🚧  
 
 Un ejemplo es la placa **Arduino uno**. Aunque se conecta por **USB**, en realidad disponibles de un **puerto serie virtual** con el que nos podemos comunicar. La aplicación típica es la **depuración**. El arduino puede **imprimir mensajes** en **la consola** gracias a esta comunicación serie
 
