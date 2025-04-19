@@ -1305,13 +1305,13 @@ Las [Máquinas de control numérico](https://es.wikipedia.org/wiki/Control_num%C
 
 Dentro de cada máquina hay un **sistema empotrado** que recibe **comandos** por el **puerto serie**. Podemos utilizar el PC como un **terminal** de acceso a estas máquinas, para **enviar comandos** y depurar su funcionamiento
 
-🚧 (DEBUG) 🚧  
-
 Un ejemplo son las **impresoras 3D**. Típicamente se conectan por el cable USB al PC, pero en realidad la comunicación es por puerto serie. Desde el **terminal serie** del PC se pueden enviar comandos para posicionar el extrusor de la impresora, calentarlo, echar plástico, etc
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-25-Prusa.svg)  
 
 #### Códigos G (G-CODE)
+
+🚧 (DEBUG) 🚧  
 
 Las máquinas de control numérico se manejan mediante unos **comandos ASCII** conocimos como [G-CODES](https://es.wikipedia.org/wiki/G-code).  Estos comandos los podemos enviar directamente desde un **terminal serie**. Esto permite depurar las máquinas y probarlas fácilmente, sin necesidad de utilizar ningún software especializado. Basta con conocer la sintáxis de estos códigos y enviarlos por el **puerto serie** 
 
