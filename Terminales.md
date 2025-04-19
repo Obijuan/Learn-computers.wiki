@@ -1842,41 +1842,41 @@ En estas condiciones ejecutamos el comando `cat /dev/ttyUSB1` que nos muestra en
 
 ### Experimento 4: Puerto serie: Envío y recepción de datos en serie
 
-En este experimento grabamos en la placa de FPGA Alhambra-II un circuito que simplemente hace eco de todo lo recibido por el puerto serie a la velcodiad de 115200 baudios. Configuramos el dispositivo serie como antes: modo raw y eliminación del eco local. Abrimos un terminal y ejecutamos el comando `cat > /dev/ttyUSB1` para visualizar todo lo que se recibe
+En este experimento grabamos en la placa de FPGA Alhambra-II un circuito que simplemente **hace eco** de todo lo recibido por el **puerto serie** a la velcodiad de 115200 baudios. Configuramos el dispositivo serie como antes: **modo raw** y **eliminación del eco local**. Abrimos un **terminal para recepción** de los datos y ejecutamos el comando `cat > /dev/ttyUSB1` para visualizar todo lo que se recibe
 
-Abrimos otro terminal desde el que enviamos cadenas. Estas cadenas llegan a la FPGA, hace eco de ellas, y se reciben en el otro terminal
-
-Para enviar cadenos lo podemos hacer de estas maneras:
-
-* `echo "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje\n". El comando echo añade automáticamente el carácter `\n`
-* `echo -n "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje". El flag `-n` elimina el `\n` final
-* `printf "mensaje"` > /dev/ttyUSB1: Envía la cadena puesta entre comillas. Por defecto sin `\n`
+Abrimos otro **terminal para envío** de cadenas. Estas cadenas llegan a la FPGA, hace eco de ellas, y se reciben en el otro terminal
 
 En estos pantallazos se muestra un ejemplo:
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-30-Linux-stty-exp4.svg)  
 
+Para enviar cadenas lo podemos hacer de estas maneras:
+
+* `echo "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje\n". El comando echo añade automáticamente el carácter `\n`
+* `echo -n "mensaje" > /dev/ttyUSB1`: Envía la cadena "mensaje". El flag `-n` elimina el `\n` final
+* `printf "mensaje"` > /dev/ttyUSB1: Envía la cadena puesta entre comillas. Por defecto sin `\n`
+
+Todo lo enviado desde el **terminal transmisor** aparece en el **terminal receptor**
+
+Estos son los comandos escritos en el **terminal transmisor**, para poder hacer copy y paste:
+
+```bash
+obijuan@JANEL:~$ echo "Hola" > /dev/ttyUSB1
+obijuan@JANEL:~$ echo -n "123" > /dev/ttyUSB1
+obijuan@JANEL:~$ printf "456\n" > /dev/ttyUSB1
+obijuan@JANEL:~$ printf "Adios!" > /dev/ttyUSB1
+obijuan@JANEL:~$ echo "" > /dev/ttyUSB1
+obijuan@JANEL:~$ echo "bye!" > /dev/ttyUSB1 
+```
+
+Estos son los comandos escritos en el **terminal receptor**
+
 ```bash
 obijuan@JANEL:~$ stty -F /dev/ttyUSB1 115200 -echo raw
 obijuan@JANEL:~$ cat /dev/ttyUSB1
-
 ```
 
-```bash
-echo "Hola" > /dev/ttyUSB1
-echo -n "123" > /dev/ttyUSB1
-printf "456\n" > /dev/ttyUSB1
-printf "Adios!" > /dev/ttyUSB1
-echo "" > /dev/ttyUSB1
-echo "bye!" > /dev/ttyUSB1 
-```
-
-
-
-
-(DEBUG)  
-🚧 TODO 🚧 
-
+# Concluciones
 
 (DEBUG)  
 🚧 TODO 🚧 
