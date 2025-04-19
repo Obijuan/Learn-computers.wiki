@@ -786,7 +786,7 @@ Fotos: [Video Terminal DEC VT220][11]. Fuente: Wikipedia
 (DEBUG)  
 🚧 TODO 🚧
 
-Vamos a describir el CRT **paso a paso**, añadiendo paulativamente los diferentes elementos. No se muestran todos los detalles. Sólo lo necesario para entender la idea de su funcionamiento
+Vamos a describir el CRT **paso a paso**, añadiendo paulatinamente los diferentes elementos. No se muestran todos los detalles. Sólo lo necesario para entender la idea de su funcionamiento
 
 Empezamos por el propio tubo, que puede tener diferentes formas. En su interior está hecho el vacío. Uno de los extremos es más ancho y grande, y es el que se usa de **pantalla**. Su parte interior está recubierta de un material que brilla cuando los electrones impactan sobre él. Típicamente se usaba fósforo, y que genera un color verde. Por eso las pantallas originales eran **verdes** (y monocromas). La pantalla es uniforme, pero nosotros la dibujaremos con un **centro** y los dos ejes x e y, para usarlos como referencia
 
