@@ -1621,13 +1621,13 @@ Para volver a la **línea de comandos** del sistema operativo escribimos el coma
 
 A partir de los años 90 se desarrolló el [sistema operativo GNU/Linux](https://es.wikipedia.org/wiki/GNU/Linux), conocido coloquialmente como **LINUX**. Es un sistema escrito desde 0, que es **Libre**, y que se puede compilar utilizando **sólo herramientas libres** (El ecosistema de GNU). Está basado en UNIX. Se podría decir que es una reimplementación de UNIX desde cero pero Libre
 
-🚧 (DEBUG) 🚧  
-
 Lo creó [Linux Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds) para poder ejecutarlo en su ordenador PC de casa. Y poco a poco se fue extendiendo entre usuarios de todas partes del mundo
 
 Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima información en el libro [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html) escrito por los profesores de la URJC Enrique Soriano y Gorka Guardiola. En el apartado 4.7 (Página 261) encontrarás muchísima información sobre los **terminales**
 
 ### Terminal tty1
+
+🚧 (DEBUG) 🚧  
 
 Los sistemas Linux iniciales arrancaban en **modo texto**, similar al ms-dos. El usuario ve una pantalla negra con letras blancas donde salen los **mensajes de arranque** hasta que aparece el mensaje **Login:**. La pantalla y el teclado constituyen la consola que está asociada a este terminal. Recibe el nombre de **tty1**
 
