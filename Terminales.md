@@ -1352,9 +1352,6 @@ Este es un ejemplo real de un **fichero con GCODEs**. Es el usado en el tutorial
 
 ## Programas de comunicaciones serie
 
-🚧 (DEBUG) 🚧  
-
-
 En este sección listamos algunos de los **programas de comunicaciones serie** que se pueden utilizar para comunicarse actualmente con dispositivos conectados a través del **puerto serie**. Estos programas también reciben el nombre de **terminales serie**, y se pueden usar para acceder a otros ordenadores a través del puerto serie. Convierten el ordenador en un **terminal emulado**
 
 ### Nombre de los dispositivos serie
@@ -1512,6 +1509,8 @@ Terminal serie que viene integrado en el paquete python **pyserial**
   * Se sale con Ctrl-]
 
 # Terminales emulados
+
+🚧 (DEBUG) 🚧  
 
 Ya estamos llegando a los **Terminales modernos**. Hemos visto que originalmente un terminal era un **dispositivo físico** usado para comunicarse con un **ordenador remoto**, a través de un cable. Con la llegada de los **ordenadores personales**, el teclado y la pantalla se usan para enviar comandos al propio ordenador local, y comunicarse directamenten con el **sistema operativo**. El ordenador remoto y el terminal local se funden en un único dispositivo
 
