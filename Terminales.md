@@ -1216,7 +1216,7 @@ Puedes encontrar más información sobre este cable en el cuaderno técnico: [Sk
 
 🚧 (DEBUG) 🚧  
 
-Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierte una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital. Lo que logramos con esto es acceder desde un **ordenador local** (que hace de terminal) a un **ordenador remoto**
+Los [módems](https://es.wikipedia.org/wiki/M%C3%B3dem) son unos dispositivos que **convierten una señal digital** que llega en serie a otra **analógica** equivalente que envían por la **línea telefónica**. Y viceversa, reciben la señal analógica que llega por la línea telefónica y la convierte a digital. Lo que logramos con esto es acceder desde un **ordenador local** (que hace de terminal) a un **ordenador remoto**
 
 Una de las compañías más mítica en la construcción de módem fue [HAYES](https://en.wikipedia.org/wiki/Hayes_Microcomputer_Products
 ), creadora de los famosos **smartmodems** controlados mediante COMANDOS AT
