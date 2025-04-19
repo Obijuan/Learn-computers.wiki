@@ -1094,8 +1094,6 @@ En esta tabla se **resumen** las secuencias de escape principales. Se utiliza el
 
 # Ordenadores personales como terminales
 
-🚧 (DEBUG) 🚧  
-
 A partir de la familia de **terminales VT100**, las siguientes versiones eran cada vez más parecidas a los [ordenadores personales](https://es.wikipedia.org/wiki/Computadora_personal). En vez de **monitores** especiales, se utilizaban los mismos de los ordenadores personales, y lo mismo con los **teclados**. La diferencia es que estos terminales tenían una misión específica: comunicarse con un ordenador externo. Y eso lo hacían mediante un software específico grabado de fábrica, que no se puede cambiar
 
 En estas fotos se muestran los terminales [VT220](https://es.wikipedia.org/wiki/VT220) y [VT320](https://es.wikipedia.org/wiki/VT320). Se puede apreciar el gran parecido que tienen a ordenadores personales  
@@ -1111,6 +1109,8 @@ En esta foto se muestran dos ordenadores personales de los años 80: Un [IBM PC/
 Foto: Ordenadores [IBM PC/XT][19] y [Amstrad PC1512][20]. Fuente: wikipedia  
 
 ## Conexión punto punto entre dos ordenadores PC remotos
+
+🚧 (DEBUG) 🚧  
 
 Una de las aplicaciones de los primeros ordenadores personales como **terminales** era la de **conectarse a otros ordenadores remotos**, a través de la **línea telefónica**. Esto ocurría en los 80 años, antes de que **internet** estuviese en los hogares. Supuso un gran avance, ya que permitía a la gente **intercambiar mensajes** y **programas** sin salir de sus casas
 
