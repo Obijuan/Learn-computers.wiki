@@ -737,13 +737,13 @@ Fotos: [Teletipo DECWriter][8] Fuente: Wikipedia
 
 # Vídeo Terminal
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Los **terminales teletipos** evolucionaron a los **video terminales** (VT). El papel se sustituye por una **pantalla de vídeo**, pasando a ser un **papel electrónico**. Lo mismo que ocurre con el papel se **emula** ahora en la pantalla de vídeo: impresión de caracteres, movimiento del cursor, retorno de carro, salto de línea...
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-01-intro-vt220.jpg)  
 Fotos: [Video Terminal DEC VT220][9]. Fuente: Wikipedia  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 En los primeros video terminales la pantalla se limitaba a **imitar** el comportamiento de los **teletipos**. Las acciones eran las mismas. Pero ahora en el monitor se pueden hacer cosas nuevas, como por ejemplo **mover el cursor**, **limpiar la pantalla**, **editar texto**... por ello aparecen **nuevas acciones** que se controlan mediante **caracteres de control** y la combinación de la **tecla CONTROL + letra**. El comportamiendo exacto depende del **modelo de terminal**. Cada **videoterminal** tiene sus propios caracteres de control, definidos en su **manual de usuario**
 
