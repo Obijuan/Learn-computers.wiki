@@ -2042,6 +2042,23 @@ obijuan@JANEL:~$ stty -F /dev/ttyUSB1 115200 -echo raw
 obijuan@JANEL:~$ cat /dev/ttyUSB1
 ```
 
+## Conceptos nuevos
+
+* Terminales de visualizacion
+* Terminfo
+* variable de entorno TERM
+* Comando infocmp
+* Comando tput
+* Nucleo del sistema operativo (Kernel)
+* Driver
+* Modo canónico
+* Buffer
+* Flush
+* Llamadas al sistema
+* Termios
+* Modo raw
+* Comando stty
+
 # Conclusiones
 
 🚧 (DEBUG) 🚧  
