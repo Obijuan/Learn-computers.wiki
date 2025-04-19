@@ -614,9 +614,6 @@ Los **bits de mayor peso** determinan el **grupo del carácter**: códigos de co
 
 ### Códigos de control
 
-(DEBUG)  
-🚧 TODO 🚧
-
 TODOS los códigos de control tienen los **2 bits de mayor peso** a **00**. En total hay 32 caracteres de control, pero de todos ellos sólo hay unos pocos que se utilizan actualmente. El resto estaban pensados para la implementación de protocolos de transmisión de caracteres, pero han quedado obsoletos y no se usan
 
 Estos son los códigos de control que se suelen usar:
@@ -662,6 +659,10 @@ Estos son el resto de código de control, que se están **en deshuso**
 | **US**            |  0x1F  | Separador de unidad (unit separator)                |
 
 ### Caracteres visibles
+
+(DEBUG)  
+🚧 TODO 🚧
+
 
 Los caracteres visibles son los que tienen una representación gráfico, y son por tanto los que **se imprimen** en el papel. El carácter espacio (SP), también llamado blanco, es una excepción: no se imprime nada, pero también se considera un **carácter visible**
 
