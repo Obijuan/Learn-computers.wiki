@@ -5,7 +5,7 @@
 Viaje por los **terminales de texto**, desde sus orígenes más **artesanales** hasta su forma actual en el sistema operativo **Linux**. Explicaremos cómo han ido evolucionando **los dispositivos** y **conceptos clave** que dieron forma a estas herramientas. Cuando escribimos comandos en un terminal gráfico de Linux, en realidad, muchísimos de las ideas y conceptos usados provienen de **sistemas más antiguos**. Escribimos comandos en el **presente**, pero el **pasado** nos influye mucho más de lo que pensamos
 
 > [!NOTE]
->  TODOS los diagramas mostrados se han creado con el programa libre **Inkscape 1.4**, en formato SVG. Las fuentes de todos ellos están disponibles en el Repositorio. Todos los **diseños 3D** se han realizado con **Freecad 1.0**, en formato .FCStd, y también están en el repositorio. También se ha utilizado el programa **GIMP 3.0.2** para realizar retoques. El sistema operativo usado ha sido UBUNTU Linux 24.04
+>  TODOS los diagramas mostrados se han creado con el programa libre **Inkscape 1.4**, en formato **SVG**. Las fuentes de todos ellos están disponibles en el Repositorio. Todos los **diseños 3D** se han realizado con **Freecad 1.0**, en formato **.FCStd**, y también están en el repositorio. También se ha utilizado el programa **GIMP 3.0.2** para realizar retoques. El sistema operativo usado ha sido **UBUNTU Linux 24.04**
 
 # Contenido
 
