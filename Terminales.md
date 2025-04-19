@@ -401,10 +401,10 @@ En este **esquema** se recopilan todas estas ideas:
 
 ### Mecanismo de impresión
 
+Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, eslabones, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondientes
+
 (DEBUG)  
 🚧 TODO 🚧 
-
-Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, eslabones, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondiente
 
 El mecanismo que usaremos no es real, es una **aproximación simplificada** para entender mejor la relación entre **la tecla**y **la palanca de impacto**. La palanca de impacto tiene forma de **L**, con el eje de rotación en la unión de los dos palos de la L. En su parte horizontal lleva enganchado un **muelle** de recuperación que lleva a esta palanca a su posición de reposo mientras que no se ejerzan otras fuerzas externas:
 
