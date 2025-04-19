@@ -1623,7 +1623,7 @@ A partir de los años 90 se desarrolló el [sistema operativo GNU/Linux](https:/
 
 🚧 (DEBUG) 🚧  
 
-Lo creó [Linux Torvals](https://es.wikipedia.org/wiki/Linus_Torvalds) para poder ejecutarlo en su ordenador PC de casa. Y poco a poco se fue extendiendo entre usuarios de todas partes del mundo
+Lo creó [Linux Torvalds](https://es.wikipedia.org/wiki/Linus_Torvalds) para poder ejecutarlo en su ordenador PC de casa. Y poco a poco se fue extendiendo entre usuarios de todas partes del mundo
 
 Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima información en el libro [Fundamentos de Sistemas Operativos: Una Aproximación Práctica Usando Linux](https://honecomp.github.io/librossoo.html) escrito por los profesores de la URJC Enrique Soriano y Gorka Guardiola. En el apartado 4.7 (Página 261) encontrarás muchísima información sobre los **terminales**
 
