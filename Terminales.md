@@ -518,7 +518,7 @@ El que las teclas y los caracteres sean **números** es un gran salto evolutivo,
 🚧 TODO 🚧
 
 
-Una de las innovaciones que incluyó la máquina de escribir eléctrica fue la tecla **ENTER**. Al apretar esta tecla la máquina automáticamente genera un **retorno de carro** y un **salto de línea**. El cursor apunta a la primera posición de la siguiente línea
+Una de las innovaciones que introdujo la máquina de escribir eléctrica fue la tecla **ENTER**. Al apretar esta tecla la máquina automáticamente genera un **retorno de carro** y un **salto de línea**. El cursor apunta a la primera posición de la siguiente línea
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-electrica-11-tecla-ENTER.svg)  
 
