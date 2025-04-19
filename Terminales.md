@@ -1116,9 +1116,6 @@ El sistema era muy parecido al de los antiguos **teletipos**, pero usando ordena
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-03-conexion-pto-pto.svg)  
 
-🚧 (DEBUG) 🚧  
-
-
 El proceso era el siguiente. Primero se contactaba por **teléfono** con la persona, que normalmente era **un amigo**. Se trataba de una llamada normal, de **voz**, entre dos personas. El amigo **configuraba** el ordenador en **modo escucha** y colgaba el teléfono. A continuación se realizaba una **segunda llamada**, pero esta era generada directamente por el ordenador. El **PC remoto** descolgaba la llamada y emitía unos pitidos que el modem del **PC local** reconocía y **se establecía la comunicación**
 
 A partir de ese momento, se establecía un canal de datos **full-duplex** (en ambas direcciones). Todo lo que se teclea en el PC local le llega al PC-remoto. Todo lo que se escribe en el PC remoto llega al PC local y se muestra en la pantalla
@@ -1126,6 +1123,8 @@ A partir de ese momento, se establecía un canal de datos **full-duplex** (en am
 Este comportamiento de conexión punto-punto se logra mediante la utilización de un **programa terminal de comunicaciones**: Es un software que se ejecuta en los PCs para convertirlos en **terminales**, y poder así comunicarse
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-04-conexion-programa-terminal.svg)  
+
+🚧 (DEBUG) 🚧  
 
 Nada más establecerse la comunicación, el sistema se convierta en **un chat**, y ambos usuarios pueden "chatear", cada uno desde su casa. Esto lo vemos actualmente como algo normal, pero por aquél entonces era algo extraordinario, y muy emocionante. Los programas terminales incorporan, además, la posiblidad de **transferir ficheros** entre los ordenadores
 
