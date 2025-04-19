@@ -1311,8 +1311,6 @@ Un ejemplo son las **impresoras 3D**. Típicamente se conectan por el cable USB 
 
 #### Códigos G (G-CODE)
 
-🚧 (DEBUG) 🚧  
-
 Las máquinas de control numérico se manejan mediante unos **comandos ASCII** conocimos como [G-CODES](https://es.wikipedia.org/wiki/G-code).  Estos comandos los podemos enviar directamente desde un **terminal serie**. Esto permite depurar las máquinas y probarlas fácilmente, sin necesidad de utilizar ningún software especializado. Basta con conocer la sintáxis de estos códigos y enviarlos por el **puerto serie** 
 
 Los G-Codes comienzan por una letra mayúscula, que puede ser **G** para comandos relacionados con el movimiento y **M** para cualquier otro tipo de comandos (como encender/apagar elementos de la máquina)
@@ -1353,6 +1351,9 @@ Este es un ejemplo real de un **fichero con GCODEs**. Es el usado en el tutorial
 ```
 
 ## Programas de comunicaciones serie
+
+🚧 (DEBUG) 🚧  
+
 
 En este sección listamos algunos de los **programas de comunicaciones serie** que se pueden utilizar para comunicarse actualmente con dispositivos conectados a través del **puerto serie**. Estos programas también reciben el nombre de **terminales serie**, y se pueden usar para acceder a otros ordenadores a través del puerto serie. Convierten el ordenador en un **terminal emulado**
 
