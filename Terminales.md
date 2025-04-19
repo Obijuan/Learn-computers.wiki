@@ -118,9 +118,6 @@ Viaje por los **terminales de texto**, desde sus orígenes más **artesanales** 
 
 # Introducción
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Los [Terminales](https://es.wikipedia.org/wiki/Terminal_(inform%C3%A1tica)) son los dispositivos que permiten **al usuario** comunicarse con un **ordenador**. Actualmente, las interfaces con los computadores son gráficas. Sin embargo en esta sesión nos centraremos solo en las **interfaces de texto**, y por tanto, en los **terminales de texto**, que son los clásicos
 
 
@@ -136,6 +133,9 @@ En los terminales hay muchos conceptos que provienen de dispositivos más antigu
 En esta sesión vamos a realizar un **viaje** hacia los terminales, partiendo de los **conceptos primigenios**, estudiándolos y analizando su **evolución**
 
 # Escritura manual
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque permitió plasmar el **conocimiento** en elementos externos a la mente, y poder así **almacenarlos**, y **transmitirlos** a las siguientes generaciones
 
