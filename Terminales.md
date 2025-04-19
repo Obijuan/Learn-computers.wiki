@@ -591,9 +591,6 @@ Cada Teletipo tiene una salida (OUT) y una entrada (IN). Cuando se aprieta una t
 
 Ya vimos cómo en la **máquina de escribir eléctrica** el teclado está mecanicamente desacoplado del papel. Tanto los **caracteres** como las **teclas** se codifican como **números**, que en realidad son **impulsos eléctricos** transmitidos por los cables. Estos números los define el fabricante, y pueden ser cualesquiera. Sólo se usan a nivel interno por lo que al usuario en realidad le son indiferentes
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Sim embargo, en los **teletipos** es necesario **estandarizar** los códigos de los caracteres para que se puedan comunicar entre ellos, incluso si son teletipos de **diferentes fabricantes**. Esta necesidad de estandarización viene el **mundo de las comunicaciones**. Se usa el mismo código para representar tanto los **caracteres locales** como los **remotos**. Así, ahora, al apretar las teclas lo que se generan son los mismos códigos usados para la representación en el papel
 
 Los códigos utilizados para la comunicación deben tener en cuenta también **las acciones**. Por ello el **conjunto total de caracteres** se divide en **dos grupos**:
@@ -604,6 +601,9 @@ Los códigos utilizados para la comunicación deben tener en cuenta también **l
 A partir del **año 1967** se estandarizó el **código ASCII**, que es el que se usa actualmente
 
 ## Código ASCII
+
+(DEBUG)  
+🚧 TODO 🚧
 
 En el mundo de los **sistemas digitales** TODO es número. Las imágenes son números. Los sonidos son números. Los programas son números... y como no podía ser de otra forma, los **caracteres son números**
 
