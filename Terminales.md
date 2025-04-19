@@ -921,10 +921,6 @@ Estos son los **caracteres de control** implementados
 
 ## VT52
 
-(DEBUG)  
-🚧 TODO 🚧
-
-
 El [VT52](https://terminals-wiki.org/wiki/index.php/DEC_VT52) (1977) fue otro modelo muy popular de DEC, de la **serie VT5x**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-19-vt52.png)  
@@ -937,7 +933,10 @@ En [su manual de usuario](https://manx-docs.org/details.php/1,3016) se encuentra
 * Velocidad máxima:  **9600 baudios**
 * Secuencias de escape mediante el carácter **ESC**
 
-En estes terminal ya se empiezan a utilizar muchas señales de control, y por tanto los caracters de control ASCII se **quedan cortos**. Por ello se incluye el **carácter de escape ESC** segudio de un número de 7 bits para (representado por un carácter) para generar más acciones de control. Técnicamente ya no son carácter de control, sino **secuencias de ESCAPE**
+En estes terminal ya se empiezan a utilizar muchas señales de control, y por tanto los caracters de control ASCII se **quedan cortos**. Por ello se incluye el **carácter de escape ESC** segudio de un número de 7 bits para (representado por un carácter) para generar más acciones de control. Técnicamente ya no son caracteres de control, sino **secuencias de ESCAPE**
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Estos son los **caracteres de control** implementados
 
