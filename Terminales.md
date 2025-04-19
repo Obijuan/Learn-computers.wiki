@@ -110,6 +110,7 @@ Viaje por los **terminales de texto**, desde sus orígenes más **artesanales** 
       * [Experimento 2: Eliminar el eco local](#experimento-2-eliminar-el-eco-local)  
       * [Experimento 3: Configuración del puerto serie](#experimento-3-configuraci%C3%B3n-el-puerto-serie)  
       * [Experimento 4: Puerto serie: Envío y recepción de datos en serie](#experimento-4-puerto-serie-env%C3%ADo-y-recepci%C3%B3n-de-datos-en-serie)  
+  * [Conceptos nuevos](#conceptos-nuevos-7)  
 * [Conclusiones](https://github.com/Obijuan/Learn-computers/wiki/Terminales#conclusiones)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
