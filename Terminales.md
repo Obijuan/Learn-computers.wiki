@@ -1627,8 +1627,6 @@ Si te interesan los sistemas operativos UNIX, puedes encontrar muchísima inform
 
 ### Terminal tty1
 
-🚧 (DEBUG) 🚧  
-
 Los sistemas Linux iniciales arrancaban en **modo texto**, similar al ms-dos. El usuario ve una pantalla negra con letras blancas donde salen los **mensajes de arranque** hasta que aparece el mensaje **Login:**. La pantalla y el teclado constituyen la consola que está asociada a este terminal. Recibe el nombre de **tty1**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Term-emul-09-Linux-debian-tty1.svg)  
@@ -1636,6 +1634,8 @@ Los sistemas Linux iniciales arrancaban en **modo texto**, similar al ms-dos. El
 El usuario lo primero que hace es escribir el **nombre** y el **password** en este terminal. Esto le da acceso a sus datos privados, y a la línea de comandos del sistema operativo (Shell). A diferencia del ms-dos, Linux es un sistema operativo **multiusuario**. Permite que muchos usuarios puedan utilizar al ordenador, cada uno con sus propios ficheros y datos privados
 
 ### Terminales virtuales
+
+🚧 (DEBUG) 🚧  
 
 Linux es también un sistema **Multitarea**, en las que se ejecutan procesos de forma concurrente. Esto permite que un mismo usuario tenga varias **sesiones** abiertas. Cada sesión usa un terminal diferente: tty2, tty3... Inicialmente se arranca en el terminal tty1. Si se pulsan las teclas Ctrl-Alt+2 se accede a un terminal nuevo: el tty2. Ahora la pantalla y el teclado están conectados a este terminal, y el usuario puede abrir una sesión nueva
 
