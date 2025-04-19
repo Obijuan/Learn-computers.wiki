@@ -803,9 +803,6 @@ En la trayectoria del haz de electrones también se sitúan otras dos placas, co
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-09-crt-deflector-x.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 Cuando se activan **ambas placas de deflexión**, horizontal y vertical, aplicando sobre ellas las tensiones $V_x$ e $V_y$ respectivamente, logramos que el haz de electrones se posiciones en **cualquier parte de la pantalla**. Así podemos dibujar un punto en cualquier punto (x,y) de la pantalla, sin mas que aplicar las tensiones $V_x$ e $V_y$ correctas
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-10-crt-deflector-x-y.svg)  
@@ -815,6 +812,10 @@ De manera esquemática el **tubo de rayos catódicos** lo podemos representar co
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-11-crt-conexiones.svg)  
 
 #### Rasterización
+
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Los **monitores CRT** muestran las imágenes en el CRT mediante un proceso conocido como **rasterización** o [escaneo ráster](https://en-m-wikipedia-org.translate.goog/wiki/Raster_scan?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=rq). El haz de electrones se mueve horizontalmente de izquierda a derecha y vuelve de nuevo a la izquierda. Eso se conoce como un **barrido horizontal**. Su vuelta a la parte izquierda se denomina **retroceso horizontal**
 
