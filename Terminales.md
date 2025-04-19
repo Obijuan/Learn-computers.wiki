@@ -272,9 +272,6 @@ En los siguientes apartados **profundizaremos** en su **mecanismo de funcionamie
 
 ## Principio de funcionamiento
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Las máquinas de escribir utilizan la técnica de **Impresión por impacto**, similar a la de los sellos. No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**, y los **elementos principales**
 
 ### Palanca de impacto
@@ -297,11 +294,14 @@ Para realizar la impresión se necesita aplicar **tinta** sobre el sello que est
 
 ### Cursor
 
+(DEBUG)  
+🚧 TODO 🚧 
+
 Hay un elemento llamado **cursor** que sujeta la cinta en la **posición donde imprimir el siguiente carácter**. Este cursor es el que **sube y baja** la cinta. Su misión también es la de **tensar la cinta** y dejarla en posición horizontal para que pueda producir el impacto del carácter correctamente. Este es el mecanismo básico de impresión de un carácter
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-06-cursor.svg)  
 
-El cursor tiene un **ancho fijo**. Por ello, todos los caracteres tiene también el **mismo ancho**. Es decir, que los sellos de las palancas tienen todos la misma anchura
+El cursor tiene un **ancho fijo**. Por ello, todos los caracteres tiene también el **mismo ancho**. Es decir, que los sellos de las palancas tienen todos la misma anchura. Llamamos **letras monoespacio** a aquellas que tienen todas la **misma anchura**. Hay letras más anchas, como la `H` y otras más delgadas, como la `i`, pero al ser monoespacio la anchura del carácter completo es la misma
 
 ### Carro
 
