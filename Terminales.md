@@ -175,6 +175,7 @@ Foto: [Página de códice][3] Fuente: Wikipedia
 * Altura de página (en caracteres)
 * Caligrafía
 * Tipos de letra
+* Códice
 
 # Estampado de caracteres
 
