@@ -312,9 +312,6 @@ La misión del carro es **mover el papel** a **derecha** o **izquierda** para fi
 
 ## Impresión de 2 caracteres iguales
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Para imprimir 2 caracteres el proceso es el siguiente: Partimos de la **máquina en reposo**. El cursor marca la posición donde se va a **imprimir** el siguiente carácter. El cursor está en la **posición inferior**, y la panlanca en la **posición de reposo**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-08-mensaje-AA.svg)  
@@ -323,7 +320,10 @@ El usuario aprieta la **tecla A**. Esto provoca que el cursor suba (y con él la
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-09-mensaje-AA.svg)  
 
-Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter. Este movimiento del carro hacia la izquierda es siempre de la misma distancia, ya que todos los caracteres tienen el mismo ancho (La placa que imprime tiene iguales dimensiones para todos ellos)
+Cuando el usuario libera la tecla A, la palanca vuelve a su posición de reposo, el cursor baja y **el carro se mueve hacia la izquierda**, una distancia igual a la de un carácter. De esta forma ahora el **cursor** está apuntando a la posición donde se situará el siguiente carácter. Este movimiento del carro hacia la izquierda es siempre de la misma distancia, ya que todos los caracteres tienen el mismo ancho (Son caracteres monoespacio)
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-10-mensaje-AA.svg)  
 
