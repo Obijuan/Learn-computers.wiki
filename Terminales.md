@@ -263,16 +263,17 @@ Esta técnica de **imprimir** caracteres la denominamos **impresión por impacto
 
 # La máquina de escribir
 
-(DEBUG)  
-🚧 TODO 🚧 
-
-
 La [máquina de escribir](https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir) permite **imprimir mensajes** en papel utilizando **caracteres estándares**. La ventaja es que cada carácter se imprime siempre **EXACTAMENTE IGUAL**, y por tanto los mensaje salen siempre iguales. Ya no es necesario que el usuario sepa caligrafía, sino que basta con que apriete **teclas**. Aunque este proceso también es manual, permite **mayor velodiad** de escritura. Sobre todo si el usuario sabe **mecanografía**, y por tanto tiene memorizadas las posiciones de las teclas
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-01.jpg)  
 Foto: [Máquina de escribir Underwood nº 3][4] de carro ancho. Fabricada en 1929 con teclado españo. Fuente: Wikipedia
 
+En los siguientes apartados **profundizaremos** en su **mecanismo de funcionamiento**. No es una revisión detallada ni exhaustiva, sino general. Nos servirá para **comprender mejor la evolución** y entender **los avances** que se producen en los siguientes dispositivos en nuestro viaje hacia el terminal
+
 ## Principio de funcionamiento
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Las máquinas de escribir utilizan la técnica de **Impresión por impacto**, similar a la de los sellos. No es el objetivo de este documento describir en detalle el funcionamiento de la máquina de escribir, pero sí veremos sus **principios fundamentales**, y los **elementos principales**
 
