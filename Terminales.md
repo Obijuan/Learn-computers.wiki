@@ -665,12 +665,12 @@ Los caracteres visibles son los que tienen una representación gráfica, y son p
 
 Si nos fijamos en la tabla ascii presentada en el apartado anterior, vemos que está formada por **8 líneas** de 16 caracteres cada una. Las dos primeras líneas son los **caracteres de control**, mientras que el resto de líneas son los visibles. A nivel de bit lo distinguimos muy fácilmente observando los **2 bits de mayor peso** (del código de 7 bits). Si están ambos a **0** entonces es un carácter de control
 
-(DEBUG)  
-🚧 TODO 🚧
-
 La **fila 3** se corresponde con los **dígitos decimales**: 0-9. Sus 3 bits de mayor peso tienen el valor **011** (3 en hexa) y los 4 bits de menor peso se corresponden con el **número en binario**. Así, el carácter con código 0x30 es el **dígito 0**, el 0x31 es el **dígito 1**... y el 0x39 es el **dígito 9**. Basta con quedarnos con el **nibble** inferior para obtener su conversión a binario. Esto es muy útil porque ¡No hay que hacer cálculos!
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Teletipo-09-ASCII-digitos.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 Las **filas 4** y **5** se corresponden con las **LETRAS MAYÚSCULAS**, y las **filas 6** y **7** con las **letras minúsculas**. Todas las letras mayúsuculas tienen el **bit 6** a **1** y el **bit 5** a **0**. Basta con cambiar al bit 5 a **1** para **pasar de mayúsculas a minúsculas**, y viceversa. Esto es equivalente a **sumar el valor 0x40** al código ascii de una mayúscula, para convertirla a su minúsucula equivalente. Y viceversa. Si tenemos una letra minúscula y le restamos el valor 0x40, se convertirá en mayúscula
 
