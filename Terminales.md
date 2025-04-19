@@ -760,10 +760,6 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 
 1. El monitor NO tiene **partes móviles**. Pasamos de representar la información utilizando movimientos mecánicos a hacerlo electrónicamente, domando los **electrones** convenientemente. Esto hace que los terminales sean **más robustos**, con menos fallos y más duraderos. Además de ser más fáciles de mantener y reparar
 
-
-(DEBUG)  
-🚧 TODO 🚧
-
 2. Las pantallas son **silenciosas**. La presentación de los caracteres en la pantalla no genera ningún sonido. Todo lo contrario con los teletipos, que cada caracter se genera mediante un **golpeo** contra el papel, lo que produce bastante ruido
 
 3. La **velocidad de impresión** en el monitor es varios órdenes de magnitud **más rápida** que la impresión en papel. Por ello el cuello de botella ya no es la impresión. Puedes mostrar información muy rápidamente
@@ -775,6 +771,12 @@ Las pantallas de vídeo, como dispositivos para presentar información al usuari
 6. La **información** ahora se puede **almacenar** en **ficheros**, es decir, de manera electrónica. El papel deja de ser el soporte principal para el almacenamiento. Se necesita menos espacio físico para almacenar esta información electrónica
 
 ### Monitores CRT
+
+
+
+(DEBUG)  
+🚧 TODO 🚧
+
 
 Los **Monitores CRT** fueron los primeros que aparecieron. En su interior tienen un [Tubo de Rayos catódicos](https://es.wikipedia.org/wiki/Tubo_de_rayos_cat%C3%B3dicos) (Cathod-Ray tube, CRT), y por ello tienen gran grosor (profundidad) y **ocupan mucho espacio**, frente a las pantallas planas LCD actuales
 
