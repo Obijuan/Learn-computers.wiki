@@ -134,8 +134,6 @@ En esta sesión vamos a realizar un **viaje** hacia los terminales, partiendo de
 
 # Escritura manual
 
-(DEBUG)  
-🚧 TODO 🚧 
 
 El ser humano desarrolló la escritura hace milenios. Fue un gran avance porque permitió plasmar el **conocimiento** en elementos externos a la mente, y poder así **almacenarlos**, y **transmitirlos** a las siguientes generaciones
 
@@ -144,6 +142,9 @@ Los **soportes** donde escribir fueron evolucionando hasta llegar al **papel** y
 La forma de logarlo es **escribiendo** manualmente con un **bolígrafo** o una **pluma** sobre el papel. Necesitamos que la **tinta** se deposite en el papel en los lugares donde nos interese. En esta figura vemos el mensaje impreso **HOLA**, que se ha generado metiendo la pluma en la tinta, presionando la pluma sobre el papel para depositar la tinta y moviendo la pluma para generar las **letras** de este mensaje
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/impresion-01-pluma-tinta.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Así es como nace el concepto **Carácter**: un símbolo escrito sobre el papel. Escribiendo varios caracteres en la misma **línea** generamos **palabras** que nos permiten expresar **mensajes**.  Las líneas tienen un **ancho**. Cuando se alcanza el extremo derecho, hay que escribir en la línea siguiente.  Cuando se rellenan **todas las líneas** se completa la **página**. Así pues, la **página** tiene una anchura y una altura, que se puede definir en caracteres
 
