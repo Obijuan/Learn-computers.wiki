@@ -795,12 +795,12 @@ La **intensidad del haz** se regula con una entrada de tensión $V_b$. Si la ten
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-07-crt-emisor.svg)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
 A la salida del haz de electrones se sitúan dos placas conectadas a la tensión $V_y$, que se denominan **placas de deflexión vertical**. Cuando la tensión $V_y$ es positiva se genera un campo eléctrico que hace que el haz de electrones se **curve verticalmente**. El resultado es que ahora el punto es visible a una distancia dada sobre el eje vertical. Esta distancia depende de la tensión aplicada
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/Video-terminal-08-crt-deflector-y.svg)  
+
+(DEBUG)  
+🚧 TODO 🚧
 
 En la trayectoria del haz de electrones también se sitúan otras dos placas, con diferente orientación, denominadas **placas de deflexión horizontal** cuya misión es **curvar el haz** en el eje horizontal proporcionalmente a la tensión aplicada $V_x$. Cuando sólo actúan estas placas el punto visible se desplaza sobre el eje x, cuya distancia depende de la tensión aplicada
 
