@@ -1137,13 +1137,13 @@ Pantallazo del [Telix][22] y del [Procomm][23]. Fuente: Museo de la informática
 
 ## Conexión con BBS
 
-🚧 (DEBUG) 🚧  
-
 Además de las conexiones punto-punto entre ordenadores, en los 80s teníamos otra forma de **comunicarnos** y de **intercambiar mensajes** y **programas** entre usuarios: [Las BBS](https://es.wikipedia.org/wiki/Bulletin_Board_System). Una **BBS** es un ordenador que está **conectado permanentemente** a una **línea de teléfono**. Es decir, que es un ordenador que atiende a todas las llamadas recibidas de otros ordenadores. Mientras está atendiendo a una, la línea está ocupada y NO se pueden conectar otros ordenadores
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-06-conexion-bbs.svg)  
 
 La persona encargada de la **gestión de la BBS** se denomina [Sysop](https://es.wikipedia.org/wiki/Sysop) (SYStem OPerator)
+
+🚧 (DEBUG) 🚧  
 
 Cuando un usuario se conecta a una BBS puede realizar diferentes **actividades** como leer sus **correos** personales, dejados en la misma BBS por otros usuarios que se han conectado anteriormente, acceder a los **foros** o entrar en la **zona de descargas** para bajarse programas. También se tiene la posiblidad de **chatear con el Sysop**
 
