@@ -1227,9 +1227,6 @@ En este este enlace se encuentra el [PDF del manual original del smartmodel Haye
 
 #### Funcionamiento del módem
 
-🚧 (DEBUG) 🚧  
-
-
 El esquema de funcionamiento se muestra en esta figura. En la izquierda tenemos el PC transmisor, que quiere enviar un dato (un carácter). El software de comunicaciones lo escribe en el puerto serie, y sale por el **pin TX** en serie, hasta el módem. Aquí se convierte a una señal analógica que puede ser enviada por la línea telefónica. En el otro extremo el modem recibe esta señal analógica y devuelve la señal digital original, que transmite en serie al PC por el **Pin RX**
 
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-15-modem-psk.svg)  
@@ -1239,6 +1236,8 @@ La comunicación entre el PC y el módem se realiza a través del **puerto serie
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/PC-16-conexion-pc-modem.svg)  
 
 #### Modos de funcionamiento
+
+🚧 (DEBUG) 🚧  
 
 El módem tiene **2 modos** de funcionamiento. Uno es el **modo normal** y es en el que se encuentra nada más encenderlo. En este modo **no hay conexión** con el modem remotor todavía. Todos los caracteres que se envían desde el PC **los procesa el módem**, y devuelve respuestas en caso necesario. La comunicación es sólo entre en PC y el Módem
 
