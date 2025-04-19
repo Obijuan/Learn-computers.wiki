@@ -393,9 +393,6 @@ En la máquina de escribir ya podemos detectar los elementos de **entrada** y **
 
 Las pulsaciones de las teclas son nuestra **acciones de entrada**
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 Las **acciones de entrada** las provoca el usuario ejerciendo fuerza sobre la tecla correspondiente. Las **acciones de salida** se generan mediante **elementos mecánicos** que transmiten la fuerza del usuario a los **actuadores**, los cuales generan las acciones de salida correspondientes
 
 En este **esquema** se recopilan todas estas ideas:
@@ -403,6 +400,9 @@ En este **esquema** se recopilan todas estas ideas:
 ![](https://github.com/Obijuan/Learn-computers/blob/main/wiki/L1/maquina-escribir-23-IO-esquema.svg)  
 
 ### Mecanismo de impresión
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 Vamos a ver con un poco más de detalle la **acción de impresión del carácter** en el papel (el impacto de la palanca). La máquina de escribir es un **dispositivo mecánico**. Esto significa que la energía que llega por su entrada (las teclas) se transmite a los actuadores por medio de elementos mecánicos como levas, balancines, enlaces, articulaciones, muelles... El usuario ejerce una **fuerza de entrada** sobre la tecla, que se transmite mecánicamente hasta los actuadores que provocan las acciones correspondiente
 
